@@ -31,3 +31,14 @@ Abre `contenido/textos.md` (o la hoja `calendario.csv`), copia el texto, sube el
 
 ## Grupos de Facebook y estado de WhatsApp
 Siempre son a mano. Ver `contenido/grupos/LEEME.md`. Los archivos para el estado de WhatsApp están en la columna `whatsapp_estado_medios` del calendario (formato vertical).
+
+## Respuestas automáticas a comentarios
+`.github/workflows/responder.yml` revisa cada 30 minutos los comentarios de las publicaciones de los últimos 14 días y responde con `automatizacion/responder.py`.
+- Pide información, precio o enlace: responde con el WhatsApp (en Facebook con enlace y código Ref, en Instagram con el número).
+- Pregunta por la edad de la hija (de 3 a 17 años): responde que la guía la cubre y manda al WhatsApp.
+- Comentario corto (gracias, emoji, "excelente"): agradece.
+- Todo lo demás (abuso, violencia, custodia, quejas, preguntas, comentarios largos): no responde y lo anota en `contenido/comentarios.json`, lista `revisar`, para contestarlo a mano.
+- Nunca responde dos veces ni a la propia Página. Solo comentarios principales de los últimos 3 días.
+- Para leer comentarios el token necesita `pages_read_user_engagement` (Facebook) e `instagram_manage_comments` (Instagram), además de los permisos de publicar.
+- Para apagarlo: Actions, "Responder comentarios", menú de tres puntos, Disable workflow.
+- Prueba sin publicar: Run workflow con `prueba = true`.

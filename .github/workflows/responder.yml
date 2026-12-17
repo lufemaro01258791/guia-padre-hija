@@ -1,0 +1,43 @@
+name: Responder comentarios
+
+on:
+  schedule:
+    - cron: '22,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'true = solo muestra qué respondería, sin publicar nada'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: responder
+  cancel-in-progress: false
+
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Responder comentarios nuevos
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PRUEBA: ${{ github.event.inputs.prueba }}
+        run: |
+          ARGS=""
+          if [ "$PRUEBA" = "true" ]; then ARGS="--prueba"; fi
+          python automatizacion/responder.py $ARGS
+      - name: Guardar estado
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add contenido/comentarios.json || true
+          git diff --cached --quiet || (git commit -m "Estado de comentarios" && git pull --rebase && git push)
