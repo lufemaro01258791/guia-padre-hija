@@ -1,0 +1,33 @@
+# Publicación automática en Facebook e Instagram
+
+El calendario está en `contenido/calendario.json` (30 piezas, del 18 de diciembre de 2026 al 16 de enero de 2027, a las 7:00 p. m. hora de Colombia). Hay tres formas de publicarlo. Elige una.
+
+## Opción A: Windsor.ai for Social Media (la más fácil)
+Conectas ese servicio una vez (botón "Conectar" en Claude, inicias sesión con Facebook) y Claude programa y publica desde el chat, sin tokens ni código. Depende de lo que permita tu plan de Windsor.
+
+## Opción B: GitHub Actions (gratis y 100 % automática)
+El archivo `.github/workflows/publicar.yml` revisa el calendario cada 30 minutos y publica lo que toque con `automatizacion/publicar.py`. Falta una sola cosa: tres secretos de Meta.
+
+1. La cuenta de Instagram debe ser profesional y estar vinculada a la Página Esencia de Hoy.
+2. En developers.facebook.com crea una app tipo "Empresa" (o usa la que ya tengas).
+3. En el Explorador de la API Graph elige esa app y genera un token de usuario con estos permisos: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement`, `instagram_basic`, `instagram_content_publish` y `publish_video`.
+4. Cambia ese token por uno de larga duración (`/oauth/access_token?grant_type=fb_exchange_token&client_id=ID_APP&client_secret=SECRETO_APP&fb_exchange_token=TOKEN`) y pide `/me/accounts`. El `access_token` que aparece junto a tu Página es el token de la Página.
+5. Pide `/1309500362252311?fields=instagram_business_account`. El `id` que sale es el IG_USER_ID.
+6. En GitHub: Settings, Secrets and variables, Actions, New repository secret. Crea tres:
+   - `META_PAGE_TOKEN`: el token de la Página.
+   - `FB_PAGE_ID`: `1309500362252311`
+   - `IG_USER_ID`: el número del paso 5.
+7. Pestaña Actions, "Publicar contenido", Run workflow: primero con `prueba = true`, luego con `solo = R01` para ver una publicación real.
+
+Notas:
+- Mientras la app esté en modo desarrollo y tú seas administrador de la app y de la Página, publicas en tus propias cuentas sin pasar la revisión de Meta.
+- Los archivos los descarga Meta desde GitHub Pages (`MEDIA_BASE`). Si Meta no los puede leer, cambia `MEDIA_BASE` por `https://raw.githubusercontent.com/lufemaro01258791/guia-padre-hija/main/`.
+- Una pieza vencida hace más de 36 horas no se publica sola. Puedes lanzarla con `solo`.
+- `contenido/estado.json` guarda qué ya se publicó y los errores.
+- Los reels salen con pista de audio en silencio. Si quieres música, agrégala desde la app al publicar a mano.
+
+## Opción C: a mano con Meta Business Suite
+Abre `contenido/textos.md` (o la hoja `calendario.csv`), copia el texto, sube el archivo de la carpeta `contenido/media/ID/` y programa la publicación. Toma unos 3 minutos por pieza.
+
+## Grupos de Facebook y estado de WhatsApp
+Siempre son a mano. Ver `contenido/grupos/LEEME.md`. Los archivos para el estado de WhatsApp están en la columna `whatsapp_estado_medios` del calendario (formato vertical).

@@ -1,0 +1,49 @@
+name: Publicar contenido
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: 'ID de una pieza para publicar ahora (por ejemplo R01). Déjalo vacío para publicar lo que toque.'
+        required: false
+        default: ''
+      prueba:
+        description: 'true = solo simula, no publica'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Publicar lo que toque
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          SOLO: ${{ github.event.inputs.solo }}
+          PRUEBA: ${{ github.event.inputs.prueba }}
+        run: |
+          ARGS=""
+          if [ -n "$SOLO" ]; then ARGS="$ARGS --solo $SOLO"; fi
+          if [ "$PRUEBA" = "true" ]; then ARGS="$ARGS --prueba"; fi
+          python automatizacion/publicar.py $ARGS
+      - name: Guardar estado
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add contenido/estado.json || true
+          git diff --cached --quiet || (git commit -m "Estado de publicación" && git pull --rebase && git push)
