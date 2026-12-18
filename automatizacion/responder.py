@@ -64,6 +64,15 @@ R_IG_KIT = [
     '¡Hola! El enlace del kit está en la biografía de este perfil.',
     '¡Gracias por tu interés! Encuentras el kit en el enlace de la biografía.',
 ]
+# Piezas del curso de velas y jabones (campana = 'velas'): Luis es afiliado; se envía a su página puente
+R_FB_VELAS = [
+    '¡Hola! Aquí ves lo que incluye el curso, el precio y cómo se paga: {url}',
+    '¡Gracias por tu interés! Todo sobre el curso está aquí: {url}',
+]
+R_IG_VELAS = [
+    '¡Hola! El enlace con todo lo que incluye el curso está en la biografía de este perfil.',
+    '¡Gracias por tu interés! Encuentras el curso en el enlace de la biografía.',
+]
 R_GENERICO = [
     '¡Gracias por comentar!',
     'Gracias por estar aquí.',
@@ -155,7 +164,8 @@ def main():
             return
         cat, motivo = clasificar(texto)
         es_kit = cal[pid].get('campana') == 'kit'
-        if es_kit and cat == 'edad':
+        es_velas = cal[pid].get('campana') == 'velas'
+        if (es_kit or es_velas) and cat == 'edad':
             cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
         if cat == 'revisar':
@@ -165,7 +175,12 @@ def main():
             return
         if hechos >= MAX_RESPUESTAS_POR_CORRIDA:
             return
-        if es_kit and cat == 'interes':
+        if es_velas and cat == 'interes':
+            if canal == 'facebook':
+                r = variante(R_FB_VELAS, c_id).format(url=cal[pid]['enlace_landing'])
+            else:
+                r = variante(R_IG_VELAS, c_id)
+        elif es_kit and cat == 'interes':
             if canal == 'facebook':
                 r = variante(R_FB_KIT, c_id).format(url=cal[pid]['enlace_landing'])
             else:
