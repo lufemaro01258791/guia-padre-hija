@@ -1,6 +1,6 @@
 # Publicación automática en Facebook e Instagram
 
-El calendario está en `contenido/calendario.json` (30 piezas, del 18 de diciembre de 2026 al 16 de enero de 2027, a las 7:00 p. m. hora de Colombia). Hay tres formas de publicarlo. Elige una.
+El calendario está en `contenido/calendario.json`: 30 piezas de la guía (del 18 de diciembre de 2026 al 16 de enero de 2027, a las 7:00 p. m. hora de Colombia) y 14 piezas del kit de conciliación bancaria, K01 a K14 (del 21 de diciembre al 3 de enero, a las 12:30 p. m.). Las del kit llevan `campana: kit`: el enlace va en el primer comentario de Facebook y las respuestas automáticas usan el enlace del kit, no el WhatsApp de la guía. No vuelvas a correr `generador/build_all.py` sin conservar las piezas K. Hay tres formas de publicarlo. Elige una.
 
 ## Opción A: Windsor.ai for Social Media (la más fácil)
 Conectas ese servicio una vez (botón "Conectar" en Claude, inicias sesión con Facebook) y Claude programa y publica desde el chat, sin tokens ni código. Depende de lo que permita tu plan de Windsor.

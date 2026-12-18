@@ -55,6 +55,15 @@ R_FB_EDAD = [
 R_IG_EDAD = [
     f'¡Sí! La guía cubre de los 3 a los 17 años (capítulo 2, «Tu hija por etapas»). Escríbeme GUÍA al WhatsApp {WA_MOSTRAR}.',
 ]
+# Piezas del kit de conciliación bancaria (campana = 'kit'): no hablan de la guía ni del WhatsApp de la guía
+R_FB_KIT = [
+    '¡Hola! Aquí tienes toda la información del kit: {url}',
+    '¡Gracias por tu interés! Todo sobre el kit está aquí: {url}',
+]
+R_IG_KIT = [
+    '¡Hola! El enlace del kit está en la biografía de este perfil.',
+    '¡Gracias por tu interés! Encuentras el kit en el enlace de la biografía.',
+]
 R_GENERICO = [
     '¡Gracias por comentar!',
     'Gracias por estar aquí.',
@@ -145,6 +154,9 @@ def main():
         if c_id in st['atendidos'] or de_pagina or propio(texto):
             return
         cat, motivo = clasificar(texto)
+        es_kit = cal[pid].get('campana') == 'kit'
+        if es_kit and cat == 'edad':
+            cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
         if cat == 'revisar':
             P.log(f'  [{canal} {pid}] REVISAR ({motivo}): {resumen}')
@@ -153,7 +165,12 @@ def main():
             return
         if hechos >= MAX_RESPUESTAS_POR_CORRIDA:
             return
-        if cat == 'edad':
+        if es_kit and cat == 'interes':
+            if canal == 'facebook':
+                r = variante(R_FB_KIT, c_id).format(url=cal[pid]['enlace_landing'])
+            else:
+                r = variante(R_IG_KIT, c_id)
+        elif cat == 'edad':
             if canal == 'facebook':
                 r = variante(R_FB_EDAD, c_id).format(wa=cal[pid]['enlace_whatsapp'])
             else:
