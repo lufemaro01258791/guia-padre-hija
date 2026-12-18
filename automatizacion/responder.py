@@ -61,8 +61,8 @@ R_FB_KIT = [
     '¡Gracias por tu interés! Todo sobre el kit está aquí: {url}',
 ]
 R_IG_KIT = [
-    '¡Hola! El enlace del kit está en la biografía de este perfil.',
-    '¡Gracias por tu interés! Encuentras el kit en el enlace de la biografía.',
+    '¡Hola! El enlace está en la biografía de este perfil: elige «Concilia tu Banco en 30 Minutos».',
+    '¡Gracias por tu interés! En el enlace de la biografía elige «Concilia tu Banco en 30 Minutos».',
 ]
 # Piezas del curso de velas y jabones (campana = 'velas'): Luis es afiliado; se envía a su página puente
 R_FB_VELAS = [
@@ -70,8 +70,8 @@ R_FB_VELAS = [
     '¡Gracias por tu interés! Todo sobre el curso está aquí: {url}',
 ]
 R_IG_VELAS = [
-    '¡Hola! El enlace con todo lo que incluye el curso está en la biografía de este perfil.',
-    '¡Gracias por tu interés! Encuentras el curso en el enlace de la biografía.',
+    '¡Hola! El enlace está en la biografía de este perfil: elige «Curso de velas, jabones y emprendimiento».',
+    '¡Gracias por tu interés! En el enlace de la biografía elige «Curso de velas, jabones y emprendimiento».',
 ]
 R_GENERICO = [
     '¡Gracias por comentar!',
