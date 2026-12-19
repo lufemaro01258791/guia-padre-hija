@@ -232,7 +232,7 @@ def s_cta(sl, p, idx, n):
     cy = top + (avail_h - cv.height + 120) // 2
     im.paste(cv, (90 - 60, cy - 60), cv)
     x2 = 90 + cw + 60
-    bl = ['Guía de 68 páginas', '5 bonos para imprimir', 'Garantía de 7 días' if sl.get('offer') else 'PDF a tu correo']
+    bl = ['Guía de 68 páginas', '5 bonos para imprimir', 'Garantía de 7 días' if sl.get('offer') else 'Descarga al instante']
     fb = font('S', 40, 700)
     yy = cy + 20
     for b in bl:

@@ -64,14 +64,14 @@ R_IG_KIT = [
     '¡Hola! El enlace está en la biografía de este perfil: elige «Concilia tu Banco en 30 Minutos».',
     '¡Gracias por tu interés! En el enlace de la biografía elige «Concilia tu Banco en 30 Minutos».',
 ]
-# Piezas del curso de velas y jabones (campana = 'velas'): Luis es afiliado; se envía a su página puente
-R_FB_VELAS = [
-    '¡Hola! Aquí ves lo que incluye el curso, el precio y cómo se paga: {url}',
-    '¡Gracias por tu interés! Todo sobre el curso está aquí: {url}',
+# Piezas de la guía de postres en vaso (campana = 'postres')
+R_FB_POSTRES = [
+    '¡Hola! Aquí ves lo que incluye la guía, el precio y cómo se paga: {url}',
+    '¡Gracias por tu interés! Todo sobre «Postres en vaso que sí cuajan» está aquí: {url}',
 ]
-R_IG_VELAS = [
-    '¡Hola! El enlace está en la biografía de este perfil: elige «Curso de velas, jabones y emprendimiento».',
-    '¡Gracias por tu interés! En el enlace de la biografía elige «Curso de velas, jabones y emprendimiento».',
+R_IG_POSTRES = [
+    '¡Hola! El enlace está en la biografía de este perfil: elige «Postres en vaso que sí cuajan».',
+    '¡Gracias por tu interés! En el enlace de la biografía elige «Postres en vaso que sí cuajan».',
 ]
 R_GENERICO = [
     '¡Gracias por comentar!',
@@ -127,7 +127,7 @@ def parse_t(s):
 
 def propio(texto):
     n = (texto or '').lower()
-    return 'pay.hotmart.com' in n or 'wa.me/' in n or 'lufemaro01258791.github.io' in n
+    return 'wa.me/' in n or 'lufemaro01258791.github.io' in n
 
 
 def main():
@@ -164,8 +164,8 @@ def main():
             return
         cat, motivo = clasificar(texto)
         es_kit = cal[pid].get('campana') == 'kit'
-        es_velas = cal[pid].get('campana') == 'velas'
-        if (es_kit or es_velas) and cat == 'edad':
+        es_postres = cal[pid].get('campana') == 'postres'
+        if (es_kit or es_postres) and cat == 'edad':
             cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
         if cat == 'revisar':
@@ -175,11 +175,11 @@ def main():
             return
         if hechos >= MAX_RESPUESTAS_POR_CORRIDA:
             return
-        if es_velas and cat == 'interes':
+        if es_postres and cat == 'interes':
             if canal == 'facebook':
-                r = variante(R_FB_VELAS, c_id).format(url=cal[pid]['enlace_landing'])
+                r = variante(R_FB_POSTRES, c_id).format(url=cal[pid]['enlace_landing'])
             else:
-                r = variante(R_IG_VELAS, c_id)
+                r = variante(R_IG_POSTRES, c_id)
         elif es_kit and cat == 'interes':
             if canal == 'facebook':
                 r = variante(R_FB_KIT, c_id).format(url=cal[pid]['enlace_landing'])

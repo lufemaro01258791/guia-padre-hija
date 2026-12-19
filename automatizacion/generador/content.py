@@ -6,7 +6,6 @@ PRICE_TXT = '$24.900'
 LAND = 'https://lufemaro01258791.github.io/guia-padre-hija/'
 WA_NUM = '573117082179'
 WA_SHOW = '311 708 2179'
-CHECKOUT = 'https://pay.hotmart.com/F103531923G?off=cbk7i2s9'
 PRODUCT = 'Criar a mi hija siendo padre soltero'
 
 H_FRASES = ['#crianzarespetuosa', '#padresolteros', '#papasdehijas', '#comunicacionfamiliar', '#crianzapositiva']
@@ -125,7 +124,7 @@ add(id='C09', date='2026-12-26', kind='carousel', tema='D', hash=H_GEN, offer=Tr
     cap_hook='Esto es lo que trae «Criar a mi hija siendo padre soltero».',
     cap=['Una guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.',
          'Y 5 bonos de 39 páginas en total, para imprimir y llenar a mano.',
-         f'Precio: {PRICE_TXT} COP, pago único. Garantía de 7 días desde Hotmart. Llega en PDF a tu correo apenas se confirma el pago.'],
+         f'Precio: {PRICE_TXT} COP, pago único. Garantía de 7 días: si no es lo que esperabas, escríbenos por WhatsApp. La descarga es al instante, apenas se aprueba el pago.'],
     q='¿Qué momento con tu hija quisieras tener más resuelto?',
     slides=[
         dict(k='cover', kicker='Guía + 5 bonos', t='Una guía para abrir cuando la necesites', sub='68 páginas · 15 capítulos · 5 bonos para imprimir'),
@@ -138,7 +137,7 @@ add(id='C09', date='2026-12-26', kind='carousel', tema='D', hash=H_GEN, offer=Tr
         dict(k='list', t='Los 5 bonos para imprimir', items=[
             'Bono 1 · Planificador de rutinas', 'Bono 2 · 50 frases para conectar', 'Bono 3 · 45 actividades padre e hija',
             'Bono 4 · Guía de disciplina positiva', 'Bono 5 · Cuaderno de bienestar del padre']),
-        dict(k='cta', t='Pago único y garantía de 7 días', sub='Si no es lo que esperabas, pides el reembolso desde Hotmart', offer=True),
+        dict(k='cta', t='Pago único y garantía de 7 días', sub='Si no es lo que esperabas, nos escribes por WhatsApp y te devolvemos tu dinero', offer=True),
     ])
 
 add(id='R10', date='2026-12-27', kind='reel', tpl='pasos', tema='D', hash=H_GEN,
@@ -426,5 +425,5 @@ add(id='R30', date='2027-01-16', kind='reel', tpl='oferta', tema='D', hash=H_GEN
     bullets=['68 páginas en 15 capítulos', '5 bonos para imprimir', 'Plan de 30 días', 'Garantía de 7 días'],
     cap_hook='Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.',
     cap=['Te da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.',
-         f'68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. {PRICE_TXT} COP, pago único. Garantía de 7 días desde Hotmart.'],
+         f'68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. {PRICE_TXT} COP, pago único. Garantía de 7 días: escríbenos por WhatsApp.'],
     q='¿Qué es lo que más quisieras resolver con tu hija este año?')

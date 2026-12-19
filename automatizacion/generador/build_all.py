@@ -43,7 +43,7 @@ def body_text(p):
 
 def offer_line(p):
     if p.get('offer'):
-        return f'Guía + 5 bonos: {C.PRICE_TXT} COP, pago único. Garantía de 7 días desde Hotmart.'
+        return f'Guía + 5 bonos: {C.PRICE_TXT} COP, pago único. Garantía de 7 días: escríbenos por WhatsApp.'
     return ''
 
 

@@ -113,6 +113,16 @@ def ig_esperar(cid, max_s=600):
     raise RuntimeError('Instagram tardó demasiado en procesar el archivo')
 
 
+def ig_comentario(media_id, texto):
+    for i in range(4):
+        try:
+            return graph(f'{media_id}/comments', dict(message=texto)).get('id')
+        except RuntimeError as e:
+            log('  comentario de Instagram aún no disponible:', str(e)[:120])
+            time.sleep(15)
+    return None
+
+
 def ig_publicar(cid):
     ig_esperar(cid)
     return graph(f'{IG}/media_publish', dict(creation_id=cid))['id']
@@ -168,6 +178,11 @@ def publicar_pieza(p, canales, prueba):
             else:
                 oid = ig_imagen(medios[0], p['instagram'])
             res['instagram'] = oid
+            if p.get('instagram_comentario'):
+                try:
+                    ig_comentario(oid, p['instagram_comentario'])
+                except Exception as e:
+                    log('  no se pudo dejar el primer comentario en Instagram:', e)
     return res
 
 

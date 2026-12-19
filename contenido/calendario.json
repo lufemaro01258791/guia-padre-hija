@@ -24,22 +24,30 @@
   "whatsapp_estado": "Tu hija te dice “Eres el peor papá”. ¿Qué le respondes?\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
  },
  {
-  "id": "V02",
+  "id": "P01",
   "fecha": "2026-12-19",
-  "hora": "15:30",
+  "hora": "05:00",
   "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · 37 técnicas de velas",
-  "campana": "velas",
+  "tema": "P",
+  "oferta": true,
+  "campana": "postres",
+  "fuente": "Postres en vaso que sí cuajan",
   "medios": [
-   "contenido/media/V02/reel.mp4"
+   "contenido/media/P01/reel.mp4"
   ],
-  "portada": "contenido/media/V02/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V02",
-  "facebook": "37 técnicas de velas artesanales para practicar paso a paso 🕯️\n\nAlgunas: iceberg, capuchino, suculenta, marmolizada, ponqué y microperlada. Y también velas navideñas.\n\nEstán dentro de un curso en línea que incluye velas, jabones y emprendimiento. Son más de 120 clases y más de 21 horas. Los materiales se compran aparte.\n\nGuarda el video para cuando quieras empezar 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V02",
-  "instagram": "37 técnicas de velas artesanales para practicar paso a paso 🕯️\n\nAlgunas: iceberg, capuchino, suculenta, marmolizada, ponqué y microperlada. Y también velas navideñas.\n\nEstán dentro de un curso en línea que incluye velas, jabones y emprendimiento. Son más de 120 clases y más de 21 horas. Los materiales se compran aparte.\n\nGuarda el video para cuando quieras empezar 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
+  "portada": "contenido/media/P01/cover.jpg",
+  "whatsapp_estado_medios": [
+   "contenido/media/P01/reel.mp4"
+  ],
+  "fecha_grupos": null,
+  "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/postres/?utm_source=facebook&utm_medium=organic&utm_campaign=postres_en_vaso&utm_content=P01",
+  "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Postres%20en%20vaso%20que%20s%C3%AD%20cuajan%22.%20Ref%3A%20FB-P01",
+  "facebook": "¿Tu postre en vaso quedó líquido? Suele ser por una de estas 3 cosas con la gelatina:\n\n1. No la hidrataste 5 minutos en agua fría.\n2. La dejaste hervir y perdió fuerza.\n3. Usaste piña, papaya o kiwi frescos: sus enzimas deshacen la gelatina (cocidos o enlatados sí sirven).\n\nY dale mínimo 4 horas de nevera.\n\nLa guía «Postres en vaso que sí cuajan» trae 12 recetas con los gramos de gelatina exactos, una calculadora para saber cuánto cobrar y qué hacer cuando un postre no cuaja. $14.900 COP, pago único, descarga al instante, garantía de 7 días.\n\nEl enlace está en el primer comentario 👇\n\n¿Cuál de las 3 te había pasado?\n\n#postresenvaso #gelatina #postres #recetasfaciles",
+  "facebook_comentario": "Guía «Postres en vaso que sí cuajan»: 12 recetas, 4 bonos y descarga al instante. $14.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/postres/?utm_source=facebook&utm_medium=organic&utm_campaign=postres_en_vaso&utm_content=P01",
+  "instagram": "¿Tu postre en vaso quedó líquido? Suele ser por una de estas 3 cosas con la gelatina:\n\n1. No la hidrataste 5 minutos en agua fría.\n2. La dejaste hervir y perdió fuerza.\n3. Usaste piña, papaya o kiwi frescos: sus enzimas deshacen la gelatina (cocidos o enlatados sí sirven).\n\nY dale mínimo 4 horas de nevera.\n\nLa guía «Postres en vaso que sí cuajan» trae 12 recetas con los gramos de gelatina exactos, una calculadora para saber cuánto cobrar y qué hacer cuando un postre no cuaja. $14.900 COP, pago único, descarga al instante, garantía de 7 días.\n\nEnlace en la biografía 👆 (y en el primer comentario).\n\n¿Cuál de las 3 te había pasado?\n\n#postresenvaso #gelatina #postres #recetasfaciles #postresencasa",
+  "instagram_comentario": "Guía «Postres en vaso que sí cuajan»: 12 recetas, 4 bonos y descarga al instante. $14.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/postres/?utm_source=instagram&utm_medium=organic&utm_campaign=postres_en_vaso&utm_content=P01",
+  "grupos": null,
+  "whatsapp_estado": "¿Tu postre en vaso quedó líquido? Casi siempre es por la gelatina. Escríbeme POSTRES y te cuento cómo evitarlo."
  },
  {
   "id": "I02",
@@ -63,32 +71,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I02\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I02",
   "instagram": "Antes de darle un consejo a tu hija, pregúntale esto.\n\n“¿Quieres que te escuche, que pensemos juntos una solución o que te dé un abrazo?”\n\nCasi todos los padres, cuando su hija cuenta un problema, saltan directo a la solución. A ella muchas veces solo le hace falta que la escuchen.\n\nCuando tu hija te cuenta un problema, ¿qué sueles darle primero: solución, escucha o abrazo?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": "Antes de darle un consejo a tu hija, pregúntale esto.\n\n“¿Quieres que te escuche, que pensemos juntos una solución o que te dé un abrazo?”\n\nCasi todos los padres, cuando su hija cuenta un problema, saltan directo a la solución. A ella muchas veces solo le hace falta que la escuchen.\n\nCuando tu hija te cuenta un problema, ¿qué sueles darle primero: solución, escucha o abrazo?",
-  "whatsapp_estado": "Antes de darle un consejo a tu hija, pregúntale esto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
- },
- {
-  "id": "V07",
-  "fecha": "2026-12-20",
-  "hora": "15:30",
-  "formato": "carousel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · 6 cuidados al encender una vela",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V07/slide-1.jpg",
-   "contenido/media/V07/slide-2.jpg",
-   "contenido/media/V07/slide-3.jpg",
-   "contenido/media/V07/slide-4.jpg",
-   "contenido/media/V07/slide-5.jpg",
-   "contenido/media/V07/slide-6.jpg",
-   "contenido/media/V07/slide-7.jpg",
-   "contenido/media/V07/slide-8.jpg"
-  ],
-  "portada": null,
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V07",
-  "facebook": "6 cuidados al encender una vela 🕯️ Sobre todo ahora, en época de velas y luces.\n\n1. Nunca la dejes sin vigilar: apágala antes de salir de la habitación y antes de dormir.\n2. Aléjala de lo que se quema: cortinas, papeles y telas, a 30 cm o más.\n3. Corta la mecha a unos 6 mm antes de encender.\n4. Úsala sobre una base plana y estable, en un soporte de metal, vidrio o cerámica.\n5. Mantenla lejos de niños y mascotas.\n6. Apágala cuando queden unos 1,3 cm de cera en el recipiente. No la tengas encendida más de 4 horas seguidas.\n\nBasado en recomendaciones de la National Candle Association y de cuerpos de bomberos.\n\nGuarda la publicación y compártela con quien use velas en casa 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #Manualidades #Emprendimiento",
-  "facebook_comentario": "Si te gustan las velas hechas a mano, mira este curso en línea de velas y jabones: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V07",
-  "instagram": "6 cuidados al encender una vela 🕯️ Sobre todo ahora, en época de velas y luces.\n\n1. Nunca la dejes sin vigilar: apágala antes de salir de la habitación y antes de dormir.\n2. Aléjala de lo que se quema: cortinas, papeles y telas, a 30 cm o más.\n3. Corta la mecha a unos 6 mm antes de encender.\n4. Úsala sobre una base plana y estable, en un soporte de metal, vidrio o cerámica.\n5. Mantenla lejos de niños y mascotas.\n6. Apágala cuando queden unos 1,3 cm de cera en el recipiente. No la tengas encendida más de 4 horas seguidas.\n\nBasado en recomendaciones de la National Candle Association y de cuerpos de bomberos.\n\nGuarda la publicación y compártela con quien use velas en casa 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas #jabonesartesanales"
+  "whatsapp_estado": "Antes de darle un consejo a tu hija, pregúntale esto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I02\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I02"
  },
  {
   "id": "C03",
@@ -118,7 +102,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C03\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C03",
   "instagram": "5 planes gratis para hacer con tu hija estas vacaciones.\n\nTodos duran entre 15 y 30 minutos y no cuestan nada. Guarda la publicación y elige uno para hoy.\n\nSon 5 de las 45 actividades del Bono 3, organizadas en casa, conversación, aire libre, creatividad y rituales para fortalecer el vínculo.\n\n¿Cuál vas a probar primero?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#planesenfamilia #vacaciones #papasdehijas #padresolteros #tiempodecalidad",
   "grupos": "5 planes gratis para hacer con tu hija estas vacaciones.\n\nTodos duran entre 15 y 30 minutos y no cuestan nada. Guarda la publicación y elige uno para hoy.\n\n¿Cuál vas a probar primero?",
-  "whatsapp_estado": "5 planes gratis para hacer con tu hija estas vacaciones.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "5 planes gratis para hacer con tu hija estas vacaciones.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C03\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C03"
  },
  {
   "id": "K01",
@@ -135,26 +120,8 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p01",
   "facebook": "Conciliar es comparar dos listas del mismo dinero: la que muestra tu banco (el extracto) y la que anotaste tú.\n\nSi las dos cuentan la misma historia, tu dinero está bien contado. Si no, hay una diferencia que se puede explicar. Y casi siempre se puede.\n\nPiensa en la caja de una tienda: al cerrar el día cuentas los billetes y los comparas con lo que anotaste en el cuaderno. Con el banco haces lo mismo, pero una vez al mes y con el extracto en la mano.\n\n¿Ya concilias tu cuenta cada mes? Cuéntanos en los comentarios 👇\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p01",
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p01",
   "instagram": "Conciliar es comparar dos listas del mismo dinero: la que muestra tu banco (el extracto) y la que anotaste tú.\n\nSi las dos cuentan la misma historia, tu dinero está bien contado. Si no, hay una diferencia que se puede explicar. Y casi siempre se puede.\n\nPiensa en la caja de una tienda: al cerrar el día cuentas los billetes y los comparas con lo que anotaste en el cuaderno. Con el banco haces lo mismo, pero una vez al mes y con el extracto en la mano.\n\n¿Ya concilias tu cuenta cada mes? Cuéntanos en los comentarios 👇\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V04",
-  "fecha": "2026-12-21",
-  "hora": "15:30",
-  "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · Lecciones de costos",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V04/reel.mp4"
-  ],
-  "portada": "contenido/media/V04/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V04",
-  "facebook": "Antes de vender una vela o un jabón, calcula cuánto te cuesta hacerlo 🧮\n\nEl curso incluye estas lecciones:\n1. Cuánto dinero necesito para iniciar\n2. Costos y presupuesto de velas\n3. Costos y presupuesto de jabones\n4. Punto de equilibrio\n\nSirven para planear tu inversión antes de comprar materiales. Son herramientas para decidir con números; los resultados dependen de ti.\n\nGuarda el video para cuando armes tu presupuesto 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V04",
-  "instagram": "Antes de vender una vela o un jabón, calcula cuánto te cuesta hacerlo 🧮\n\nEl curso incluye estas lecciones:\n1. Cuánto dinero necesito para iniciar\n2. Costos y presupuesto de velas\n3. Costos y presupuesto de jabones\n4. Punto de equilibrio\n\nSirven para planear tu inversión antes de comprar materiales. Son herramientas para decidir con números; los resultados dependen de ti.\n\nGuarda el video para cuando armes tu presupuesto 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
  },
  {
   "id": "R04",
@@ -178,7 +145,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R04\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R04",
   "instagram": "“No quiero hablar.” Qué responderle a tu hija sin presionarla.\n\nPuedes decirle: “Está bien. Estoy aquí cuando quieras.” Y quédate cerca, sin presionar.\n\nOtra versión de la guía: “Está bien. No tienes que contarme ahora. Voy a estar en la sala; cuando quieras, aquí estoy.”\n\n¿Cómo reacciona tu hija cuando se cierra?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“No quiero hablar.” Qué responderle a tu hija sin presionarla.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“No quiero hablar.” Qué responderle a tu hija sin presionarla.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R04\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R04"
  },
  {
   "id": "K16",
@@ -195,8 +163,9 @@
   "portada": "contenido/media/K16/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K16",
   "facebook": "El tamaño de la diferencia entre tu extracto y tus registros da pistas 🔎\n\nPista 1: igual a un movimiento → uno olvidado o anotado dos veces\nPista 2: el doble de un movimiento → un ingreso anotado como gasto, o al revés\nPista 3: divisible entre 9 → dos dígitos cambiados al digitar\nPista 4: número redondo → un cero de más o de menos, o un cobro fijo del banco\n\nSon pistas, no pruebas: siempre se confirma con el extracto. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K16",
-  "instagram": "El tamaño de la diferencia entre tu extracto y tus registros da pistas 🔎\n\nPista 1: igual a un movimiento → uno olvidado o anotado dos veces\nPista 2: el doble de un movimiento → un ingreso anotado como gasto, o al revés\nPista 3: divisible entre 9 → dos dígitos cambiados al digitar\nPista 4: número redondo → un cero de más o de menos, o un cobro fijo del banco\n\nSon pistas, no pruebas: siempre se confirma con el extracto. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K16",
+  "instagram": "El tamaño de la diferencia entre tu extracto y tus registros da pistas 🔎\n\nPista 1: igual a un movimiento → uno olvidado o anotado dos veces\nPista 2: el doble de un movimiento → un ingreso anotado como gasto, o al revés\nPista 3: divisible entre 9 → dos dígitos cambiados al digitar\nPista 4: número redondo → un cero de más o de menos, o un cobro fijo del banco\n\nSon pistas, no pruebas: siempre se confirma con el extracto. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K16"
  },
  {
   "id": "K02",
@@ -221,32 +190,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p02",
   "facebook": "Las 7 diferencias más comunes entre tu extracto y tus registros 👇\n\n1. Depósito en camino\n2. Pago o cheque en camino\n3. Comisiones, intereses e impuestos del banco\n4. Movimiento que olvidaste anotar\n5. Movimiento anotado dos veces\n6. Error de digitación (540.000 en vez de 450.000)\n7. Movimiento que no reconoces: se pregunta al banco\n\nDesliza para ver cómo se reconoce cada una y qué se elige en la plantilla del kit.\n\nGuarda la publicación para tu próxima conciliación 📌\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p02",
-  "instagram": "Las 7 diferencias más comunes entre tu extracto y tus registros 👇\n\n1. Depósito en camino\n2. Pago o cheque en camino\n3. Comisiones, intereses e impuestos del banco\n4. Movimiento que olvidaste anotar\n5. Movimiento anotado dos veces\n6. Error de digitación (540.000 en vez de 450.000)\n7. Movimiento que no reconoces: se pregunta al banco\n\nDesliza para ver cómo se reconoce cada una y qué se elige en la plantilla del kit.\n\nGuarda la publicación para tu próxima conciliación 📌\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V08",
-  "fecha": "2026-12-22",
-  "hora": "15:30",
-  "formato": "carousel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · ¿Cuánto te cuesta hacer una vela?",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V08/slide-1.jpg",
-   "contenido/media/V08/slide-2.jpg",
-   "contenido/media/V08/slide-3.jpg",
-   "contenido/media/V08/slide-4.jpg",
-   "contenido/media/V08/slide-5.jpg",
-   "contenido/media/V08/slide-6.jpg",
-   "contenido/media/V08/slide-7.jpg"
-  ],
-  "portada": null,
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V08",
-  "facebook": "¿Cuánto te cuesta hacer una vela? Un método en 4 pasos, con datos inventados para el ejemplo 🧮\n\n1. Lista todo lo que usas.\n2. Calcula cuánto usas de cada cosa. Ejemplo: 1 kg de cera a $30.000 y una vela de 200 g → $6.000.\n3. Suma el costo de una vela. Ejemplo: $12.500.\n4. Decide cuánto quieres ganar. Ejemplo: $12.500 + $7.500 = $20.000.\n\nY el punto de equilibrio: con gastos de $100.000 al mes y $7.500 de ganancia por vela, 100.000 ÷ 7.500 = 13,3. Con 14 velas vendidas los cubres.\n\nLos números son inventados; los tuyos dependen de lo que compres y cobres.\n\nGuarda la publicación para hacer tus cuentas 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #Manualidades #Emprendimiento",
-  "facebook_comentario": "Si quieres lecciones para esto, el curso incluye costos y presupuesto de velas y de jabones, y punto de equilibrio: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V08",
-  "instagram": "¿Cuánto te cuesta hacer una vela? Un método en 4 pasos, con datos inventados para el ejemplo 🧮\n\n1. Lista todo lo que usas.\n2. Calcula cuánto usas de cada cosa. Ejemplo: 1 kg de cera a $30.000 y una vela de 200 g → $6.000.\n3. Suma el costo de una vela. Ejemplo: $12.500.\n4. Decide cuánto quieres ganar. Ejemplo: $12.500 + $7.500 = $20.000.\n\nY el punto de equilibrio: con gastos de $100.000 al mes y $7.500 de ganancia por vela, 100.000 ÷ 7.500 = 13,3. Con 14 velas vendidas los cubres.\n\nLos números son inventados; los tuyos dependen de lo que compres y cobres.\n\nGuarda la publicación para hacer tus cuentas 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas #jabonesartesanales"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p02",
+  "instagram": "Las 7 diferencias más comunes entre tu extracto y tus registros 👇\n\n1. Depósito en camino\n2. Pago o cheque en camino\n3. Comisiones, intereses e impuestos del banco\n4. Movimiento que olvidaste anotar\n5. Movimiento anotado dos veces\n6. Error de digitación (540.000 en vez de 450.000)\n7. Movimiento que no reconoces: se pregunta al banco\n\nDesliza para ver cómo se reconoce cada una y qué se elige en la plantilla del kit.\n\nGuarda la publicación para tu próxima conciliación 📌\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p02"
  },
  {
   "id": "C05",
@@ -275,7 +221,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C05\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C05",
   "instagram": "Escucharla de verdad en 4 gestos.\n\n1. Suelta lo que tienes en la mano.\n2. Ponte a su altura.\n3. Repite lo que entendiste.\n4. Haz una sola pregunta curiosa.\n\nCada gesto está explicado con un ejemplo en el capítulo 3 de la guía.\n\n¿Cuál de los cuatro te cuesta más?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": "Escucharla de verdad en 4 gestos.\n\n1. Suelta lo que tienes en la mano.\n2. Ponte a su altura.\n3. Repite lo que entendiste.\n4. Haz una sola pregunta curiosa.\n\n¿Cuál de los cuatro te cuesta más?",
-  "whatsapp_estado": "Escucharla de verdad en 4 gestos.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Escucharla de verdad en 4 gestos.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C05\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C05"
  },
  {
   "id": "K03",
@@ -292,26 +239,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p03",
   "facebook": "Así se ve un mes que cuadra, en el ejemplo resuelto del kit.\n\nLos datos son inventados («Tienda Ejemplo S.A.S.»). La hoja 4 te muestra 4 pasos: si tu extracto está completo, el saldo del banco ajustado, el saldo de tus registros ajustado y el resultado.\n\nCuando la diferencia es 0,00 y no queda nada pendiente, aparece el mensaje ¡CUADRA! Si no cuadra, el mismo mensaje te dice qué falta.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p03",
-  "instagram": "Así se ve un mes que cuadra, en el ejemplo resuelto del kit.\n\nLos datos son inventados («Tienda Ejemplo S.A.S.»). La hoja 4 te muestra 4 pasos: si tu extracto está completo, el saldo del banco ajustado, el saldo de tus registros ajustado y el resultado.\n\nCuando la diferencia es 0,00 y no queda nada pendiente, aparece el mensaje ¡CUADRA! Si no cuadra, el mismo mensaje te dice qué falta.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V06",
-  "fecha": "2026-12-23",
-  "hora": "15:30",
-  "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · Hablemos claro (en línea, materiales, precio)",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V06/reel.mp4"
-  ],
-  "portada": "contenido/media/V06/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V06",
-  "facebook": "Hablemos claro antes de que decidas 👇\n\n• Es un curso en línea: no es presencial. Recibes el acceso digital en tu correo.\n• Los materiales no están incluidos: se compran aparte. El curso incluye la lista de materiales y la de proveedores.\n• Cuando lo revisé (18 de diciembre) costaba $120.900 COP, o 12 cuotas de $10.075 con tarjeta de crédito. Hotmart muestra el valor final antes de pagar.\n• Tiene garantía de 7 días; las condiciones están en la página del curso.\n• Hotmart ofrece tarjeta, Nequi y efectivo, según lo que muestre al pagar.\n\nSi esto encaja contigo, mira el enlace. Si no, no pasa nada 🙂\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V06",
-  "instagram": "Hablemos claro antes de que decidas 👇\n\n• Es un curso en línea: no es presencial. Recibes el acceso digital en tu correo.\n• Los materiales no están incluidos: se compran aparte. El curso incluye la lista de materiales y la de proveedores.\n• Cuando lo revisé (18 de diciembre) costaba $120.900 COP, o 12 cuotas de $10.075 con tarjeta de crédito. Hotmart muestra el valor final antes de pagar.\n• Tiene garantía de 7 días; las condiciones están en la página del curso.\n• Hotmart ofrece tarjeta, Nequi y efectivo, según lo que muestre al pagar.\n\nSi esto encaja contigo, mira el enlace. Si no, no pasa nada 🙂\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p03",
+  "instagram": "Así se ve un mes que cuadra, en el ejemplo resuelto del kit.\n\nLos datos son inventados («Tienda Ejemplo S.A.S.»). La hoja 4 te muestra 4 pasos: si tu extracto está completo, el saldo del banco ajustado, el saldo de tus registros ajustado y el resultado.\n\nCuando la diferencia es 0,00 y no queda nada pendiente, aparece el mensaje ¡CUADRA! Si no cuadra, el mismo mensaje te dice qué falta.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p03"
  },
  {
   "id": "I06",
@@ -335,7 +265,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I06\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I06",
   "instagram": "“Me siento fea.” Tu hija te lo dice y no sabes qué responder.\n\nPuedes empezar por agradecerle que te lo cuente: “Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”\n\nLa pregunta final abre la conversación sobre lo que pasó, sin discutir su imagen.\n\n¿Te ha dicho algo parecido? ¿Cómo respondiste?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“Me siento fea.” Tu hija te lo dice y no sabes qué responder.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“Me siento fea.” Tu hija te lo dice y no sabes qué responder.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I06\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I06"
  },
  {
   "id": "K15",
@@ -352,8 +283,9 @@
   "portada": "contenido/media/K15/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K15",
   "facebook": "Concilia tu cuenta en 5 pasos con la plantilla de Excel del kit 👇\n\n1. Llena la hoja 1_Datos (solo las celdas amarillas: son 7 datos, unos 2 minutos)\n2. Pega el extracto del banco en 2_Extracto\n3. Pega tus registros en 3_Registros\n4. Decide qué es cada movimiento marcado con la lista desplegable\n5. Lee 4_Conciliación: si la diferencia es 0,00 y no quedan alertas, dice ¡CUADRA!\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K15",
-  "instagram": "Concilia tu cuenta en 5 pasos con la plantilla de Excel del kit 👇\n\n1. Llena la hoja 1_Datos (solo las celdas amarillas: son 7 datos, unos 2 minutos)\n2. Pega el extracto del banco en 2_Extracto\n3. Pega tus registros en 3_Registros\n4. Decide qué es cada movimiento marcado con la lista desplegable\n5. Lee 4_Conciliación: si la diferencia es 0,00 y no quedan alertas, dice ¡CUADRA!\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K15",
+  "instagram": "Concilia tu cuenta en 5 pasos con la plantilla de Excel del kit 👇\n\n1. Llena la hoja 1_Datos (solo las celdas amarillas: son 7 datos, unos 2 minutos)\n2. Pega el extracto del banco en 2_Extracto\n3. Pega tus registros en 3_Registros\n4. Decide qué es cada movimiento marcado con la lista desplegable\n5. Lee 4_Conciliación: si la diferencia es 0,00 y no quedan alertas, dice ¡CUADRA!\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K15"
  },
  {
   "id": "K04",
@@ -370,31 +302,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p04",
   "facebook": "Pregunta rápida: ¿cuál de estas diferencias te aparece más al conciliar?\n\n1️⃣ Un depósito en camino\n2️⃣ Un cheque o pago en camino\n3️⃣ Comisiones del banco\n4️⃣ Un movimiento que olvidé anotar\n\nResponde con el número 👇\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "instagram": "Pregunta rápida: ¿cuál de estas diferencias te aparece más al conciliar?\n\n1️⃣ Un depósito en camino\n2️⃣ Un cheque o pago en camino\n3️⃣ Comisiones del banco\n4️⃣ Un movimiento que olvidé anotar\n\nResponde con el número 👇\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V09",
-  "fecha": "2026-12-24",
-  "hora": "15:30",
-  "formato": "carousel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · Materiales básicos para tu primera vela",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V09/slide-1.jpg",
-   "contenido/media/V09/slide-2.jpg",
-   "contenido/media/V09/slide-3.jpg",
-   "contenido/media/V09/slide-4.jpg",
-   "contenido/media/V09/slide-5.jpg",
-   "contenido/media/V09/slide-6.jpg",
-   "contenido/media/V09/slide-7.jpg"
-  ],
-  "portada": null,
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V09",
-  "facebook": "Materiales básicos para tu primera vela 🕯️ Compra poco, prueba y ajusta.\n\n1. Cera para velas (de soya, de parafina u otras).\n2. Mecha del tamaño correcto: se escoge según el ancho del recipiente.\n3. Recipiente resistente al calor: vidrio, metal o cerámica.\n4. Esencia y colorante hechos para velas, en las cantidades que indique el fabricante.\n5. Herramientas: balanza, termómetro, olla para baño María y una jarra para verter.\n\nGuarda la publicación para tu lista de compras 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #Manualidades #Emprendimiento",
-  "facebook_comentario": "El curso trae una lista de proveedores y te enseña a planear tu inversión (los materiales se compran aparte): https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V09",
-  "instagram": "Materiales básicos para tu primera vela 🕯️ Compra poco, prueba y ajusta.\n\n1. Cera para velas (de soya, de parafina u otras).\n2. Mecha del tamaño correcto: se escoge según el ancho del recipiente.\n3. Recipiente resistente al calor: vidrio, metal o cerámica.\n4. Esencia y colorante hechos para velas, en las cantidades que indique el fabricante.\n5. Herramientas: balanza, termómetro, olla para baño María y una jarra para verter.\n\nGuarda la publicación para tu lista de compras 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas #jabonesartesanales"
+  "instagram": "Pregunta rápida: ¿cuál de estas diferencias te aparece más al conciliar?\n\n1️⃣ Un depósito en camino\n2️⃣ Un cheque o pago en camino\n3️⃣ Comisiones del banco\n4️⃣ Un movimiento que olvidé anotar\n\nResponde con el número 👇\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K04",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K04"
  },
  {
   "id": "I07",
@@ -418,7 +328,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I07\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I07",
   "instagram": "Esta noche no tiene que salir perfecta.\n\nDiez minutos de atención real, sin celular en la mano, valen más que dos horas a medias.\n\nTu hija no recuerda si la casa estaba ordenada. Recuerda si te interesaste por ella.\n\nFeliz Nochebuena.\n\n¿Cuál es el momento que más disfrutas con tu hija en estas fechas?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Esta noche no tiene que salir perfecta.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Esta noche no tiene que salir perfecta.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I07\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I07"
  },
  {
   "id": "K05",
@@ -441,26 +352,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p05",
   "facebook": "Concilia tu cuenta bancaria en 5 pasos, con la plantilla de Excel del kit 👇\n\n1. Llena «1_Datos»: solo las celdas amarillas. Son 7 datos y tardas 2 minutos.\n2. Pega el extracto en «2_Extracto».\n3. Pega tus registros en «3_Registros».\n4. Decide qué es cada ⚠ con la lista desplegable.\n5. Lee «4_Conciliación»: si la diferencia es 0,00 y no quedan ⚠, dice ¡CUADRA!\n\nSi no cuadra, el mensaje te dice qué falta. Guarda esta publicación 📌\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p05",
-  "instagram": "Concilia tu cuenta bancaria en 5 pasos, con la plantilla de Excel del kit 👇\n\n1. Llena «1_Datos»: solo las celdas amarillas. Son 7 datos y tardas 2 minutos.\n2. Pega el extracto en «2_Extracto».\n3. Pega tus registros en «3_Registros».\n4. Decide qué es cada ⚠ con la lista desplegable.\n5. Lee «4_Conciliación»: si la diferencia es 0,00 y no quedan ⚠, dice ¡CUADRA!\n\nSi no cuadra, el mensaje te dice qué falta. Guarda esta publicación 📌\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V03",
-  "fecha": "2026-12-25",
-  "hora": "15:30",
-  "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · 20 jabones artesanales",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V03/reel.mp4"
-  ],
-  "portada": "contenido/media/V03/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V03",
-  "facebook": "20 jabones artesanales para practicar 🧼\n\nAlgunos: café, avena y miel, carbón activado, lavanda y cúrcuma.\n\nVienen dentro del curso en línea, junto con las técnicas de velas y las lecciones de costos. Los materiales se compran aparte.\n\nGuarda el video para tu próxima práctica 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V03",
-  "instagram": "20 jabones artesanales para practicar 🧼\n\nAlgunos: café, avena y miel, carbón activado, lavanda y cúrcuma.\n\nVienen dentro del curso en línea, junto con las técnicas de velas y las lecciones de costos. Los materiales se compran aparte.\n\nGuarda el video para tu próxima práctica 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p05",
+  "instagram": "Concilia tu cuenta bancaria en 5 pasos, con la plantilla de Excel del kit 👇\n\n1. Llena «1_Datos»: solo las celdas amarillas. Son 7 datos y tardas 2 minutos.\n2. Pega el extracto en «2_Extracto».\n3. Pega tus registros en «3_Registros».\n4. Decide qué es cada ⚠ con la lista desplegable.\n5. Lee «4_Conciliación»: si la diferencia es 0,00 y no quedan ⚠, dice ¡CUADRA!\n\nSi no cuadra, el mensaje te dice qué falta. Guarda esta publicación 📌\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p05"
  },
  {
   "id": "R08",
@@ -484,7 +378,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R08\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R08",
   "instagram": "En fechas como hoy, la ausencia de mamá puede notarse más.\n\nSi tu hija te dice “Extraño a mamá”, puedes responder: “Es normal extrañarla. Puedes decírmelo cuando quieras; aquí hay espacio para eso.”\n\nLa guía lo resume así: valida lo que siente, sea tristeza, rabia, culpa o extrañar. Todo es válido. Y evita hablar mal de su mamá delante de ella.\n\nSi la tristeza dura varias semanas, conviene buscar apoyo profesional.\n\n¿Cómo acompañas a tu hija cuando extraña?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "En fechas como hoy, la ausencia de mamá puede notarse más.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "En fechas como hoy, la ausencia de mamá puede notarse más.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R08\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R08"
  },
  {
   "id": "K17",
@@ -501,8 +396,9 @@
   "portada": "contenido/media/K17/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K17",
   "facebook": "La regla del 9 🔎\n\nAnotaste 540.000, pero el banco dice 450.000. La diferencia es 90.000, y 90.000 = 9 × 10.000.\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar.\n\nEs una pista, no una prueba: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Está en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para cuando lo necesites 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K17",
-  "instagram": "La regla del 9 🔎\n\nAnotaste 540.000, pero el banco dice 450.000. La diferencia es 90.000, y 90.000 = 9 × 10.000.\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar.\n\nEs una pista, no una prueba: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Está en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para cuando lo necesites 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K17",
+  "instagram": "La regla del 9 🔎\n\nAnotaste 540.000, pero el banco dice 450.000. La diferencia es 90.000, y 90.000 = 9 × 10.000.\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar.\n\nEs una pista, no una prueba: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Está en el Bonus 2 del kit: Detective de diferencias.\n\nGuarda el video para cuando lo necesites 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K17"
  },
  {
   "id": "K06",
@@ -519,26 +415,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p06",
   "facebook": "Pista de detective: la regla del 9 🔎\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar. Ejemplo: anotaste 540.000 y el banco dice 450.000. La diferencia es 90.000, que es 9 × 10.000.\n\nOjo: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Es una pista, no una prueba.\n\nEsta regla viene en el Bonus 2 del kit: Detective de diferencias.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p06",
-  "instagram": "Pista de detective: la regla del 9 🔎\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar. Ejemplo: anotaste 540.000 y el banco dice 450.000. La diferencia es 90.000, que es 9 × 10.000.\n\nOjo: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Es una pista, no una prueba.\n\nEsta regla viene en el Bonus 2 del kit: Detective de diferencias.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V10",
-  "fecha": "2026-12-26",
-  "hora": "15:30",
-  "formato": "image",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · 3 preguntas antes de comprar un curso en línea",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V10/slide-1.jpg"
-  ],
-  "portada": null,
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V10",
-  "facebook": "3 preguntas antes de comprar un curso en línea 👇\n\n1. ¿Puedo dedicarle tiempo a mi ritmo?\n2. ¿Tengo presupuesto para los materiales?\n3. ¿Lo quiero para un hobby o para vender?\n\nSi las respondes con calma, decides mejor. Y si no es el momento, está bien.\n\nHablo del curso de velas y jabones artesanales: es en línea y los materiales se compran aparte.\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #Manualidades #Emprendimiento",
-  "facebook_comentario": "Si quieres ver lo que incluye, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V10",
-  "instagram": "3 preguntas antes de comprar un curso en línea 👇\n\n1. ¿Puedo dedicarle tiempo a mi ritmo?\n2. ¿Tengo presupuesto para los materiales?\n3. ¿Lo quiero para un hobby o para vender?\n\nSi las respondes con calma, decides mejor. Y si no es el momento, está bien.\n\nHablo del curso de velas y jabones artesanales: es en línea y los materiales se compran aparte.\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas #jabonesartesanales"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p06",
+  "instagram": "Pista de detective: la regla del 9 🔎\n\nSi la diferencia se divide exacto entre 9, quizá cambiaste dos dígitos al digitar. Ejemplo: anotaste 540.000 y el banco dice 450.000. La diferencia es 90.000, que es 9 × 10.000.\n\nOjo: 1 de cada 9 diferencias se divide entre 9 por pura casualidad. Es una pista, no una prueba.\n\nEsta regla viene en el Bonus 2 del kit: Detective de diferencias.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p06"
  },
  {
   "id": "C09",
@@ -562,11 +441,12 @@
   "fecha_grupos": null,
   "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C09",
   "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C09",
-  "facebook": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nUna guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.\n\nY 5 bonos de 39 páginas en total, para imprimir y llenar a mano.\n\nPrecio: $24.900 COP, pago único. Garantía de 7 días desde Hotmart. Llega en PDF a tu correo apenas se confirma el pago.\n\n¿Qué momento con tu hija quisieras tener más resuelto?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nPara pedirla, escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros",
+  "facebook": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nUna guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.\n\nY 5 bonos de 39 páginas en total, para imprimir y llenar a mano.\n\nPrecio: $24.900 COP, pago único. Garantía de 7 días: si no es lo que esperabas, escríbenos por WhatsApp. La descarga es al instante, apenas se aprueba el pago.\n\n¿Qué momento con tu hija quisieras tener más resuelto?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nPara pedirla, escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros",
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C09\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C09",
-  "instagram": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nUna guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.\n\nY 5 bonos de 39 páginas en total, para imprimir y llenar a mano.\n\nPrecio: $24.900 COP, pago único. Garantía de 7 días desde Hotmart. Llega en PDF a tu correo apenas se confirma el pago.\n\n¿Qué momento con tu hija quisieras tener más resuelto?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
+  "instagram": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nUna guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.\n\nY 5 bonos de 39 páginas en total, para imprimir y llenar a mano.\n\nPrecio: $24.900 COP, pago único. Garantía de 7 días: si no es lo que esperabas, escríbenos por WhatsApp. La descarga es al instante, apenas se aprueba el pago.\n\n¿Qué momento con tu hija quisieras tener más resuelto?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Esto es lo que trae «Criar a mi hija siendo padre soltero».\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C09\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C09"
  },
  {
   "id": "K07",
@@ -582,27 +462,10 @@
   ],
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p07",
-  "facebook": "Concilia tu banco en 30 minutos: kit para pequeños negocios y trabajadores independientes.\n\nIncluye:\n✔ Plantilla de Excel de 8 hojas que te dice si cuadra\n✔ Ejemplo resuelto para practicar\n✔ Guía en PDF de 18 páginas\n✔ Hoja «Empieza aquí»: tu mapa de 1 página\n✔ Bonus 1: Checklist de cierre mensual\n✔ Bonus 2: Detective de diferencias\n✔ Bonus 3: 6 mensajes listos para copiar\n\nUS$14,90, pago único. Garantía de 7 días.\n\nLos 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. Está pensado para cuentas de ahorro y corriente, no para tarjetas de crédito.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p07",
-  "instagram": "Concilia tu banco en 30 minutos: kit para pequeños negocios y trabajadores independientes.\n\nIncluye:\n✔ Plantilla de Excel de 8 hojas que te dice si cuadra\n✔ Ejemplo resuelto para practicar\n✔ Guía en PDF de 18 páginas\n✔ Hoja «Empieza aquí»: tu mapa de 1 página\n✔ Bonus 1: Checklist de cierre mensual\n✔ Bonus 2: Detective de diferencias\n✔ Bonus 3: 6 mensajes listos para copiar\n\nUS$14,90, pago único. Garantía de 7 días.\n\nLos 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. Está pensado para cuentas de ahorro y corriente, no para tarjetas de crédito.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V01",
-  "fecha": "2026-12-27",
-  "hora": "15:30",
-  "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · Cuenta, Crea, Cobra",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V01/reel.mp4"
-  ],
-  "portada": "contenido/media/V01/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V01",
-  "facebook": "Tres pasos para ordenar lo que aprenderás en el curso: Cuenta, Crea, Cobra 🕯️\n\n1. Cuenta: cuánto dinero necesitas para empezar y dónde comprar tus materiales.\n2. Crea: tu primera vela y tu primer jabón, paso a paso.\n3. Cobra: calculadoras de costos y presupuesto, y tu punto de equilibrio.\n\nSin experiencia previa y a tu ritmo.\n\nGuarda el video para cuando quieras empezar 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V01",
-  "instagram": "Tres pasos para ordenar lo que aprenderás en el curso: Cuenta, Crea, Cobra 🕯️\n\n1. Cuenta: cuánto dinero necesitas para empezar y dónde comprar tus materiales.\n2. Crea: tu primera vela y tu primer jabón, paso a paso.\n3. Cobra: calculadoras de costos y presupuesto, y tu punto de equilibrio.\n\nSin experiencia previa y a tu ritmo.\n\nGuarda el video para cuando quieras empezar 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
+  "facebook": "Concilia tu banco en 30 minutos: kit para pequeños negocios y trabajadores independientes.\n\nIncluye:\n✔ Plantilla de Excel de 8 hojas que te dice si cuadra\n✔ Ejemplo resuelto para practicar\n✔ Guía en PDF de 18 páginas\n✔ Hoja «Empieza aquí»: tu mapa de 1 página\n✔ Bonus 1: Checklist de cierre mensual\n✔ Bonus 2: Detective de diferencias\n✔ Bonus 3: 6 mensajes listos para copiar\n\n$52.900 COP, pago único. Garantía de 7 días.\n\nLos 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. Está pensado para cuentas de ahorro y corriente, no para tarjetas de crédito.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p07",
+  "instagram": "Concilia tu banco en 30 minutos: kit para pequeños negocios y trabajadores independientes.\n\nIncluye:\n✔ Plantilla de Excel de 8 hojas que te dice si cuadra\n✔ Ejemplo resuelto para practicar\n✔ Guía en PDF de 18 páginas\n✔ Hoja «Empieza aquí»: tu mapa de 1 página\n✔ Bonus 1: Checklist de cierre mensual\n✔ Bonus 2: Detective de diferencias\n✔ Bonus 3: 6 mensajes listos para copiar\n\n$52.900 COP, pago único. Garantía de 7 días.\n\nLos 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. Está pensado para cuentas de ahorro y corriente, no para tarjetas de crédito.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p07"
  },
  {
   "id": "R10",
@@ -626,7 +489,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R10\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R10",
   "instagram": "La pausa del papá: 4 pasos para cuando sientes que vas a explotar.\n\n1. Respira lento, tres veces.\n2. Dilo en voz alta: “Estoy muy molesto, necesito dos minutos para calmarme y luego hablamos.”\n3. Aléjate un momento a un lugar seguro, lávate la cara o toma agua.\n4. Vuelve y retoma la conversación con voz baja.\n\nLos golpes, insultos, amenazas y humillaciones enseñan miedo, no conducta, y dañan la confianza que estás construyendo.\n\n¿Cuál es tu señal de que necesitas una pausa?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "La pausa del papá: 4 pasos para cuando sientes que vas a explotar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "La pausa del papá: 4 pasos para cuando sientes que vas a explotar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R10\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R10"
  },
  {
   "id": "K19",
@@ -643,8 +507,9 @@
   "portada": "contenido/media/K19/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K19",
   "facebook": "Tu checklist de cierre mensual, en 5 bloques ✅\n\nA · 5 min: antes de empezar\nB · 5 min: datos y movimientos\nC · 10 min: decisiones\nD · 5 min: verificación\nE · 5 min: cierre\n\nSuman unos 30 minutos de rutina. Es el Bonus 1 del kit. La primera vez puede tomar de 45 a 60 minutos.\n\nGuarda el video para tu próximo cierre 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K19",
-  "instagram": "Tu checklist de cierre mensual, en 5 bloques ✅\n\nA · 5 min: antes de empezar\nB · 5 min: datos y movimientos\nC · 10 min: decisiones\nD · 5 min: verificación\nE · 5 min: cierre\n\nSuman unos 30 minutos de rutina. Es el Bonus 1 del kit. La primera vez puede tomar de 45 a 60 minutos.\n\nGuarda el video para tu próximo cierre 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K19",
+  "instagram": "Tu checklist de cierre mensual, en 5 bloques ✅\n\nA · 5 min: antes de empezar\nB · 5 min: datos y movimientos\nC · 10 min: decisiones\nD · 5 min: verificación\nE · 5 min: cierre\n\nSuman unos 30 minutos de rutina. Es el Bonus 1 del kit. La primera vez puede tomar de 45 a 60 minutos.\n\nGuarda el video para tu próximo cierre 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K19"
  },
  {
   "id": "K08",
@@ -661,8 +526,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p08",
   "facebook": "Cuando la hoja no dice ¡CUADRA!, mira el tamaño de la diferencia 🔎\n\n• Igual a un movimiento: uno olvidado o anotado dos veces.\n• El doble de un movimiento: un ingreso anotado como gasto, o al revés.\n• Divisible entre 9: dos dígitos cambiados al digitar.\n• Un número redondo: un cero de más o de menos, o un cobro fijo del banco.\n\nSon pistas, no pruebas. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p08",
-  "instagram": "Cuando la hoja no dice ¡CUADRA!, mira el tamaño de la diferencia 🔎\n\n• Igual a un movimiento: uno olvidado o anotado dos veces.\n• El doble de un movimiento: un ingreso anotado como gasto, o al revés.\n• Divisible entre 9: dos dígitos cambiados al digitar.\n• Un número redondo: un cero de más o de menos, o un cobro fijo del banco.\n\nSon pistas, no pruebas. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p08",
+  "instagram": "Cuando la hoja no dice ¡CUADRA!, mira el tamaño de la diferencia 🔎\n\n• Igual a un movimiento: uno olvidado o anotado dos veces.\n• El doble de un movimiento: un ingreso anotado como gasto, o al revés.\n• Divisible entre 9: dos dígitos cambiados al digitar.\n• Un número redondo: un cero de más o de menos, o un cobro fijo del banco.\n\nSon pistas, no pruebas. Vienen en el Bonus 2 del kit: Detective de diferencias.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p08"
  },
  {
   "id": "C11",
@@ -692,7 +558,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C11\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C11",
   "instagram": "Perdiste la paciencia con tu hija. Así se repara.\n\nTodos los padres pierden la paciencia alguna vez. Lo que marca la diferencia es lo que haces después. Reparar le enseña a tu hija que equivocarse no rompe una relación.\n\n1. Cálmate primero. 2. Nombra lo que pasó. 3. Pide disculpas sin “peros”. 4. Pregúntale cómo se sintió y escúchala.\n\n¿Alguna vez le has pedido disculpas a tu hija? ¿Cómo lo hiciste?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": "Perdiste la paciencia con tu hija. Así se repara.\n\nTodos los padres pierden la paciencia alguna vez. Lo que marca la diferencia es lo que haces después. Reparar le enseña a tu hija que equivocarse no rompe una relación.\n\n1. Cálmate primero. 2. Nombra lo que pasó. 3. Pide disculpas sin “peros”. 4. Pregúntale cómo se sintió y escúchala.\n\n¿Alguna vez le has pedido disculpas a tu hija? ¿Cómo lo hiciste?",
-  "whatsapp_estado": "Perdiste la paciencia con tu hija. Así se repara.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Perdiste la paciencia con tu hija. Así se repara.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C11\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C11"
  },
  {
   "id": "K09",
@@ -715,26 +582,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p09",
   "facebook": "Checklist de cierre mensual, en 5 bloques 📋\n\nA · Antes de empezar (5 min)\nB · Datos y movimientos (5 min)\nC · Decisiones (10 min)\nD · Verificación (5 min)\nE · Cierre (5 min)\n\nTiempo total de la rutina: unos 30 minutos. Desliza para ver cada bloque y guarda la publicación para tu próximo cierre 📌\n\nEs el Bonus 1 del kit.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p09",
-  "instagram": "Checklist de cierre mensual, en 5 bloques 📋\n\nA · Antes de empezar (5 min)\nB · Datos y movimientos (5 min)\nC · Decisiones (10 min)\nD · Verificación (5 min)\nE · Cierre (5 min)\n\nTiempo total de la rutina: unos 30 minutos. Desliza para ver cada bloque y guarda la publicación para tu próximo cierre 📌\n\nEs el Bonus 1 del kit.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
- },
- {
-  "id": "V05",
-  "fecha": "2026-12-29",
-  "hora": "15:30",
-  "formato": "reel",
-  "tema": "V",
-  "oferta": false,
-  "fuente": "Curso velas y jabones · Qué incluye",
-  "campana": "velas",
-  "medios": [
-   "contenido/media/V05/reel.mp4"
-  ],
-  "portada": "contenido/media/V05/cover.jpg",
-  "enlace_landing": "https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V05",
-  "facebook": "Qué incluye el curso de velas y jabones artesanales 👇\n\n• Velas, jabones y emprendimiento en un mismo curso en línea\n• Más de 120 clases y más de 21 horas\n• 18 bonos, por ejemplo: bombas de baño, bálsamo labial, velas navideñas y saponificación en frío\n• Lista de proveedores, comunidad de apoyo y certificado internacional\n\nLos materiales no están incluidos: se compran aparte.\n\nGuarda el video para compartirlo con quien quiera aprender 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 El enlace del curso está en el primer comentario.\n\n#VelasArtesanales #JabonesArtesanales #Manualidades",
-  "facebook_comentario": "Mira lo que incluye el curso, el precio y cómo se paga: https://manitasvelasjabones.lovable.app/?utm_source=facebook&utm_medium=organic&utm_campaign=curso_velas&utm_content=V05",
-  "instagram": "Qué incluye el curso de velas y jabones artesanales 👇\n\n• Velas, jabones y emprendimiento en un mismo curso en línea\n• Más de 120 clases y más de 21 horas\n• 18 bonos, por ejemplo: bombas de baño, bálsamo labial, velas navideñas y saponificación en frío\n• Lista de proveedores, comunidad de apoyo y certificado internacional\n\nLos materiales no están incluidos: se compran aparte.\n\nGuarda el video para compartirlo con quien quiera aprender 📌\n\nTransparencia: soy afiliado de este curso; si compras con mi enlace, recibo una comisión. El curso lo produce MAPO AGENCY LLC y el pago lo procesa Hotmart.\n\n👉 Enlace en la biografía.\n\n#velasartesanales #jabonesartesanales #manualidades #emprendimiento #velasaromaticas #hechoamano #cursoonline #velasnavideñas"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p09",
+  "instagram": "Checklist de cierre mensual, en 5 bloques 📋\n\nA · Antes de empezar (5 min)\nB · Datos y movimientos (5 min)\nC · Decisiones (10 min)\nD · Verificación (5 min)\nE · Cierre (5 min)\n\nTiempo total de la rutina: unos 30 minutos. Desliza para ver cada bloque y guarda la publicación para tu próximo cierre 📌\n\nEs el Bonus 1 del kit.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p09"
  },
  {
   "id": "I12",
@@ -758,7 +608,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I12\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I12",
   "instagram": "“Nadie me entiende.” Una respuesta para cuando tu hija se siente sola con lo que le pasa.\n\nPuedes decirle: “Cuéntame lo que sientes; quiero entenderte, aunque me demore.”\n\nLas frases difíciles suelen esconder una necesidad: ser escuchada, descansar o sentirse segura.\n\n¿Qué le dices tú cuando siente que nadie la entiende?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“Nadie me entiende.” Una respuesta para cuando tu hija se siente sola con lo que le pasa.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“Nadie me entiende.” Una respuesta para cuando tu hija se siente sola con lo que le pasa.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I12\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I12"
  },
  {
   "id": "K18",
@@ -775,8 +626,9 @@
   "portada": "contenido/media/K18/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K18",
   "facebook": "Una diferencia de $320.000 que no era un error 👇\n\n28 de octubre: giras un cheque y lo anotas ese mismo día.\n1 de noviembre: el banco cobra el cheque.\n\nAl empezar noviembre, las dos listas se diferencian justo en $320.000, el valor del cheque. En la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K18",
-  "instagram": "Una diferencia de $320.000 que no era un error 👇\n\n28 de octubre: giras un cheque y lo anotas ese mismo día.\n1 de noviembre: el banco cobra el cheque.\n\nAl empezar noviembre, las dos listas se diferencian justo en $320.000, el valor del cheque. En la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K18",
+  "instagram": "Una diferencia de $320.000 que no era un error 👇\n\n28 de octubre: giras un cheque y lo anotas ese mismo día.\n1 de noviembre: el banco cobra el cheque.\n\nAl empezar noviembre, las dos listas se diferencian justo en $320.000, el valor del cheque. En la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\nGuarda el video para tu próxima conciliación 📌\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K18"
  },
  {
   "id": "K10",
@@ -793,8 +645,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p10",
   "facebook": "6 mensajes listos para copiar y pegar, para esos momentos en los que toca escribir 👇\n\n1. Al banco: un cobro que no reconozco\n2. Al banco: un depósito que no aparece\n3. A un cliente: dice que pagó y no veo el pago\n4. A un proveedor: ¿ya cobró mi cheque o pago?\n5. A tu contador: entrega de la conciliación\n6. Al banco: pedir el extracto de un mes\n\nCambias lo que está entre [corchetes] y listo. Son el Bonus 3 del kit.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p10",
-  "instagram": "6 mensajes listos para copiar y pegar, para esos momentos en los que toca escribir 👇\n\n1. Al banco: un cobro que no reconozco\n2. Al banco: un depósito que no aparece\n3. A un cliente: dice que pagó y no veo el pago\n4. A un proveedor: ¿ya cobró mi cheque o pago?\n5. A tu contador: entrega de la conciliación\n6. Al banco: pedir el extracto de un mes\n\nCambias lo que está entre [corchetes] y listo. Son el Bonus 3 del kit.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p10",
+  "instagram": "6 mensajes listos para copiar y pegar, para esos momentos en los que toca escribir 👇\n\n1. Al banco: un cobro que no reconozco\n2. Al banco: un depósito que no aparece\n3. A un cliente: dice que pagó y no veo el pago\n4. A un proveedor: ¿ya cobró mi cheque o pago?\n5. A tu contador: entrega de la conciliación\n6. Al banco: pedir el extracto de un mes\n\nCambias lo que está entre [corchetes] y listo. Son el Bonus 3 del kit.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p10"
  },
  {
   "id": "R13",
@@ -818,7 +671,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R13\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R13",
   "instagram": "“Todo me sale mal.” Qué decirle a tu hija después de un mal día.\n\nPrueba con: “Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”\n\nPrimero reconoces el día. Después la ayudas a encontrar algo que sí funcionó.\n\n¿Qué es lo mejor y lo más difícil del día de tu hija hoy?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“Todo me sale mal.” Qué decirle a tu hija después de un mal día.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“Todo me sale mal.” Qué decirle a tu hija después de un mal día.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R13\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R13"
  },
  {
   "id": "K11",
@@ -835,8 +689,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p11",
   "facebook": "Un ejemplo de los 6 mensajes del Bonus 3: el depósito que no aparece 👆\n\nPuedes copiarlo y cambiar lo que está entre [corchetes]. Incluye la fecha, el valor y la referencia del pago.\n\nY recuerda: nunca envíes claves, códigos ni tu número de cuenta completo por mensajes. Usa siempre los canales oficiales de tu banco.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p11",
-  "instagram": "Un ejemplo de los 6 mensajes del Bonus 3: el depósito que no aparece 👆\n\nPuedes copiarlo y cambiar lo que está entre [corchetes]. Incluye la fecha, el valor y la referencia del pago.\n\nY recuerda: nunca envíes claves, códigos ni tu número de cuenta completo por mensajes. Usa siempre los canales oficiales de tu banco.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p11",
+  "instagram": "Un ejemplo de los 6 mensajes del Bonus 3: el depósito que no aparece 👆\n\nPuedes copiarlo y cambiar lo que está entre [corchetes]. Incluye la fecha, el valor y la referencia del pago.\n\nY recuerda: nunca envíes claves, códigos ni tu número de cuenta completo por mensajes. Usa siempre los canales oficiales de tu banco.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p11"
  },
  {
   "id": "I14",
@@ -860,7 +715,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I14\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I14",
   "instagram": "Una frase para cerrar el año con tu hija.\n\n“No necesitas ser perfecta para que te quiera. Te quiero incluso en los días difíciles.”\n\nDila con tus propias palabras. Una frase sincera pesa más que una perfecta.\n\n¿Qué frase le quieres decir a tu hija en este nuevo año?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Una frase para cerrar el año con tu hija.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Una frase para cerrar el año con tu hija.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I14\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I14"
  },
  {
   "id": "K20",
@@ -877,8 +733,9 @@
   "portada": "contenido/media/K20/cover.jpg",
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K20",
   "facebook": "Qué trae el kit Concilia tu Banco en 30 Minutos 👇\n\n• Plantilla de Excel de 8 hojas que te dice si cuadra\n• Ejemplo resuelto para practicar\n• Guía en PDF de 18 páginas\n• 3 bonos: checklist de cierre mensual, detective de diferencias y 6 mensajes listos\n\nHablemos claro: los 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. No es para tarjetas de crédito y se usa en computador con Excel 2010 o más nuevo.\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K20",
-  "instagram": "Qué trae el kit Concilia tu Banco en 30 Minutos 👇\n\n• Plantilla de Excel de 8 hojas que te dice si cuadra\n• Ejemplo resuelto para practicar\n• Guía en PDF de 18 páginas\n• 3 bonos: checklist de cierre mensual, detective de diferencias y 6 mensajes listos\n\nHablemos claro: los 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. No es para tarjetas de crédito y se usa en computador con Excel 2010 o más nuevo.\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K20",
+  "instagram": "Qué trae el kit Concilia tu Banco en 30 Minutos 👇\n\n• Plantilla de Excel de 8 hojas que te dice si cuadra\n• Ejemplo resuelto para practicar\n• Guía en PDF de 18 páginas\n• 3 bonos: checklist de cierre mensual, detective de diferencias y 6 mensajes listos\n\nHablemos claro: los 30 minutos son la meta de la rutina mensual; la primera vez puede tomar de 45 a 60 minutos. No es para tarjetas de crédito y se usa en computador con Excel 2010 o más nuevo.\n\nMaterial educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=K20"
  },
  {
   "id": "K12",
@@ -895,8 +752,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p12",
   "facebook": "Una diferencia de $320.000 que no era un error 👆\n\nEra un cheque girado el 28 de octubre y anotado ese mismo día. El banco lo cobró el 1 de noviembre. Al empezar noviembre, las dos listas se diferencian justo en $320.000: el valor del cheque.\n\nEn la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p12",
-  "instagram": "Una diferencia de $320.000 que no era un error 👆\n\nEra un cheque girado el 28 de octubre y anotado ese mismo día. El banco lo cobró el 1 de noviembre. Al empezar noviembre, las dos listas se diferencian justo en $320.000: el valor del cheque.\n\nEn la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p12",
+  "instagram": "Una diferencia de $320.000 que no era un error 👆\n\nEra un cheque girado el 28 de octubre y anotado ese mismo día. El banco lo cobró el 1 de noviembre. Al empezar noviembre, las dos listas se diferencian justo en $320.000: el valor del cheque.\n\nEn la plantilla del kit se marca «¿Del mes anterior? Sí» y todo se empareja.\n\nEjemplo con datos inventados (Tienda Ejemplo S.A.S.).\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p12"
  },
  {
   "id": "C15",
@@ -928,7 +786,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C15\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C15",
   "instagram": "Año nuevo: tu primera semana con tu hija, paso a paso.\n\nEl plan de 30 días de la guía propone un paso pequeño por día, de 5 a 15 minutos. Esta es la semana 1, la de conexión.\n\nSi un día no puedes, sigue con el siguiente.\n\n¿Con cuál día vas a empezar?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": "Año nuevo: tu primera semana con tu hija, paso a paso.\n\nSi un día no puedes, sigue con el siguiente.\n\n¿Con cuál día vas a empezar?",
-  "whatsapp_estado": "Año nuevo: tu primera semana con tu hija, paso a paso.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Año nuevo: tu primera semana con tu hija, paso a paso.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C15\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C15"
  },
  {
   "id": "K13",
@@ -945,8 +804,9 @@
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p13",
   "facebook": "Hablemos claro: lo que este kit no es.\n\n✕ No reemplaza a un contador: él decide cómo registrar cada cosa según las normas de tu país.\n✕ No es para tarjetas de crédito: está pensado para cuentas de ahorro y corriente.\n✕ Se usa en computador con Excel 2010 o más nuevo. No está probada en Google Sheets ni en el celular.\n✕ Los 30 minutos son la meta de la rutina mensual con tus registros al día. La primera vez puede tomar de 45 a 60 minutos.\n\nEs material educativo, pensado para pequeños negocios y trabajadores independientes.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p13",
-  "instagram": "Hablemos claro: lo que este kit no es.\n\n✕ No reemplaza a un contador: él decide cómo registrar cada cosa según las normas de tu país.\n✕ No es para tarjetas de crédito: está pensado para cuentas de ahorro y corriente.\n✕ Se usa en computador con Excel 2010 o más nuevo. No está probada en Google Sheets ni en el celular.\n✕ Los 30 minutos son la meta de la rutina mensual con tus registros al día. La primera vez puede tomar de 45 a 60 minutos.\n\nEs material educativo, pensado para pequeños negocios y trabajadores independientes.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p13",
+  "instagram": "Hablemos claro: lo que este kit no es.\n\n✕ No reemplaza a un contador: él decide cómo registrar cada cosa según las normas de tu país.\n✕ No es para tarjetas de crédito: está pensado para cuentas de ahorro y corriente.\n✕ Se usa en computador con Excel 2010 o más nuevo. No está probada en Google Sheets ni en el celular.\n✕ Los 30 minutos son la meta de la rutina mensual con tus registros al día. La primera vez puede tomar de 45 a 60 minutos.\n\nEs material educativo, pensado para pequeños negocios y trabajadores independientes.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p13"
  },
  {
   "id": "R16",
@@ -970,7 +830,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R16\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R16",
   "instagram": "“No es justo.” Cómo responder sin entrar en la discusión.\n\nPuedes decirle: “Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”\n\nEscuchar antes de responder no significa aprobar. Significa que ella sabe que te importa lo que piensa.\n\n¿Cuándo fue la última vez que tu hija dijo “no es justo”?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“No es justo.” Cómo responder sin entrar en la discusión.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“No es justo.” Cómo responder sin entrar en la discusión.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R16\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R16"
  },
  {
   "id": "K14",
@@ -986,9 +847,10 @@
   ],
   "portada": null,
   "enlace_landing": "https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p14",
-  "facebook": "Concilia tu banco en 30 minutos: plantilla de Excel, guía, ejemplo resuelto y 3 bonos.\n\nUS$14,90, pago único. Garantía de 7 días.\n\nLa meta de la rutina mensual son 30 minutos; la primera vez puede tomar de 45 a 60. Está pensado para cuentas de ahorro y corriente. Material educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
-  "facebook_comentario": "Kit completo (US$14,90, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p14",
-  "instagram": "Concilia tu banco en 30 minutos: plantilla de Excel, guía, ejemplo resuelto y 3 bonos.\n\nUS$14,90, pago único. Garantía de 7 días.\n\nLa meta de la rutina mensual son 30 minutos; la primera vez puede tomar de 45 a 60. Está pensado para cuentas de ahorro y corriente. Material educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento"
+  "facebook": "Concilia tu banco en 30 minutos: plantilla de Excel, guía, ejemplo resuelto y 3 bonos.\n\n$52.900 COP, pago único. Garantía de 7 días.\n\nLa meta de la rutina mensual son 30 minutos; la primera vez puede tomar de 45 a 60. Está pensado para cuentas de ahorro y corriente. Material educativo: no reemplaza la asesoría de un contador.\n\n👉 El enlace del kit está en el primer comentario.\n\n#ConciliacionBancaria #PequeñosNegocios #Excel",
+  "facebook_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p14",
+  "instagram": "Concilia tu banco en 30 minutos: plantilla de Excel, guía, ejemplo resuelto y 3 bonos.\n\n$52.900 COP, pago único. Garantía de 7 días.\n\nLa meta de la rutina mensual son 30 minutos; la primera vez puede tomar de 45 a 60. Está pensado para cuentas de ahorro y corriente. Material educativo: no reemplaza la asesoría de un contador.\n\n👉 Enlace en la biografía.\n\n#conciliacionbancaria #pequeñosnegocios #emprendedores #pymes #excel #contabilidadbasica #finanzaspymes #emprendimiento",
+  "instagram_comentario": "Kit completo ($52.900 COP, pago único, garantía de 7 días): https://lufemaro01258791.github.io/concilia-tu-banco/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=kit_concilia&utm_content=p14"
  },
  {
   "id": "C17",
@@ -1018,7 +880,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C17\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C17",
   "instagram": "Poner un límite sin gritar: 4 pasos y un ejemplo.\n\n1. Describe. 2. Conecta. 3. Marca el límite. 4. Enseña y repara.\n\nPrimero se conecta y después se corrige. Cuando tu hija se siente escuchada, escucha mejor.\n\nEl ejemplo completo y 10 situaciones frecuentes están en el Bono 4.\n\n¿Qué límite es el que más te cuesta sostener en casa?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#disciplinapositiva #limitessanos #padresolteros #papasdehijas #crianzarespetuosa",
   "grupos": "Poner un límite sin gritar: 4 pasos y un ejemplo.\n\n1. Describe. 2. Conecta. 3. Marca el límite. 4. Enseña y repara.\n\nPrimero se conecta y después se corrige. Cuando tu hija se siente escuchada, escucha mejor.\n\n¿Qué límite es el que más te cuesta sostener en casa?",
-  "whatsapp_estado": "Poner un límite sin gritar: 4 pasos y un ejemplo.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Poner un límite sin gritar: 4 pasos y un ejemplo.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C17\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C17"
  },
  {
   "id": "I18",
@@ -1042,7 +905,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I18\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I18",
   "instagram": "“Déjame en paz.” Dar espacio también es una forma de acompañar.\n\nPuedes responder: “Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”\n\nLe dices dónde estás y que la conversación sigue abierta.\n\n¿Cómo manejas los portazos y los silencios?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "“Déjame en paz.” Dar espacio también es una forma de acompañar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "“Déjame en paz.” Dar espacio también es una forma de acompañar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I18\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I18"
  },
  {
   "id": "C19",
@@ -1073,7 +937,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C19\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C19",
   "instagram": "Las 6 reglas del cuerpo seguro que tu hija debe conocer.\n\nDilas muchas veces, con tus palabras y según su edad. Están explicadas en el capítulo 8 de la guía, junto con el mapa de adultos de confianza y una palabra clave familiar.\n\n¿Ya hablaste con tu hija sobre estas reglas?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#cuerposeguro #prevencion #papasdehijas #padresolteros #crianzarespetuosa",
   "grupos": "Las 6 reglas del cuerpo seguro que tu hija debe conocer.\n\n¿Ya hablaste con tu hija sobre estas reglas?",
-  "whatsapp_estado": "Las 6 reglas del cuerpo seguro que tu hija debe conocer.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Las 6 reglas del cuerpo seguro que tu hija debe conocer.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C19\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C19"
  },
  {
   "id": "R20",
@@ -1097,7 +962,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=B&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R20\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R20",
   "instagram": "Se acerca el regreso a clases. Así se crea una rutina en 4 pasos.\n\n1. Elige un solo momento difícil. Empieza por la mañana o por la noche.\n2. Escribe 3 a 5 pasos cortos.\n3. Hazla visible: pégala en la pared. Si tu hija es mayor, déjala elegir el orden.\n4. Pruébala 7 días y ajusta. Una rutina buena es la que se puede cumplir.\n\nIncluye plantillas de mañana, tarde y noche en el Bono 1.\n\n¿Cuál es el momento más difícil de tu día con ella?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#rutinas #crianzarespetuosa #padresolteros #papasdehijas #regresoaclases",
   "grupos": "Se acerca el regreso a clases. Así se crea una rutina en 4 pasos.\n\n1. Elige un solo momento difícil. Empieza por la mañana o por la noche.\n2. Escribe 3 a 5 pasos cortos.\n3. Hazla visible: pégala en la pared. Si tu hija es mayor, déjala elegir el orden.\n4. Pruébala 7 días y ajusta. Una rutina buena es la que se puede cumplir.\n\n¿Cuál es el momento más difícil de tu día con ella?",
-  "whatsapp_estado": "Se acerca el regreso a clases. Así se crea una rutina en 4 pasos.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Se acerca el regreso a clases. Así se crea una rutina en 4 pasos.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=B&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R20\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R20"
  },
  {
   "id": "C21",
@@ -1124,7 +990,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C21\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C21",
   "instagram": "Si te pasa esto con tu hija, hay un capítulo para eso.\n\nLa guía está pensada para consultarla según lo que estés viviendo, sin leerla de corrido.\n\n68 páginas, 15 capítulos y 5 bonos para imprimir. $24.900 COP, pago único, con garantía de 7 días.\n\n¿Cuál de estas situaciones vives hoy?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Si te pasa esto con tu hija, hay un capítulo para eso.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Si te pasa esto con tu hija, hay un capítulo para eso.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C21\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C21"
  },
  {
   "id": "I22",
@@ -1148,7 +1015,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I22\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I22",
   "instagram": "Tu hija te cuenta que le llegó la menstruación. Lo primero que le dices importa.\n\nLa guía propone esto: “Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”\n\nLos dos mensajes más importantes: es normal y no hay razón para avergonzarse. Dilo con tu voz y con tu cara tranquila.\n\n¿Ya hablaste con tu hija sobre este tema?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#primeramenstruacion #papasdehijas #padresolteros #crianzarespetuosa #pubertad",
   "grupos": null,
-  "whatsapp_estado": "Tu hija te cuenta que le llegó la menstruación. Lo primero que le dices importa.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Tu hija te cuenta que le llegó la menstruación. Lo primero que le dices importa.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I22\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I22"
  },
  {
   "id": "R23",
@@ -1172,7 +1040,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R23\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R23",
   "instagram": "No esperes a que ocurra. Son 3 charlas cortas.\n\nSi no se lo cuentas tú, se enterará por una amiga, un video o un susto. La guía propone tres charlas cortas, según la edad aproximada:\n\n1. Tu cuerpo va a cambiar (7 a 8 años).\n2. La menstruación (9 a 10 años, o cuando notes los primeros cambios).\n3. El plan práctico (cuando se acerque): el kit y qué hacer si llega en el colegio.\n\nCada charla trae palabras sencillas en el capítulo 7.\n\n¿A qué edad crees que es mejor empezar?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#primeramenstruacion #papasdehijas #padresolteros #crianzarespetuosa #pubertad",
   "grupos": null,
-  "whatsapp_estado": "No esperes a que ocurra. Son 3 charlas cortas.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "No esperes a que ocurra. Son 3 charlas cortas.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R23\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R23"
  },
  {
   "id": "C24",
@@ -1200,7 +1069,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C24\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C24",
   "instagram": "El kit de la primera menstruación, en una lista.\n\nPrepara dos: uno para la mochila y otro para el baño de la casa. Que lo vea con tiempo, que sepa dónde está y que lo sienta como algo suyo.\n\nLa guía lo trae completo, con la nota que puedes dejarle adentro.\n\n¿Ya tienes armado el kit?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#primeramenstruacion #papasdehijas #padresolteros #crianzarespetuosa #pubertad",
   "grupos": "El kit de la primera menstruación, en una lista.\n\nPrepara dos: uno para la mochila y otro para el baño de la casa. Que lo vea con tiempo, que sepa dónde está y que lo sienta como algo suyo.\n\n¿Ya tienes armado el kit?",
-  "whatsapp_estado": "El kit de la primera menstruación, en una lista.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "El kit de la primera menstruación, en una lista.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=A&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C24\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C24"
  },
  {
   "id": "R25",
@@ -1224,7 +1094,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=B&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R25\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R25",
   "instagram": "Peinar a tu hija puede ser un momento de cariño, no de pelea.\n\nLa clave es no tirar:\n\n1. Empieza por las puntas y sube poco a poco hacia la raíz.\n2. Usa un peine de dientes anchos y crema para peinar o acondicionador.\n3. Sostén el pelo cerca de la raíz con la otra mano.\n4. Pelo largo: una trenza suave antes de dormir evita los nudos de la mañana.\n\nPara pelo rizado o crespo, desenrédalo húmedo, con producto y en secciones. El capítulo 6 trae también la trenza de tres paso a paso.\n\n¿Qué peinado le gusta a tu hija?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#rutinas #crianzarespetuosa #padresolteros #papasdehijas #regresoaclases",
   "grupos": "Peinar a tu hija puede ser un momento de cariño, no de pelea.\n\nLa clave es no tirar:\n\n1. Empieza por las puntas y sube poco a poco hacia la raíz.\n2. Usa un peine de dientes anchos y crema para peinar o acondicionador.\n3. Sostén el pelo cerca de la raíz con la otra mano.\n4. Pelo largo: una trenza suave antes de dormir evita los nudos de la mañana.\n\n¿Qué peinado le gusta a tu hija?",
-  "whatsapp_estado": "Peinar a tu hija puede ser un momento de cariño, no de pelea.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Peinar a tu hija puede ser un momento de cariño, no de pelea.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=B&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R25\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R25"
  },
  {
   "id": "I26",
@@ -1248,7 +1119,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I26\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I26",
   "instagram": "Una nota en la mochila de tu hija toma un minuto.\n\n“Estoy orgulloso de ti. Si necesitas algo, solo dímelo.”\n\nEs el día 3 del plan de 30 días de la guía: déjale una nota en la mochila.\n\n¿Qué le escribirías hoy a tu hija?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Una nota en la mochila de tu hija toma un minuto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Una nota en la mochila de tu hija toma un minuto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=I26\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-I26"
  },
  {
   "id": "C27",
@@ -1277,7 +1149,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C27\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C27",
   "instagram": "Cuando tu hija pregunta por mamá, estas son 4 respuestas de la guía.\n\nRespuestas del capítulo 9, con la verdad que corresponda a su edad y sin culpar.\n\nSi la tristeza, la rabia o las pesadillas duran varias semanas, conviene buscar apoyo profesional. Pedir ayuda no significa que lo estés haciendo mal.\n\n¿Cuál de estas preguntas te ha hecho tu hija?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": "Cuando tu hija pregunta por mamá: 4 respuestas posibles.\n\nSi la tristeza, la rabia o las pesadillas duran varias semanas, conviene buscar apoyo profesional. Pedir ayuda no significa que lo estés haciendo mal.\n\n¿Cuál de estas preguntas te ha hecho tu hija?",
-  "whatsapp_estado": "Cuando tu hija pregunta por mamá, estas son 4 respuestas de la guía.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Cuando tu hija pregunta por mamá, estas son 4 respuestas de la guía.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C27\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C27"
  },
  {
   "id": "R28",
@@ -1301,7 +1174,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R28\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R28",
   "instagram": "3 frases que minimizan y qué decir en su lugar.\n\nEn lugar de “No llores por eso.”, prueba: “Veo que te dolió. Estoy aquí.”\n\nEn lugar de “No es para tanto.”, prueba: “Cuéntame qué fue lo más difícil para ti.”\n\nEn lugar de “Eres una exagerada.”, prueba: “Esto te afectó mucho. Vamos a entenderlo.”\n\nLa conexión crece cuando tu hija se siente escuchada y, al mismo tiempo, encuentra límites claros y respetuosos.\n\n¿Cuál de las tres frases te sale sin pensar?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #comunicacionfamiliar #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "3 frases que minimizan y qué decir en su lugar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "3 frases que minimizan y qué decir en su lugar.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=C&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R28\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R28"
  },
  {
   "id": "C29",
@@ -1331,7 +1205,8 @@
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C29\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C29",
   "instagram": "El plan de 30 días con tu hija, visto en una sola mirada.\n\nCuatro semanas y un paso pequeño por día: conexión, rutinas, emociones y cuerpo, límites y tu red.\n\nEstá en el capítulo 15 de la guía, con casillas para marcar cada día. Guía + 5 bonos: $24.900 COP, pago único y garantía de 7 días.\n\n¿Con qué semana vas a empezar?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "El plan de 30 días con tu hija, visto en una sola mirada.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "El plan de 30 días con tu hija, visto en una sola mirada.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=C29\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-C29"
  },
  {
   "id": "R30",
@@ -1351,10 +1226,11 @@
   "fecha_grupos": null,
   "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R30",
   "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R30",
-  "facebook": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nTe da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.\n\n68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. $24.900 COP, pago único. Garantía de 7 días desde Hotmart.\n\n¿Qué es lo que más quisieras resolver con tu hija este año?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nPara pedirla, escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros",
+  "facebook": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nTe da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.\n\n68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. $24.900 COP, pago único. Garantía de 7 días: escríbenos por WhatsApp.\n\n¿Qué es lo que más quisieras resolver con tu hija este año?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nPara pedirla, escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros",
   "facebook_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R30\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R30",
-  "instagram": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nTe da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.\n\n68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. $24.900 COP, pago único. Garantía de 7 días desde Hotmart.\n\n¿Qué es lo que más quisieras resolver con tu hija este año?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
+  "instagram": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nTe da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.\n\n68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. $24.900 COP, pago único. Garantía de 7 días: escríbenos por WhatsApp.\n\n¿Qué es lo que más quisieras resolver con tu hija este año?\n\n«Criar a mi hija siendo padre soltero»: guía de 68 páginas + 5 bonos para imprimir.\n\nLink en la bio o escribe GUÍA por WhatsApp al 311 708 2179.\n\n#crianzarespetuosa #padresolteros #papasdehijas #paternidad #crianzapositiva",
   "grupos": null,
-  "whatsapp_estado": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero»."
+  "whatsapp_estado": "Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.\n\nEscríbeme GUÍA y te cuento cómo recibir «Criar a mi hija siendo padre soltero».",
+  "instagram_comentario": "Mira la guía completa aquí: https://lufemaro01258791.github.io/guia-padre-hija/?a=D&utm_source=facebook&utm_medium=organic&utm_campaign=guia_padre_hija&utm_content=R30\nO escríbenos por WhatsApp: https://wa.me/573117082179?text=Hola%2C%20quiero%20la%20gu%C3%ADa%20%22Criar%20a%20mi%20hija%20siendo%20padre%20soltero%22.%20Ref%3A%20FB-R30"
  }
 ]
