@@ -10,22 +10,80 @@ body{font-family:system-ui,sans-serif;max-width:36rem;margin:2rem auto;padding:0
 h1{font-size:1.5rem;color:#12295B}
 a.btn{display:block;margin:.6rem 0;padding:.9rem 1rem;background:#12295B;color:#fff;text-decoration:none;border-radius:10px;font-weight:600}
 .caja{background:#F6F7FA;border:1px solid #D9DEE8;border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
+.prueba{background:#FFF7E0;border-color:#F0D58A}
+.caja strong{color:#12295B}
+.fila{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.fila button,.fila a{flex:1 1 11rem;text-align:center;padding:.75rem .9rem;border-radius:10px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:2px solid #12295B;background:#fff;color:#12295B}
+input[type=text]{width:100%;box-sizing:border-box;padding:.8rem;border:1px solid #B9C1D3;border-radius:10px;font-size:1rem;margin:.5rem 0}
+form button{width:100%;padding:.85rem 1rem;background:#12295B;color:#fff;border:0;border-radius:10px;font-weight:600;font-size:1rem;cursor:pointer}
 .small{font-size:.9rem;color:#566077}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <h1 id="titulo">Confirmando tu pago…</h1>
+<div class="caja prueba" id="prueba" hidden><strong>Compra de prueba.</strong> En modo de pruebas no se cobra dinero real y se entrega un archivo de ejemplo en lugar de la guía.</div>
 <div class="caja" id="msg">Estamos confirmando tu pago con Wompi. No cierres esta página.</div>
 <div id="lista"></div>
-<p class="small">Guarda esta página en favoritos: desde aquí puedes volver a descargar tu guía. ¿Algún problema? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a> con tu código de pedido.</p>
+
+<div class="caja" id="guardar" hidden>
+  <strong>Guarda tu descarga para volver cuando quieras</strong>
+  <p class="small" style="margin:.3rem 0 0">Este enlace es tuyo: con él puedes volver a bajar tu guía y tus bonos. Cópialo o envíatelo por WhatsApp.</p>
+  <div class="fila">
+    <button type="button" id="copiar">Copiar mi enlace</button>
+    <a id="wa" href="#" target="_blank" rel="noopener">Enviármelo por WhatsApp</a>
+  </div>
+  <p class="small" id="copiado" style="margin:.5rem 0 0" role="status"></p>
+</div>
+
+<div class="caja" id="recuperar" hidden>
+  <strong>¿Cerraste la página y quieres volver a descargar?</strong>
+  <p class="small" style="margin:.3rem 0 0">Escribe el <strong>número de transacción</strong> de tu recibo de Wompi (sale en el correo del comprobante y en la pantalla de «Pago aprobado»). Ejemplo: 12295988-1797656624-86172</p>
+  <form id="form" autocomplete="off">
+    <input type="text" id="tx" inputmode="text" placeholder="Número de transacción" aria-label="Número de transacción" maxlength="80">
+    <button type="submit">Recuperar mi descarga</button>
+  </form>
+  <p class="small" id="errtx" style="margin:.5rem 0 0;color:#9B1C1C" role="alert"></p>
+</div>
+
+<p class="small">¿Algún problema? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a> con tu código de pedido.</p>
 <p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
 <script>
 (function(){
   var API='https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros';
-  var id=new URLSearchParams(location.search).get('id');
+  var params=new URLSearchParams(location.search);
+  var id=params.get('id');
   var titulo=document.getElementById('titulo'), msg=document.getElementById('msg'), lista=document.getElementById('lista');
+  var guardar=document.getElementById('guardar'), recuperar=document.getElementById('recuperar');
+  if(params.get('env')==='test')document.getElementById('prueba').hidden=false;
   function texto(t,m){titulo.textContent=t;msg.textContent=m;}
-  if(!id){texto('No encontramos tu pago','Entra desde el enlace que te mostró Wompi al terminar el pago, o escríbenos por WhatsApp.');return;}
+
+  // Recuperación: con el número de transacción del recibo de Wompi se abre de nuevo la descarga.
+  document.getElementById('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=document.getElementById('tx').value.trim(), err=document.getElementById('errtx');
+    if(!/^[A-Za-z0-9_-]{5,80}$/.test(v)){err.textContent='Revisa el número: solo lleva letras, números y guiones, sin espacios.';return;}
+    err.textContent='';
+    location.href='gracias.html?id='+encodeURIComponent(v);
+  });
+
+  // Copiar / enviar por WhatsApp el enlace de descarga de esta compra.
+  function activarGuardar(){
+    guardar.hidden=false;
+    var enlace=location.origin+location.pathname+'?id='+encodeURIComponent(id);
+    document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent('Mi enlace para descargar la guía: '+enlace);
+    document.getElementById('copiar').addEventListener('click',function(){
+      var ok=function(){document.getElementById('copiado').textContent='Enlace copiado. Pégalo en tus notas o envíatelo por WhatsApp.';};
+      var no=function(){document.getElementById('copiado').textContent='No pudimos copiarlo solo. Mantén presionada la barra de direcciones y copia el enlace.';};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(enlace).then(ok,no);}else{no();}
+    });
+  }
+
+  if(!id){
+    texto('¿Buscas tu descarga?','Si ya pagaste, escribe abajo el número de transacción de tu recibo de Wompi y te mostramos tus archivos. Si aún no has pagado, puedes hacerlo desde la página de la guía.');
+    recuperar.hidden=false;
+    return;
+  }
   var intentos=0;
   function consultar(){
     intentos++;
@@ -38,6 +96,7 @@ a.btn{display:block;margin:.6rem 0;padding:.9rem 1rem;background:#12295B;color:#
           j.archivos.forEach(function(a){
             var el=document.createElement('a');el.className='btn';el.textContent='Descargar: '+a.nombre;el.href=a.url;el.rel='noopener';lista.appendChild(el);
           });
+          activarGuardar();
         }else{
           texto('¡Pago confirmado!','Tu pago está confirmado, pero los archivos aún no están disponibles aquí. Escríbenos por WhatsApp con este código de pedido: '+(j.referencia||'')+' y te los enviamos.');
         }
@@ -48,6 +107,7 @@ a.btn{display:block;margin:.6rem 0;padding:.9rem 1rem;background:#12295B;color:#
         texto('El pago no se completó','Wompi reporta el estado: '+j.estado+'. No se hizo ningún cobro por una compra incompleta. Puedes intentarlo de nuevo desde la página de la guía.');
       }else{
         texto('No pudimos confirmar el pago',j.error||'Escríbenos por WhatsApp y lo revisamos.');
+        recuperar.hidden=false;
       }
     }).catch(function(){
       texto('No pudimos conectar','Revisa tu internet y recarga la página. Si sigue igual, escríbenos por WhatsApp.');

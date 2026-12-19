@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Compra tu guía · Criar a mi hija siendo padre soltero</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:36rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#17203A}
+h1{font-size:1.5rem;color:#12295B;margin-bottom:.2rem}
+h2{font-size:1.05rem;color:#12295B;margin:0 0 .5rem}
+.precio{font-size:2rem;font-weight:700;color:#12295B;margin:.2rem 0}
+.caja{background:#F6F7FA;border:1px solid #D9DEE8;border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
+.aviso{background:#FFF7E0;border-color:#F0D58A}
+ol{margin:.4rem 0 0;padding-left:1.3rem}
+li{margin:.35rem 0}
+button{width:100%;padding:1rem 1.2rem;background:#12295B;color:#fff;border:0;border-radius:10px;font-weight:700;font-size:1.05rem;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+.small{font-size:.9rem;color:#566077}
+#estado{min-height:1.4rem}
+</style>
+</head>
+<body>
+<h1>Criar a mi hija siendo padre soltero</h1>
+<p class="small">Guía práctica LATAM + 5 bonos para imprimir · archivos PDF</p>
+<p class="precio">$24.900 COP <span class="small">· pago único</span></p>
+
+<div class="caja aviso">
+  <h2>Antes de pagar: cómo recibes tu guía</h2>
+  <ol>
+    <li>Pagas de forma segura en Wompi (tarjeta, Nequi, PSE u otro medio).</li>
+    <li>Cuando veas <strong>«¡Pago aprobado!»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de Wompi.</li>
+    <li>Ahí aparece la descarga de tu guía y de los 5 bonos. <strong>Guarda esa página en favoritos</strong> o cópiate el enlace que te mostramos.</li>
+  </ol>
+  <p class="small" style="margin-bottom:0">Si cierras la pantalla sin querer, no pasa nada: con el número de transacción de tu recibo de Wompi puedes recuperar tu descarga.</p>
+</div>
+
+<p><button id="pagar" type="button">Pagar $24.900 COP con Wompi</button></p>
+<p class="small" id="estado" role="status"></p>
+
+<p class="small">Garantía de 7 días. ¿Dudas? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a>.</p>
+<p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
+
+<script>
+document.getElementById('pagar').addEventListener('click',function(){
+  var b=this,e=document.getElementById('estado');
+  b.disabled=true;e.textContent='Creando tu pedido…';
+  fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija'})
+  }).then(function(r){return r.json();}).then(function(j){
+    if(j.checkout_url){
+      e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';
+      location.href=j.checkout_url;
+    }else{e.textContent=j.error||'No se pudo crear el pedido.';b.disabled=false;}
+  }).catch(function(){e.textContent='No pudimos conectar. Intenta de nuevo.';b.disabled=false;});
+});
+</script>
+</body>
+</html>
