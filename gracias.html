@@ -179,7 +179,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
     <section class="card" id="paso2" aria-labelledby="t2">
       <p class="etq"><span class="num">2</span> Ábrelo</p>
       <h2 id="t2">Cómo abrir lo que descargaste</h2>
-      <p class="lead">Elige tu aparato y sigue los pasos. Si los bajaste uno por uno, salta al último paso: no hay nada que descomprimir.</p>
+      <p class="lead">Elige dónde lo vas a abrir y sigue los pasos. Si los bajaste uno por uno, no hay nada que descomprimir: ábrelos desde «Descargas» y listo.</p>
       <div class="tabs" role="tablist" aria-label="Tu dispositivo">
         <button type="button" role="tab" id="tabAndroid" aria-selected="true" aria-controls="pAndroid">Android</button>
         <button type="button" role="tab" id="tabIphone" aria-selected="false" aria-controls="pIphone">iPhone</button>
@@ -189,24 +189,24 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
         <ol class="pasos">
           <li>Cuando termine la descarga, toca el aviso <strong>«Abrir»</strong> que sale abajo o arriba. Si no lo ves, abre la aplicación <strong>«Archivos»</strong> (o «Mis archivos») y entra a <strong>«Descargas»</strong>.</li>
           <li>Toca el archivo que termina en <strong>.zip</strong> y elige <strong>«Extraer»</strong> (o «Descomprimir»).</li>
-          <li>Se crea una carpeta con tus archivos. Toca la que dice <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+          <li>Se crea una carpeta con tus archivos. Abre la carpeta y toca el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
         </ol>
       </div>
       <div id="pIphone" role="tabpanel" aria-labelledby="tabIphone" hidden>
         <ol class="pasos">
           <li>Si Safari pregunta <strong>«¿Quieres descargar…?»</strong>, toca <strong>«Descargar»</strong>. Después toca el ícono de la flecha ↓ (arriba, junto a la barra de direcciones) y elige el archivo. También lo encuentras en la aplicación <strong>«Archivos»</strong> → <strong>«Descargas»</strong>.</li>
           <li>Toca el .zip <strong>una vez</strong>: el iPhone lo abre solo y crea una carpeta con el mismo nombre.</li>
-          <li>Entra a la carpeta. Toca el que dice <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+          <li>Entra a la carpeta y toca el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
         </ol>
       </div>
       <div id="pPc" role="tabpanel" aria-labelledby="tabPc" hidden>
         <ol class="pasos">
           <li>El ZIP se guarda en tu carpeta <strong>«Descargas»</strong>. En Chrome también aparece abajo a la izquierda, o en el ícono de descargas (arriba a la derecha).</li>
           <li>Windows: clic derecho sobre el ZIP → <strong>«Extraer todo…»</strong> → <strong>«Extraer»</strong>. Mac: doble clic.</li>
-          <li>Abre la carpeta que se creó y haz doble clic en <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+          <li>Abre la carpeta que se creó y haz doble clic en el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
         </ol>
       </div>
-      <p class="tip">Si el aparato te pide con qué abrir el PDF, escoge <strong>«Visor de PDF»</strong>, <strong>«Drive»</strong> o <strong>«Adobe Acrobat»</strong>. La guía está pensada para leerla en el celular.</p>
+      <p class="tip">Si te pide con qué abrir el PDF, escoge <strong>«Visor de PDF»</strong>, <strong>«Drive»</strong> o <strong>«Adobe Acrobat»</strong>. La guía está pensada para leerla en el celular.</p>
     </section>
 
     <!-- PASO 3: empezar -->
@@ -237,7 +237,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
     <!-- Ayuda -->
     <section class="card" aria-labelledby="t5">
       <h2 id="t5">¿Algo no se descargó o no se abre?</h2>
-      <p>Escríbenos por WhatsApp y te ayudamos paso a paso. Tienes garantía de 7 días.</p>
+      <p>Escríbenos por WhatsApp y te ayudamos paso a paso. Tienes garantía de 7 días. Y cuando ya hayas probado la guía, cuéntanos cómo te va: nos encantará saberlo.</p>
       <div class="fila"><a id="ayuda" class="wa" href="https://wa.me/573117082179" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
       <p class="small" style="text-align:center">+57 311 708 2179</p>
     </section>
@@ -395,7 +395,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
     $('reintento').href=zipUrl;$('reintento').setAttribute('download',CFG.zip);
   }
 
-  function mb(bytes){return (bytes/1048576).toFixed(1).replace('.',',')+' MB';}
+  function mb(bytes){return (bytes/1048576).toFixed(1).replace('.',',')+'\u00A0MB';}
 
   function descargarTodo(reintentado){
     var btn=$('btnTodo');
@@ -439,7 +439,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
       var si=!!hechos[a.nombre];if(si)n++;
       var chip=$('chip'+i),link=a.link;
       if(chip)chip.classList.toggle('hecho',si);
-      if(link){link.classList.toggle('hecho',si);link.textContent=si?'✓ Descargado · volver a bajar':'Descargar';}
+      if(link){link.classList.toggle('hecho',si);link.textContent=si?'✓ Descargado':'Descargar';}
     });
     var N=archivos.length,c=$('cuenta');
     if(!N){c.textContent='';return;}
@@ -485,6 +485,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
       lista.appendChild(d);
     });
     $('nArch').textContent=archivos.length;$('nFalla').textContent=archivos.length;
+    $('txtTodo').textContent='Descargar todo ('+archivos.length+' archivos)';
     if(archivos.length<2){
       $('btnTodo').hidden=true;$('notaTodo').hidden=true;$('btnUno').hidden=false;$('btnUno').href=archivos[0].url;
       $('btnUno').addEventListener('click',function(){marcar([archivos[0].nombre]);});
