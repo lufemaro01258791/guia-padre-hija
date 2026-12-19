@@ -19,6 +19,12 @@ button:disabled{opacity:.6;cursor:default}
 .small{font-size:.9rem;color:#566077}
 #estado{min-height:1.4rem}
 </style>
+<script>
+var PIXEL_ID='2602798103507347';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <h1>Criar a mi hija siendo padre soltero</h1>
@@ -42,8 +48,10 @@ button:disabled{opacity:.6;cursor:default}
 <p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
 
 <script>
+try{fbq('track','PageView');}catch(e){}
 document.getElementById('pagar').addEventListener('click',function(){
   var b=this,e=document.getElementById('estado');
+  try{fbq('track','InitiateCheckout',{value:24900,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'});}catch(x){}
   b.disabled=true;e.textContent='Creando tu pedido…';
   fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija'})

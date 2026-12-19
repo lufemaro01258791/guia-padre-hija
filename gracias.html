@@ -113,6 +113,12 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
 @media (min-width:34rem){.chips{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:2rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<script>
+var PIXEL_ID='2602798103507347';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
@@ -504,6 +510,7 @@ footer{padding:.4rem 0 2.2rem;text-align:center}
 
   function mostrarEntrega(j){
     referencia=j.referencia||'';
+    try{var kp='fbp_'+id,visto=false;try{visto=!!localStorage.getItem(kp);}catch(e){}if(window.fbq&&id&&!visto){fbq('track','PageView');fbq('track','Purchase',{value:24900,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'},{eventID:id});try{localStorage.setItem(kp,'1');}catch(e){}}}catch(e){}
     hero('ok','¡Gracias! Tu pago fue confirmado','Tu guía y tus bonos ya son tuyos. Sigue estos 3 pasos y los tendrás en tu celular en un par de minutos.');
     if(referencia){$('ref').textContent=referencia;$('pedido').hidden=false;}
     archivos=j.archivos.map(function(a){return {nombre:a.nombre,url:a.url};});
