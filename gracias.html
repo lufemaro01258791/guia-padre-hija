@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu guía · Criar a mi hija siendo padre soltero</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:36rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#17203A}
+h1{font-size:1.5rem;color:#12295B}
+a.btn{display:block;margin:.6rem 0;padding:.9rem 1rem;background:#12295B;color:#fff;text-decoration:none;border-radius:10px;font-weight:600}
+.caja{background:#F6F7FA;border:1px solid #D9DEE8;border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
+.small{font-size:.9rem;color:#566077}
+</style>
+</head>
+<body>
+<h1 id="titulo">Confirmando tu pago…</h1>
+<div class="caja" id="msg">Estamos confirmando tu pago con Wompi. No cierres esta página.</div>
+<div id="lista"></div>
+<p class="small">Guarda esta página en favoritos: desde aquí puedes volver a descargar tu guía. ¿Algún problema? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a> con tu código de pedido.</p>
+<p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
+<script>
+(function(){
+  var API='https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros';
+  var id=new URLSearchParams(location.search).get('id');
+  var titulo=document.getElementById('titulo'), msg=document.getElementById('msg'), lista=document.getElementById('lista');
+  function texto(t,m){titulo.textContent=t;msg.textContent=m;}
+  if(!id){texto('No encontramos tu pago','Entra desde el enlace que te mostró Wompi al terminar el pago, o escríbenos por WhatsApp.');return;}
+  var intentos=0;
+  function consultar(){
+    intentos++;
+    fetch(API+'/entrega?id='+encodeURIComponent(id)).then(function(r){return r.json().then(function(j){return {s:r.status,j:j};});}).then(function(x){
+      var j=x.j||{};
+      if(j.estado==='APPROVED'){
+        if(j.archivos&&j.archivos.length){
+          texto('¡Pago confirmado! Aquí está tu guía','Descarga cada archivo. Los enlaces duran 1 hora; si vence, recarga esta página. Código de pedido: '+(j.referencia||''));
+          lista.textContent='';
+          j.archivos.forEach(function(a){
+            var el=document.createElement('a');el.className='btn';el.textContent='Descargar: '+a.nombre;el.href=a.url;el.rel='noopener';lista.appendChild(el);
+          });
+        }else{
+          texto('¡Pago confirmado!','Tu pago está confirmado, pero los archivos aún no están disponibles aquí. Escríbenos por WhatsApp con este código de pedido: '+(j.referencia||'')+' y te los enviamos.');
+        }
+      }else if(j.estado==='PENDING'){
+        texto('Tu pago está pendiente','Esperando la confirmación del banco o de Nequi. Esta página se actualiza sola.');
+        if(intentos<36)setTimeout(consultar,5000);
+      }else if(j.estado){
+        texto('El pago no se completó','Wompi reporta el estado: '+j.estado+'. No se hizo ningún cobro por una compra incompleta. Puedes intentarlo de nuevo desde la página de la guía.');
+      }else{
+        texto('No pudimos confirmar el pago',j.error||'Escríbenos por WhatsApp y lo revisamos.');
+      }
+    }).catch(function(){
+      texto('No pudimos conectar','Revisa tu internet y recarga la página. Si sigue igual, escríbenos por WhatsApp.');
+    });
+  }
+  consultar();
+})();
+</script>
+</body>
+</html>
