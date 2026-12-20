@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1B3F">
+<title>Esencia de Hoy | Productos digitales con descarga al instante</title>
+<meta name="description" content="Productos digitales prácticos con descarga al instante. Pagas una sola vez en pesos colombianos con Wompi y tienes garantía de 7 días.">
+<link rel="canonical" href="https://lufemaro01258791.github.io/guia-padre-hija/tienda/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Esencia de Hoy | Productos digitales con descarga al instante">
+<meta property="og:description" content="Productos prácticos con descarga al instante. Pago seguro con Wompi y garantía de 7 días.">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#F4F1EA;color:#1B2433;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header.top{background:#0B1B3F;color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-size:1.15rem;font-weight:700}
+.mono{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#12295B;border:1px solid #C99A1B;color:#E8C46A;font-family:Georgia,serif;font-size:1.1rem}
+.wa{font-size:.9rem;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:8px 12px;border-radius:999px;white-space:nowrap}
+.hero{padding:22px 0 30px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:1.75rem;line-height:1.2;margin:0 0 10px;max-width:640px}
+.hero h1 span{color:#FCE79A}
+.hero p{margin:0 0 18px;color:#CFE2F6;max-width:560px;font-size:1.02rem}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pills li{font-size:.84rem;background:#12295B;border:1px solid #28427F;border-radius:999px;padding:6px 12px;color:#E6EEF9}
+h2.sec{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;color:#0B1B3F;margin:30px 0 14px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+.prod{position:relative;background:#fff;border:1px solid #E2DCCD;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.prod.destacado{border:2px solid #C99A1B;box-shadow:0 8px 24px rgba(11,27,63,.14)}
+.badge{display:none;position:absolute;top:12px;left:12px;z-index:2;background:#0B1B3F;color:#FCE79A;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+.prod.destacado .badge{display:inline-block}
+.img{display:block;background:#E9E4D6;display:flex;justify-content:center;padding:18px 18px 0;text-decoration:none}
+.img img{display:block;width:100%;max-width:300px;height:auto;border-radius:8px 8px 0 0;box-shadow:0 6px 18px rgba(11,27,63,.22)}
+.img .ph{width:100%;max-width:300px;aspect-ratio:640/906;border-radius:8px 8px 0 0;background:#12295B;color:#FCE79A;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-family:Georgia,serif;font-size:1.3rem}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.tag{margin:0 0 4px;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:#7A5A12;font-weight:700}
+.prod h3{font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;line-height:1.25;margin:0 0 6px;color:#0B1B3F}
+.hook{margin:0 0 8px;font-weight:600;color:#1B2433}
+.desc{margin:0 0 12px;font-size:.95rem;color:#3B4658}
+.incl{margin:0 0 14px;padding-left:18px;font-size:.92rem;color:#3B4658}
+.incl li{margin:2px 0}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.precio{font-size:1.25rem;font-weight:800;color:#0B1B3F;line-height:1.1}
+.precio small{display:block;font-size:.74rem;font-weight:500;color:#5B6679}
+.btn{text-decoration:none;display:inline-block;background:#0B1B3F;color:#fff;font-weight:700;border-radius:10px;padding:12px 16px;font-size:.98rem;text-align:center}
+.btn:focus-visible,.directo:focus-visible,.img:focus-visible{outline:3px solid #0B1B3F;outline-offset:2px}
+.directo{display:none;margin:12px 0 0;font-size:.92rem;font-weight:600;color:#0B1B3F}
+.prod.destacado .directo{display:block}
+.prod.destacado .img img,.prod.destacado .img .ph{max-width:200px}
+.prod.pronto{opacity:.85}
+.prod.pronto .btn{background:#8791A3}
+.steps{display:grid;grid-template-columns:1fr;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:1px solid #E2DCCD;border-radius:12px;padding:12px 14px 12px 52px;position:relative;font-size:.96rem}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#0B1B3F;color:#FCE79A;font-weight:700;display:flex;align-items:center;justify-content:center}
+.box{background:#fff;border:1px solid #E2DCCD;border-radius:14px;padding:18px}
+.box h3{margin:0 0 6px;font-family:Georgia,serif;font-size:1.1rem;color:#0B1B3F}
+.box p{margin:0 0 12px;font-size:.95rem;color:#3B4658}
+form.rec{display:grid;gap:10px}
+form.rec label{font-size:.85rem;font-weight:600;color:#1B2433;display:block;margin-bottom:3px}
+form.rec select,form.rec input{width:100%;font:inherit;padding:12px;border:1px solid #BDB7A6;border-radius:10px;background:#fff;color:#1B2433}
+form.rec button{font:inherit;font-weight:700;background:#0B1B3F;color:#fff;border:0;border-radius:10px;padding:13px;cursor:pointer}
+form.rec .err{color:#9B1C1C;font-size:.88rem;margin:0}form.rec .err:empty{display:none}
+details{background:#fff;border:1px solid #E2DCCD;border-radius:12px;padding:12px 14px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700;color:#0B1B3F}
+details p{margin:8px 0 0;font-size:.95rem;color:#3B4658}
+footer{margin-top:34px;background:#0B1B3F;color:#CFE2F6;font-size:.84rem}
+footer .wrap{padding-top:22px;padding-bottom:26px}
+footer p{margin:0 0 8px}
+footer a{color:#FCE79A}
+.two{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){
+  .hero h1{font-size:2.3rem}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .prod.destacado{grid-column:1/-1;flex-direction:row}
+  .prod.destacado .img{width:340px;flex:none;align-items:flex-end;padding:24px 24px 0}
+  .prod.destacado .img img,.prod.destacado .img .ph{max-width:300px}
+  .prod.destacado .body{padding:24px 26px}
+  .prod.destacado h3{font-size:1.55rem}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .steps li{padding:56px 14px 14px;text-align:center}
+  .steps li::before{left:50%;top:14px;transform:translateX(-50%)}
+  .two{grid-template-columns:1fr 1fr}
+}
+</style>
+<script>
+var PIXEL_ID='2602798103507347';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="./"><span class="mono" aria-hidden="true">E</span>Esencia de Hoy</a>
+      <a class="wa" id="wa-top" href="https://wa.me/{{WHATSAPP}}?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20los%20productos%20de%20Esencia%20de%20Hoy.">Escríbenos</a>
+    </div>
+    <div class="hero">
+      <h1>Productos prácticos para <span>resolver algo concreto</span> esta semana.</h1>
+      <p>Escritos paso a paso para usarlos desde el celular. Pagas una sola vez en pesos colombianos y descargas al instante.</p>
+      <ul class="pills">
+        <li>Pago seguro con Wompi</li>
+        <li>Descarga inmediata</li>
+        <li>Garantía de 7 días</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="sec" id="productos">Elige tu producto</h2>
+  <div class="grid" id="grid" data-foco="{{FOCO}}">
+{{TARJETAS}}
+  </div>
+
+  <h2 class="sec">Así funciona</h2>
+  <ol class="steps">
+    <li><strong>Elige y paga en Wompi.</strong> Nequi, PSE, Bancolombia o tarjeta, según disponibilidad.</li>
+    <li><strong>Toca «Volver al comercio»</strong> cuando veas «Pago aprobado».</li>
+    <li><strong>Descarga todo de una vez</strong> en un solo archivo, con un paso a paso para abrirlo.</li>
+  </ol>
+
+  <div class="two" style="margin-top:30px">
+    <section class="box" id="recuperar">
+      <h3>¿Ya compraste y cerraste la página?</h3>
+      <p>Recupera tu descarga con el número de transacción de tu comprobante de Wompi (sale en el correo del comprobante y en la pantalla «Pago aprobado»).</p>
+      <form class="rec" id="rec" novalidate>
+        <div>
+          <label for="rp">¿Qué compraste?</label>
+          <select id="rp">
+{{OPCIONES}}
+          </select>
+        </div>
+        <div>
+          <label for="rid">Número de transacción</label>
+          <input id="rid" inputmode="text" autocomplete="off" placeholder="12295988-1797656624-86172">
+        </div>
+        <p class="err" id="rerr" role="alert"></p>
+        <button type="submit">Recuperar mi descarga</button>
+      </form>
+    </section>
+
+    <section class="box">
+      <h3>¿Tienes una duda?</h3>
+      <p>Escríbenos por WhatsApp: te ayudamos a elegir, a descargar o con tu garantía de 7 días.</p>
+      <a class="btn" id="wa-box" href="https://wa.me/{{WHATSAPP}}?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20los%20productos%20de%20Esencia%20de%20Hoy.">Escribir por WhatsApp</a>
+    </section>
+  </div>
+
+  <h2 class="sec">Preguntas frecuentes</h2>
+  <details><summary>¿Son productos físicos?</summary><p>No. Son productos digitales: PDF para leer en el celular o imprimir y, en algunos, una hoja de cálculo en Excel. No hay envíos.</p></details>
+  <details><summary>¿Cómo recibo mi compra?</summary><p>Cuando Wompi aprueba tu pago, tocas «Volver al comercio» y llegas a una página donde descargas todo con un botón. Si la cierras, puedes recuperarla con el número de transacción de tu comprobante.</p></details>
+  <details><summary>¿Qué medios de pago hay?</summary><p>Pagas en Wompi con los medios que tengas disponibles en ese momento (por ejemplo Nequi, PSE, Bancolombia o tarjeta).</p></details>
+  <details><summary>¿Venden fuera de Colombia?</summary><p>Por ahora la venta está pensada para Colombia: los precios son en pesos colombianos y el pago es por Wompi.</p></details>
+  <details><summary>¿Y si no es lo que esperaba?</summary><p>Tienes 7 días de garantía: escríbenos por WhatsApp con el número de transacción de tu comprobante y te devolvemos tu dinero.</p></details>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Esencia de Hoy</strong> · Colombia · WhatsApp <a href="https://wa.me/{{WHATSAPP}}">+57 311 708 2179</a></p>
+    <p>Son productos educativos y prácticos. No reemplazan la asesoría de un médico, psicólogo, abogado o contador, y no prometen resultados económicos. Pago procesado por Wompi.</p>
+    <p><a href="../terminos.html">Términos</a> · <a href="../privacidad.html">Privacidad</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  function limpio(v,n){return (v||'').replace(/[^a-z0-9_-]/gi,'').slice(0,n);}
+  var origen=limpio(q.get('o'),20)||'tienda';
+  var pedido=limpio(q.get('p'),30);
+  var grid=document.getElementById('grid');
+  var cards=[].slice.call(grid.querySelectorAll('.prod'));
+  var id=grid.getAttribute('data-foco');
+  if(pedido){
+    var c=grid.querySelector('.prod[data-p="'+pedido+'"]');
+    if(c && !c.classList.contains('pronto')) id=pedido;
+  }
+  cards.forEach(function(c){c.classList.toggle('destacado',c.getAttribute('data-p')===id);});
+  var elegido=grid.querySelector('.prod.destacado');
+  if(elegido && grid.firstElementChild!==elegido) grid.insertBefore(elegido,grid.firstElementChild);
+
+  cards.forEach(function(card){
+    var p=card.getAttribute('data-p');
+    var camp=card.getAttribute('data-camp');
+    card.querySelectorAll('a[data-ir]').forEach(function(a){
+      var u=new URL(a.href);
+      var directo=a.getAttribute('data-ir')==='directo';
+      u.searchParams.set('utm_source',origen);
+      u.searchParams.set('utm_medium','tienda');
+      u.searchParams.set('utm_campaign',camp);
+      u.searchParams.set('utm_content','tienda_'+p+(directo?'_directo':''));
+      a.href=u.toString();
+      a.addEventListener('click',function(){
+        try{fbq('trackCustom',directo?'TiendaClickPagoDirecto':'TiendaClickProducto',{producto:p,origen:origen,destacado:card.classList.contains('destacado')});}catch(e){}
+      });
+    });
+  });
+
+  var msg=encodeURIComponent('Hola, tengo una pregunta sobre los productos de Esencia de Hoy. (Vengo de '+origen+')');
+  ['wa-top','wa-box'].forEach(function(i){
+    var el=document.getElementById(i); if(el) el.href='https://wa.me/{{WHATSAPP}}?text='+msg;
+  });
+
+  document.getElementById('rec').addEventListener('submit',function(e){
+    e.preventDefault();
+    var idt=document.getElementById('rid').value.trim();
+    var err=document.getElementById('rerr');
+    if(!/^[A-Za-z0-9_-]{6,80}$/.test(idt)){err.textContent='Escribe el número de transacción tal como aparece en tu comprobante de Wompi (números separados por guiones).';return;}
+    err.textContent='';
+    var op=document.getElementById('rp');
+    var base=op.options[op.selectedIndex].getAttribute('data-url');
+    location.href=base+'gracias.html?id='+encodeURIComponent(idt);
+  });
+})();
+</script>
+</body>
+</html>

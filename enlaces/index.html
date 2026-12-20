@@ -9,8 +9,9 @@
 <script>
 (function(){
   var q=location.search||'';
-  var o=new URLSearchParams(q).get('o');
-  var dest='../tienda/'+(o?('?o='+encodeURIComponent(o)):'?o=bio');
+  var sp=new URLSearchParams(q);
+  var o=sp.get('o'), pr=sp.get('p');
+  var dest='../tienda/?o='+encodeURIComponent(o||'bio')+(pr?('&p='+encodeURIComponent(pr)):'');
   location.replace(dest);
 })();
 </script>

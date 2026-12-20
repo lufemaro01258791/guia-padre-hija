@@ -1,0 +1,70 @@
+{
+  "_ayuda": "Para agregar un producto: copia un bloque de 'productos', cambia el id (solo letras minúsculas, números y guion), sube su portada a tienda/img/ y corre: python3 tienda/construir.py. Para cambiar el producto destacado: python3 tienda/construir.py --foco ID. Estado 'activo' se muestra con botón; 'pronto' se muestra sin enlace.",
+  "foco": "postres",
+  "whatsapp": "573117082179",
+  "productos": [
+    {
+      "id": "postres",
+      "estado": "activo",
+      "etiqueta": "Cocina · 12 recetas",
+      "nombre": "Postres en vaso que sí cuajan",
+      "gancho": "¿Tu postre en vaso quedó líquido, otra vez?",
+      "descripcion": "La guía de la gelatina, 12 recetas sin horno y qué hacer cuando no cuaja.",
+      "incluye": [
+        "Guía de 34 páginas para leer en el celular",
+        "4 bonos: calculadora de costos, mensajes para WhatsApp, conservación y plan de 7 días"
+      ],
+      "precio": 14900,
+      "imagen": "img/postres.jpg",
+      "ancho": 640,
+      "alto": 906,
+      "alt": "Portada de la guía Postres en vaso que sí cuajan",
+      "url": "https://lufemaro01258791.github.io/guia-padre-hija/postres/",
+      "comprar": "https://lufemaro01258791.github.io/guia-padre-hija/postres/comprar.html",
+      "campana": "postres_en_vaso",
+      "boton": "Ver detalles"
+    },
+    {
+      "id": "guia",
+      "estado": "activo",
+      "etiqueta": "Familia · 68 páginas",
+      "nombre": "Guía práctica para papás que crían a una hija",
+      "gancho": "Qué decirle, qué hacer y cuándo, por edades.",
+      "descripcion": "15 capítulos: rutinas, emociones, pubertad, límites sin gritar y un plan de 30 días.",
+      "incluye": [
+        "De los 3 a los 17 años",
+        "5 bonos para imprimir: rutinas, 50 frases, 45 actividades y más"
+      ],
+      "precio": 24900,
+      "imagen": "img/crianza.jpg",
+      "ancho": 640,
+      "alto": 907,
+      "alt": "Portada de la guía Criar a mi hija siendo padre soltero",
+      "url": "https://lufemaro01258791.github.io/guia-padre-hija/",
+      "comprar": "https://lufemaro01258791.github.io/guia-padre-hija/comprar.html",
+      "campana": "guia_crianza",
+      "boton": "Ver detalles"
+    },
+    {
+      "id": "kit",
+      "estado": "activo",
+      "etiqueta": "Negocio · Excel + guía",
+      "nombre": "Concilia tu Banco en 30 Minutos",
+      "gancho": "Que tu extracto y tus registros por fin cuadren.",
+      "descripcion": "Plantilla de Excel de 8 hojas, ejemplo resuelto y guía paso a paso. No necesitas saber de contabilidad.",
+      "incluye": [
+        "Guía de 18 páginas y hoja «Empieza aquí»",
+        "3 bonos: checklist mensual, detective de diferencias y 6 mensajes"
+      ],
+      "precio": 52900,
+      "imagen": "img/kit.jpg",
+      "ancho": 640,
+      "alto": 906,
+      "alt": "Portada del kit Concilia tu banco en 30 minutos",
+      "url": "https://lufemaro01258791.github.io/concilia-tu-banco/",
+      "comprar": "https://lufemaro01258791.github.io/concilia-tu-banco/comprar.html",
+      "campana": "kit_concilia",
+      "boton": "Ver detalles"
+    }
+  ]
+}

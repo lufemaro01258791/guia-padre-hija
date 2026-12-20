@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0B1B3F">
-<title>Esencia de Hoy | Tienda de guías digitales</title>
-<meta name="description" content="Guías digitales prácticas con descarga al instante: postres en vaso que sí cuajan, guía para papás que crían a una hija y kit de conciliación bancaria. Pago seguro con Wompi y garantía de 7 días.">
+<title>Esencia de Hoy | Productos digitales con descarga al instante</title>
+<meta name="description" content="Productos digitales prácticos con descarga al instante. Pagas una sola vez en pesos colombianos con Wompi y tienes garantía de 7 días.">
 <link rel="canonical" href="https://lufemaro01258791.github.io/guia-padre-hija/tienda/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Esencia de Hoy | Tienda de guías digitales">
-<meta property="og:description" content="Tres guías prácticas con descarga al instante. Pago seguro con Wompi y garantía de 7 días.">
+<meta property="og:title" content="Esencia de Hoy | Productos digitales con descarga al instante">
+<meta property="og:description" content="Productos prácticos con descarga al instante. Pago seguro con Wompi y garantía de 7 días.">
 <meta property="og:image" content="https://lufemaro01258791.github.io/guia-padre-hija/tienda/img/postres.jpg">
 <style>
 *{box-sizing:border-box}
@@ -30,10 +30,13 @@ header.top{background:#0B1B3F;color:#fff}
 .pills li{font-size:.84rem;background:#12295B;border:1px solid #28427F;border-radius:999px;padding:6px 12px;color:#E6EEF9}
 h2.sec{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;color:#0B1B3F;margin:30px 0 14px}
 .grid{display:grid;grid-template-columns:1fr;gap:16px}
-.prod{background:#fff;border:1px solid #E2DCCD;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
-.prod:focus-visible{outline:3px solid #0B1B3F;outline-offset:2px}
-.img{background:#E9E4D6;display:flex;justify-content:center;padding:18px 18px 0}
+.prod{position:relative;background:#fff;border:1px solid #E2DCCD;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.prod.destacado{border:2px solid #C99A1B;box-shadow:0 8px 24px rgba(11,27,63,.14)}
+.badge{display:none;position:absolute;top:12px;left:12px;z-index:2;background:#0B1B3F;color:#FCE79A;font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+.prod.destacado .badge{display:inline-block}
+.img{display:block;background:#E9E4D6;display:flex;justify-content:center;padding:18px 18px 0;text-decoration:none}
 .img img{display:block;width:100%;max-width:300px;height:auto;border-radius:8px 8px 0 0;box-shadow:0 6px 18px rgba(11,27,63,.22)}
+.img .ph{width:100%;max-width:300px;aspect-ratio:640/906;border-radius:8px 8px 0 0;background:#12295B;color:#FCE79A;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-family:Georgia,serif;font-size:1.3rem}
 .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
 .tag{margin:0 0 4px;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:#7A5A12;font-weight:700}
 .prod h3{font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;line-height:1.25;margin:0 0 6px;color:#0B1B3F}
@@ -41,10 +44,16 @@ h2.sec{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;color:#0B1B
 .desc{margin:0 0 12px;font-size:.95rem;color:#3B4658}
 .incl{margin:0 0 14px;padding-left:18px;font-size:.92rem;color:#3B4658}
 .incl li{margin:2px 0}
-.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .precio{font-size:1.25rem;font-weight:800;color:#0B1B3F;line-height:1.1}
 .precio small{display:block;font-size:.74rem;font-weight:500;color:#5B6679}
 .btn{text-decoration:none;display:inline-block;background:#0B1B3F;color:#fff;font-weight:700;border-radius:10px;padding:12px 16px;font-size:.98rem;text-align:center}
+.btn:focus-visible,.directo:focus-visible,.img:focus-visible{outline:3px solid #0B1B3F;outline-offset:2px}
+.directo{display:none;margin:12px 0 0;font-size:.92rem;font-weight:600;color:#0B1B3F}
+.prod.destacado .directo{display:block}
+.prod.destacado .img img,.prod.destacado .img .ph{max-width:200px}
+.prod.pronto{opacity:.85}
+.prod.pronto .btn{background:#8791A3}
 .steps{display:grid;grid-template-columns:1fr;gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;background:#fff;border:1px solid #E2DCCD;border-radius:12px;padding:12px 14px 12px 52px;position:relative;font-size:.96rem}
 .steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:#0B1B3F;color:#FCE79A;font-weight:700;display:flex;align-items:center;justify-content:center}
@@ -66,7 +75,12 @@ footer a{color:#FCE79A}
 .two{display:grid;grid-template-columns:1fr;gap:16px}
 @media(min-width:760px){
   .hero h1{font-size:2.3rem}
-  .grid{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .prod.destacado{grid-column:1/-1;flex-direction:row}
+  .prod.destacado .img{width:340px;flex:none;align-items:flex-end;padding:24px 24px 0}
+  .prod.destacado .img img,.prod.destacado .img .ph{max-width:300px}
+  .prod.destacado .body{padding:24px 26px}
+  .prod.destacado h3{font-size:1.55rem}
   .steps{grid-template-columns:repeat(3,1fr)}
   .steps li{padding:56px 14px 14px;text-align:center}
   .steps li::before{left:50%;top:14px;transform:translateX(-50%)}
@@ -86,11 +100,11 @@ fbq('track','PageView');
   <div class="wrap">
     <div class="bar">
       <a class="brand" href="./"><span class="mono" aria-hidden="true">E</span>Esencia de Hoy</a>
-      <a class="wa" id="wa-top" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20las%20gu%C3%ADas%20de%20Esencia%20de%20Hoy.">Escríbenos</a>
+      <a class="wa" id="wa-top" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20los%20productos%20de%20Esencia%20de%20Hoy.">Escríbenos</a>
     </div>
     <div class="hero">
-      <h1>Guías prácticas para <span>resolver algo concreto</span> esta semana.</h1>
-      <p>Tres guías digitales, escritas paso a paso para leerlas en el celular. Pagas una sola vez y las descargas al instante.</p>
+      <h1>Productos prácticos para <span>resolver algo concreto</span> esta semana.</h1>
+      <p>Escritos paso a paso para usarlos desde el celular. Pagas una sola vez en pesos colombianos y descargas al instante.</p>
       <ul class="pills">
         <li>Pago seguro con Wompi</li>
         <li>Descarga inmediata</li>
@@ -101,54 +115,46 @@ fbq('track','PageView');
 </header>
 
 <main class="wrap">
-  <h2 class="sec" id="guias">Elige tu guía</h2>
-  <div class="grid">
-
-    <a class="prod" data-p="postres" href="https://lufemaro01258791.github.io/guia-padre-hija/postres/">
-      <div class="img"><img src="img/postres.jpg" width="640" height="906" alt="Portada de la guía Postres en vaso que sí cuajan" loading="eager"></div>
+  <h2 class="sec" id="productos">Elige tu producto</h2>
+  <div class="grid" id="grid" data-foco="postres">
+    <article class="prod destacado" data-p="postres" data-camp="postres_en_vaso">
+      <span class="badge">Destacado</span>
+      <a class="img" data-ir="ver" href="https://lufemaro01258791.github.io/guia-padre-hija/postres/" tabindex="-1" aria-hidden="true"><img src="img/postres.jpg" width="640" height="906" alt="Portada de la guía Postres en vaso que sí cuajan" loading="lazy"></a>
       <div class="body">
         <p class="tag">Cocina · 12 recetas</p>
         <h3>Postres en vaso que sí cuajan</h3>
         <p class="hook">¿Tu postre en vaso quedó líquido, otra vez?</p>
         <p class="desc">La guía de la gelatina, 12 recetas sin horno y qué hacer cuando no cuaja.</p>
-        <ul class="incl">
-          <li>Guía de 34 páginas para leer en el celular</li>
-          <li>4 bonos: calculadora de costos, mensajes para WhatsApp, conservación y plan de 7 días</li>
-        </ul>
-        <div class="foot"><div class="precio">$14.900<small>COP · pago único</small></div><span class="btn">Ver la guía</span></div>
+        <ul class="incl"><li>Guía de 34 páginas para leer en el celular</li><li>4 bonos: calculadora de costos, mensajes para WhatsApp, conservación y plan de 7 días</li></ul>
+        <div class="foot"><div class="precio">$14.900<small>COP · pago único</small></div><a class="btn" data-ir="ver" href="https://lufemaro01258791.github.io/guia-padre-hija/postres/">Ver detalles</a></div><a class="directo" data-ir="directo" href="https://lufemaro01258791.github.io/guia-padre-hija/postres/comprar.html">Ir directo al pago →</a>
       </div>
-    </a>
+    </article>
 
-    <a class="prod" data-p="guia" href="https://lufemaro01258791.github.io/guia-padre-hija/">
-      <div class="img"><img src="img/crianza.jpg" width="640" height="907" alt="Portada de la guía Criar a mi hija siendo padre soltero" loading="lazy"></div>
+    <article class="prod" data-p="guia" data-camp="guia_crianza">
+      <span class="badge">Destacado</span>
+      <a class="img" data-ir="ver" href="https://lufemaro01258791.github.io/guia-padre-hija/" tabindex="-1" aria-hidden="true"><img src="img/crianza.jpg" width="640" height="907" alt="Portada de la guía Criar a mi hija siendo padre soltero" loading="lazy"></a>
       <div class="body">
         <p class="tag">Familia · 68 páginas</p>
         <h3>Guía práctica para papás que crían a una hija</h3>
         <p class="hook">Qué decirle, qué hacer y cuándo, por edades.</p>
         <p class="desc">15 capítulos: rutinas, emociones, pubertad, límites sin gritar y un plan de 30 días.</p>
-        <ul class="incl">
-          <li>De los 3 a los 17 años</li>
-          <li>5 bonos para imprimir: rutinas, 50 frases, 45 actividades y más</li>
-        </ul>
-        <div class="foot"><div class="precio">$24.900<small>COP · pago único</small></div><span class="btn">Ver la guía</span></div>
+        <ul class="incl"><li>De los 3 a los 17 años</li><li>5 bonos para imprimir: rutinas, 50 frases, 45 actividades y más</li></ul>
+        <div class="foot"><div class="precio">$24.900<small>COP · pago único</small></div><a class="btn" data-ir="ver" href="https://lufemaro01258791.github.io/guia-padre-hija/">Ver detalles</a></div><a class="directo" data-ir="directo" href="https://lufemaro01258791.github.io/guia-padre-hija/comprar.html">Ir directo al pago →</a>
       </div>
-    </a>
+    </article>
 
-    <a class="prod" data-p="kit" href="https://lufemaro01258791.github.io/concilia-tu-banco/">
-      <div class="img"><img src="img/kit.jpg" width="640" height="906" alt="Portada del kit Concilia tu banco en 30 minutos" loading="lazy"></div>
+    <article class="prod" data-p="kit" data-camp="kit_concilia">
+      <span class="badge">Destacado</span>
+      <a class="img" data-ir="ver" href="https://lufemaro01258791.github.io/concilia-tu-banco/" tabindex="-1" aria-hidden="true"><img src="img/kit.jpg" width="640" height="906" alt="Portada del kit Concilia tu banco en 30 minutos" loading="lazy"></a>
       <div class="body">
         <p class="tag">Negocio · Excel + guía</p>
         <h3>Concilia tu Banco en 30 Minutos</h3>
         <p class="hook">Que tu extracto y tus registros por fin cuadren.</p>
         <p class="desc">Plantilla de Excel de 8 hojas, ejemplo resuelto y guía paso a paso. No necesitas saber de contabilidad.</p>
-        <ul class="incl">
-          <li>Guía de 18 páginas y hoja «Empieza aquí»</li>
-          <li>3 bonos: checklist mensual, detective de diferencias y 6 mensajes</li>
-        </ul>
-        <div class="foot"><div class="precio">$52.900<small>COP · pago único</small></div><span class="btn">Ver el kit</span></div>
+        <ul class="incl"><li>Guía de 18 páginas y hoja «Empieza aquí»</li><li>3 bonos: checklist mensual, detective de diferencias y 6 mensajes</li></ul>
+        <div class="foot"><div class="precio">$52.900<small>COP · pago único</small></div><a class="btn" data-ir="ver" href="https://lufemaro01258791.github.io/concilia-tu-banco/">Ver detalles</a></div><a class="directo" data-ir="directo" href="https://lufemaro01258791.github.io/concilia-tu-banco/comprar.html">Ir directo al pago →</a>
       </div>
-    </a>
-
+    </article>
   </div>
 
   <h2 class="sec">Así funciona</h2>
@@ -164,11 +170,11 @@ fbq('track','PageView');
       <p>Recupera tu descarga con el número de transacción de tu comprobante de Wompi (sale en el correo del comprobante y en la pantalla «Pago aprobado»).</p>
       <form class="rec" id="rec" novalidate>
         <div>
-          <label for="rp">¿Qué guía compraste?</label>
+          <label for="rp">¿Qué compraste?</label>
           <select id="rp">
-            <option value="postres">Postres en vaso que sí cuajan</option>
-            <option value="guia">Guía para papás que crían a una hija</option>
-            <option value="kit">Concilia tu Banco en 30 Minutos</option>
+            <option value="postres" data-url="https://lufemaro01258791.github.io/guia-padre-hija/postres/">Postres en vaso que sí cuajan</option>
+            <option value="guia" data-url="https://lufemaro01258791.github.io/guia-padre-hija/">Guía práctica para papás que crían a una hija</option>
+            <option value="kit" data-url="https://lufemaro01258791.github.io/concilia-tu-banco/">Concilia tu Banco en 30 Minutos</option>
           </select>
         </div>
         <div>
@@ -183,21 +189,22 @@ fbq('track','PageView');
     <section class="box">
       <h3>¿Tienes una duda?</h3>
       <p>Escríbenos por WhatsApp: te ayudamos a elegir, a descargar o con tu garantía de 7 días.</p>
-      <a class="btn" id="wa-box" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20las%20gu%C3%ADas%20de%20Esencia%20de%20Hoy.">Escribir por WhatsApp</a>
+      <a class="btn" id="wa-box" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20los%20productos%20de%20Esencia%20de%20Hoy.">Escribir por WhatsApp</a>
     </section>
   </div>
 
   <h2 class="sec">Preguntas frecuentes</h2>
-  <details><summary>¿Son productos físicos?</summary><p>No. Son guías digitales: PDF para leer en el celular o imprimir y, en dos de ellas, una hoja de cálculo en Excel. No hay envíos.</p></details>
-  <details><summary>¿Cómo recibo mi guía?</summary><p>Cuando Wompi aprueba tu pago, tocas «Volver al comercio» y llegas a una página donde descargas todo con un botón. Si la cierras, puedes recuperarla con el número de transacción de tu comprobante.</p></details>
+  <details><summary>¿Son productos físicos?</summary><p>No. Son productos digitales: PDF para leer en el celular o imprimir y, en algunos, una hoja de cálculo en Excel. No hay envíos.</p></details>
+  <details><summary>¿Cómo recibo mi compra?</summary><p>Cuando Wompi aprueba tu pago, tocas «Volver al comercio» y llegas a una página donde descargas todo con un botón. Si la cierras, puedes recuperarla con el número de transacción de tu comprobante.</p></details>
   <details><summary>¿Qué medios de pago hay?</summary><p>Pagas en Wompi con los medios que tengas disponibles en ese momento (por ejemplo Nequi, PSE, Bancolombia o tarjeta).</p></details>
+  <details><summary>¿Venden fuera de Colombia?</summary><p>Por ahora la venta está pensada para Colombia: los precios son en pesos colombianos y el pago es por Wompi.</p></details>
   <details><summary>¿Y si no es lo que esperaba?</summary><p>Tienes 7 días de garantía: escríbenos por WhatsApp con el número de transacción de tu comprobante y te devolvemos tu dinero.</p></details>
 </main>
 
 <footer>
   <div class="wrap">
     <p><strong>Esencia de Hoy</strong> · Colombia · WhatsApp <a href="https://wa.me/573117082179">+57 311 708 2179</a></p>
-    <p>Son guías educativas y prácticas. No reemplazan la asesoría de un médico, psicólogo, abogado o contador, y no prometen resultados económicos. Pago procesado por Wompi.</p>
+    <p>Son productos educativos y prácticos. No reemplazan la asesoría de un médico, psicólogo, abogado o contador, y no prometen resultados económicos. Pago procesado por Wompi.</p>
     <p><a href="../terminos.html">Términos</a> · <a href="../privacidad.html">Privacidad</a></p>
   </div>
 </footer>
@@ -205,38 +212,51 @@ fbq('track','PageView');
 <script>
 (function(){
   var q=new URLSearchParams(location.search);
-  var origen=(q.get('o')||'tienda').replace(/[^a-z0-9_-]/gi,'').slice(0,20)||'tienda';
-  var base={
-    postres:'https://lufemaro01258791.github.io/guia-padre-hija/postres/',
-    guia:'https://lufemaro01258791.github.io/guia-padre-hija/',
-    kit:'https://lufemaro01258791.github.io/concilia-tu-banco/'
-  };
-  var camp={postres:'postres_en_vaso',guia:'guia_crianza',kit:'kit_concilia'};
-  document.querySelectorAll('a.prod').forEach(function(a){
-    var p=a.getAttribute('data-p');
-    var u=new URL(a.href);
-    u.searchParams.set('utm_source',origen);
-    u.searchParams.set('utm_medium','tienda');
-    u.searchParams.set('utm_campaign',camp[p]);
-    u.searchParams.set('utm_content','tienda_'+p);
-    a.href=u.toString();
-    a.addEventListener('click',function(){
-      try{fbq('trackCustom','TiendaClickProducto',{producto:p,origen:origen});}catch(e){}
+  function limpio(v,n){return (v||'').replace(/[^a-z0-9_-]/gi,'').slice(0,n);}
+  var origen=limpio(q.get('o'),20)||'tienda';
+  var pedido=limpio(q.get('p'),30);
+  var grid=document.getElementById('grid');
+  var cards=[].slice.call(grid.querySelectorAll('.prod'));
+  var id=grid.getAttribute('data-foco');
+  if(pedido){
+    var c=grid.querySelector('.prod[data-p="'+pedido+'"]');
+    if(c && !c.classList.contains('pronto')) id=pedido;
+  }
+  cards.forEach(function(c){c.classList.toggle('destacado',c.getAttribute('data-p')===id);});
+  var elegido=grid.querySelector('.prod.destacado');
+  if(elegido && grid.firstElementChild!==elegido) grid.insertBefore(elegido,grid.firstElementChild);
+
+  cards.forEach(function(card){
+    var p=card.getAttribute('data-p');
+    var camp=card.getAttribute('data-camp');
+    card.querySelectorAll('a[data-ir]').forEach(function(a){
+      var u=new URL(a.href);
+      var directo=a.getAttribute('data-ir')==='directo';
+      u.searchParams.set('utm_source',origen);
+      u.searchParams.set('utm_medium','tienda');
+      u.searchParams.set('utm_campaign',camp);
+      u.searchParams.set('utm_content','tienda_'+p+(directo?'_directo':''));
+      a.href=u.toString();
+      a.addEventListener('click',function(){
+        try{fbq('trackCustom',directo?'TiendaClickPagoDirecto':'TiendaClickProducto',{producto:p,origen:origen,destacado:card.classList.contains('destacado')});}catch(e){}
+      });
     });
   });
-  var msg=encodeURIComponent('Hola, tengo una pregunta sobre las guías de Esencia de Hoy. (Vengo de '+origen+')');
-  ['wa-top','wa-box'].forEach(function(id){
-    var el=document.getElementById(id); if(el) el.href='https://wa.me/573117082179?text='+msg;
+
+  var msg=encodeURIComponent('Hola, tengo una pregunta sobre los productos de Esencia de Hoy. (Vengo de '+origen+')');
+  ['wa-top','wa-box'].forEach(function(i){
+    var el=document.getElementById(i); if(el) el.href='https://wa.me/573117082179?text='+msg;
   });
+
   document.getElementById('rec').addEventListener('submit',function(e){
     e.preventDefault();
-    var id=document.getElementById('rid').value.trim();
+    var idt=document.getElementById('rid').value.trim();
     var err=document.getElementById('rerr');
-    if(!/^[A-Za-z0-9_-]{6,80}$/.test(id)){err.textContent='Escribe el número de transacción tal como aparece en tu comprobante de Wompi (números separados por guiones).';return;}
+    if(!/^[A-Za-z0-9_-]{6,80}$/.test(idt)){err.textContent='Escribe el número de transacción tal como aparece en tu comprobante de Wompi (números separados por guiones).';return;}
     err.textContent='';
-    var p=document.getElementById('rp').value;
-    var dir=base[p]+'gracias.html?id='+encodeURIComponent(id);
-    location.href=dir;
+    var op=document.getElementById('rp');
+    var base=op.options[op.selectedIndex].getAttribute('data-url');
+    location.href=base+'gracias.html?id='+encodeURIComponent(idt);
   });
 })();
 </script>
