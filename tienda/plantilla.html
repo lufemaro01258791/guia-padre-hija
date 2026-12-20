@@ -116,7 +116,7 @@ fbq('track','PageView');
 
 <main class="wrap">
   <h2 class="sec" id="productos">Elige tu producto</h2>
-  <div class="grid" id="grid" data-foco="{{FOCO}}">
+  <div class="grid" id="grid" data-foco="{{FOCO}}" data-ventanas="{{VENTANAS}}">
 {{TARJETAS}}
   </div>
 
@@ -179,6 +179,14 @@ fbq('track','PageView');
   var grid=document.getElementById('grid');
   var cards=[].slice.call(grid.querySelectorAll('.prod'));
   var id=grid.getAttribute('data-foco');
+  try{
+    var vent=JSON.parse(grid.getAttribute('data-ventanas')||'[]');
+    var hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});
+    if(vent.length){
+      if(hoy<vent[0][1]) id=vent[0][0];
+      vent.forEach(function(v){ if(hoy>=v[1] && hoy<=v[2]) id=v[0]; });
+    }
+  }catch(e){}
   if(pedido){
     var c=grid.querySelector('.prod[data-p="'+pedido+'"]');
     if(c && !c.classList.contains('pronto')) id=pedido;

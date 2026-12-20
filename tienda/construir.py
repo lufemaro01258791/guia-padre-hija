@@ -16,6 +16,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RUTA_JSON = os.path.join(AQUI, 'productos.json')
 RUTA_PLANTILLA = os.path.join(AQUI, 'plantilla.html')
 RUTA_SALIDA = os.path.join(AQUI, 'index.html')
+RUTA_FOCO = os.path.join(AQUI, '..', 'contenido', 'foco.json')
 BASE_PUBLICA = 'https://lufemaro01258791.github.io/guia-padre-hija/tienda/'
 
 
@@ -103,6 +104,14 @@ def main():
             f.write('\n')
 
     foco = datos['foco']
+    ventanas = []
+    if os.path.exists(RUTA_FOCO):
+        with open(RUTA_FOCO, encoding='utf-8') as f:
+            ventanas = [[v['producto'], v['desde'], v['hasta']] for v in json.load(f).get('ventanas', [])]
+        activos_ids = {p['id'] for p in datos['productos'] if p['estado'] == 'activo'}
+        for v in ventanas:
+            if v[0] not in activos_ids:
+                sys.exit(f"Error: la ventana de foco usa {v[0]!r}, que no es un producto activo")
     orden = sorted(datos['productos'], key=lambda p: (p['id'] != foco, p['estado'] != 'activo'))
     tarjetas = '\n\n'.join(tarjeta(p, foco) for p in orden)
     opciones = '\n'.join(
@@ -116,6 +125,7 @@ def main():
     t = (t.replace('{{TARJETAS}}', tarjetas)
           .replace('{{OPCIONES}}', opciones)
           .replace('{{FOCO}}', esc(foco))
+          .replace('{{VENTANAS}}', esc(json.dumps(ventanas, separators=(',', ':'))))
           .replace('{{WHATSAPP}}', esc(datos['whatsapp']))
           .replace('{{OG_IMAGE}}', esc(og)))
     sobran = re.findall(r'\{\{[A-Z_]+\}\}', t)

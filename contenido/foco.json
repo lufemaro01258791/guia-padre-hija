@@ -1,0 +1,11 @@
+{
+  "_ayuda": "Un producto por ventana. Cada pieza sin publicar se reparte dentro de la ventana de su producto, en orden. 'orden' = piezas que van primero (en ese orden); las demás siguen en su orden actual. Cambia las fechas y corre: python3 automatizacion/agendar_por_foco.py",
+  "ventanas": [
+    {"producto": "postres", "desde": "2026-12-21", "hasta": "2027-01-03", "horas": ["07:30"],
+     "orden": ["P07", "P02", "P06", "P03", "P08", "P05", "P04", "P10", "P09", "P14", "P11", "P13", "P12", "P15"]},
+    {"producto": "guia", "desde": "2027-01-04", "hasta": "2027-01-17", "horas": ["12:30", "19:00"],
+     "orden": ["C03", "C15"]},
+    {"producto": "kit", "desde": "2027-01-18", "hasta": "2027-01-31", "horas": ["07:30", "12:30"],
+     "orden": []}
+  ]
+}

@@ -116,7 +116,7 @@ fbq('track','PageView');
 
 <main class="wrap">
   <h2 class="sec" id="productos">Elige tu producto</h2>
-  <div class="grid" id="grid" data-foco="postres">
+  <div class="grid" id="grid" data-foco="postres" data-ventanas="[[&quot;postres&quot;,&quot;2026-12-21&quot;,&quot;2027-01-03&quot;],[&quot;guia&quot;,&quot;2027-01-04&quot;,&quot;2027-01-17&quot;],[&quot;kit&quot;,&quot;2027-01-18&quot;,&quot;2027-01-31&quot;]]">
     <article class="prod destacado" data-p="postres" data-camp="postres_en_vaso">
       <span class="badge">Destacado</span>
       <a class="img" data-ir="ver" href="https://lufemaro01258791.github.io/guia-padre-hija/postres/" tabindex="-1" aria-hidden="true"><img src="img/postres.jpg" width="640" height="906" alt="Portada de la guía Postres en vaso que sí cuajan" loading="lazy"></a>
@@ -218,6 +218,14 @@ fbq('track','PageView');
   var grid=document.getElementById('grid');
   var cards=[].slice.call(grid.querySelectorAll('.prod'));
   var id=grid.getAttribute('data-foco');
+  try{
+    var vent=JSON.parse(grid.getAttribute('data-ventanas')||'[]');
+    var hoy=new Date().toLocaleDateString('en-CA',{timeZone:'America/Bogota'});
+    if(vent.length){
+      if(hoy<vent[0][1]) id=vent[0][0];
+      vent.forEach(function(v){ if(hoy>=v[1] && hoy<=v[2]) id=v[0]; });
+    }
+  }catch(e){}
   if(pedido){
     var c=grid.querySelector('.prod[data-p="'+pedido+'"]');
     if(c && !c.classList.contains('pronto')) id=pedido;
