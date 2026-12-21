@@ -1,0 +1,1 @@
+Este archivo solo sirve para disparar la publicación: al cambiarlo, el flujo publica lo que ya esté a su hora.

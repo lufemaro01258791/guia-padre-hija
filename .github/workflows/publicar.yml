@@ -2,7 +2,13 @@ name: Publicar contenido
 
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    # GitHub salta muchas ejecuciones programadas: se pide cada 10 minutos para que alguna caiga cerca de la hora de cada pieza.
+    - cron: '7,17,27,37,47,57 * * * *'
+  push:
+    # Subir un cambio al calendario (o tocar disparar.txt) publica lo que ya esté a su hora, sin esperar al reloj de GitHub.
+    paths:
+      - 'contenido/calendario.json'
+      - 'contenido/disparar.txt'
   workflow_dispatch:
     inputs:
       solo:
