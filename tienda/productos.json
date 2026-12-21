@@ -86,6 +86,27 @@
       "comprar": "https://lufemaro01258791.github.io/guia-padre-hija/hablando/comprar.html",
       "campana": "hablando_con_amor",
       "boton": "Ver detalles"
+    },
+    {
+      "id": "calma",
+      "estado": "pronto",
+      "etiqueta": "Bienestar · 25 páginas",
+      "nombre": "Calma Mental",
+      "gancho": "10 ejercicios de calma de 1 a 15 minutos, con plan de 21 días.",
+      "descripcion": "Guía práctica de autocuidado con respiración, anclaje, relajación y un ritual para cerrar el día. Material educativo: no diagnostica ni reemplaza a un profesional de la salud.",
+      "incluye": [
+        "10 ejercicios paso a paso, con sus cuidados",
+        "5 bonos para imprimir: diario de 21 días, 24 tarjetas, ritual de la noche, hojas de pensamientos y carpeta para la consulta"
+      ],
+      "precio": 19900,
+      "imagen": "img/calma.jpg",
+      "ancho": 640,
+      "alto": 906,
+      "alt": "Portada de la guía Calma Mental",
+      "url": "https://lufemaro01258791.github.io/guia-padre-hija/calma-mental/",
+      "comprar": "https://lufemaro01258791.github.io/guia-padre-hija/calma-mental/comprar.html",
+      "campana": "calma_mental",
+      "boton": "Ver detalles"
     }
   ]
 }
