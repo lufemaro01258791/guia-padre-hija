@@ -54,7 +54,7 @@ document.getElementById('pagar').addEventListener('click',function(){
   try{fbq('track','InitiateCheckout',{value:24900,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'});}catch(x){}
   b.disabled=true;e.textContent='Creando tu pedido…';
   fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{
-    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija'})
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})
   }).then(function(r){return r.json();}).then(function(j){
     if(j.checkout_url){
       e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';

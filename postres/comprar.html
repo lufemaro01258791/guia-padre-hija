@@ -108,7 +108,7 @@ fbq('init',PIXEL_ID);
     var b=this,e=document.getElementById('estado');
     fb('track','InitiateCheckout',prod);
     b.disabled=true;e.textContent='Creando tu pedido…';
-    fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'postres-en-vaso'})})
+    fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'postres-en-vaso',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})})
     .then(function(r){return r.json();}).then(function(j){
       if(j.checkout_url){
         e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';
