@@ -66,7 +66,10 @@ def main():
         if acceso:
             dias = (acceso - time.time()) / 86400
             fecha = dt.datetime.fromtimestamp(acceso, P.TZ).strftime('%d/%m/%Y')
-            print(f'INFO  Acceso a datos de la app hasta el {fecha} (faltan {dias:.0f} días).')
+            if dias < DIAS_AVISO:
+                fallas.append(f'El acceso a datos de la app termina el {fecha} (en {dias:.1f} días). Hay que renovarlo en Meta.')
+            else:
+                print(f'INFO  Acceso a datos de la app hasta el {fecha} (faltan {dias:.0f} días).')
         scopes = set(info.get('scopes') or [])
         if scopes:
             for k, v in PERMISOS_PUBLICAR.items():
