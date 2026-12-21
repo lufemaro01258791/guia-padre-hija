@@ -73,6 +73,15 @@ R_IG_POSTRES = [
     '¡Hola! El enlace está en la biografía de este perfil: elige «Postres en vaso que sí cuajan».',
     '¡Gracias por tu interés! En el enlace de la biografía elige «Postres en vaso que sí cuajan».',
 ]
+# Piezas de «Hablando con Amor» (campana = 'hablando'): no hablan de la guía de crianza ni de su WhatsApp
+R_FB_HABLANDO = [
+    '¡Hola! Aquí ves lo que incluye «Hablando con Amor», el precio y cómo se paga: {url}',
+    '¡Gracias por tu interés! Todo sobre «Hablando con Amor» está aquí: {url}',
+]
+R_IG_HABLANDO = [
+    '¡Hola! El enlace está en la biografía de este perfil: elige «Hablando con Amor».',
+    '¡Gracias por tu interés! En el enlace de la biografía elige «Hablando con Amor».',
+]
 R_GENERICO = [
     '¡Gracias por comentar!',
     'Gracias por estar aquí.',
@@ -165,7 +174,8 @@ def main():
         cat, motivo = clasificar(texto)
         es_kit = cal[pid].get('campana') == 'kit'
         es_postres = cal[pid].get('campana') == 'postres'
-        if (es_kit or es_postres) and cat == 'edad':
+        es_hablando = cal[pid].get('campana') == 'hablando'
+        if (es_kit or es_postres or es_hablando) and cat == 'edad':
             cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
         if cat == 'revisar':
@@ -175,7 +185,12 @@ def main():
             return
         if hechos >= MAX_RESPUESTAS_POR_CORRIDA:
             return
-        if es_postres and cat == 'interes':
+        if es_hablando and cat == 'interes':
+            if canal == 'facebook':
+                r = variante(R_FB_HABLANDO, c_id).format(url=cal[pid]['enlace_landing'])
+            else:
+                r = variante(R_IG_HABLANDO, c_id)
+        elif es_postres and cat == 'interes':
             if canal == 'facebook':
                 r = variante(R_FB_POSTRES, c_id).format(url=cal[pid]['enlace_landing'])
             else:
