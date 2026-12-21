@@ -6,7 +6,7 @@ El calendario está en `contenido/calendario.json`: 30 piezas de la guía (del 1
 Conectas ese servicio una vez (botón "Conectar" en Claude, inicias sesión con Facebook) y Claude programa y publica desde el chat, sin tokens ni código. Depende de lo que permita tu plan de Windsor.
 
 ## Opción B: GitHub Actions (gratis y 100 % automática)
-El archivo `.github/workflows/publicar.yml` revisa el calendario cada 30 minutos y publica lo que toque con `automatizacion/publicar.py`. Falta una sola cosa: tres secretos de Meta.
+El archivo `.github/workflows/publicar.yml` deja corriendo `automatizacion/bucle.py` durante unas 5 h 30 min: cada minuto trae el calendario más nuevo y publica lo que toque con `automatizacion/publicar.py`, y antes de empezar deja en cola la siguiente ejecución para que nunca se corte (el reloj de GitHub corre solo cada 3 a 8 horas, por eso no se usa para la hora exacta; queda como respaldo). Una pieza que se pida manualmente (`solo`) sale aparte, al instante. Falta una sola cosa: tres secretos de Meta.
 
 1. La cuenta de Instagram debe ser profesional y estar vinculada a la Página Esencia de Hoy.
 2. En developers.facebook.com crea una app tipo "Empresa" (o usa la que ya tengas).
@@ -33,12 +33,12 @@ Abre `contenido/textos.md` (o la hoja `calendario.csv`), copia el texto, sube el
 Siempre son a mano. Ver `contenido/grupos/LEEME.md`. Los archivos para el estado de WhatsApp están en la columna `whatsapp_estado_medios` del calendario (formato vertical).
 
 ## Respuestas automáticas a comentarios
-`.github/workflows/responder.yml` revisa cada 30 minutos los comentarios de las publicaciones de los últimos 14 días y responde con `automatizacion/responder.py`.
+El mismo bucle (`automatizacion/bucle.py`) revisa cada 10 minutos los comentarios de las publicaciones de los últimos 14 días y responde con `automatizacion/responder.py`.
 - Pide información, precio o enlace: responde con el WhatsApp (en Facebook con enlace y código Ref, en Instagram con el número).
 - Pregunta por la edad de la hija (de 3 a 17 años): responde que la guía la cubre y manda al WhatsApp.
 - Comentario corto (gracias, emoji, "excelente"): agradece.
 - Todo lo demás (abuso, violencia, custodia, quejas, preguntas, comentarios largos): no responde y lo anota en `contenido/comentarios.json`, lista `revisar`, para contestarlo a mano.
 - Nunca responde dos veces ni a la propia Página. Solo comentarios principales de los últimos 3 días.
 - Para leer comentarios el token necesita `pages_read_user_engagement` (Facebook) e `instagram_manage_comments` (Instagram), además de los permisos de publicar.
-- Para apagarlo: Actions, "Responder comentarios", menú de tres puntos, Disable workflow.
+- Para lanzarlo a mano: Actions, "Responder comentarios", Run workflow (por lo demás lo hace el bucle).
 - Prueba sin publicar: Run workflow con `prueba = true`.
