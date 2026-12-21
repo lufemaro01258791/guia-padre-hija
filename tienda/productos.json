@@ -65,6 +65,27 @@
       "comprar": "https://lufemaro01258791.github.io/concilia-tu-banco/comprar.html",
       "campana": "kit_concilia",
       "boton": "Ver detalles"
+    },
+    {
+      "id": "hablando",
+      "estado": "pronto",
+      "etiqueta": "Familia · 40 páginas",
+      "nombre": "Hablando con Amor",
+      "gancho": "10 juegos para conversar con tu peque, de 10 a 15 minutos.",
+      "descripcion": "Guía de 40 páginas con 10 juegos, rutinas y un plan de 30 días para acompañar a los niños de 2 a 5 años en casa.",
+      "incluye": [
+        "10 juegos paso a paso con frases para decir",
+        "5 bonos para imprimir: plan de 30 días, tarjetas, frases del día, cuentos y carpeta para la consulta"
+      ],
+      "precio": 19900,
+      "imagen": "img/hablando.jpg",
+      "ancho": 640,
+      "alto": 906,
+      "alt": "Portada de la guía Hablando con Amor",
+      "url": "https://lufemaro01258791.github.io/guia-padre-hija/hablando/",
+      "comprar": "https://lufemaro01258791.github.io/guia-padre-hija/hablando/comprar.html",
+      "campana": "hablando_con_amor",
+      "boton": "Ver detalles"
     }
   ]
 }

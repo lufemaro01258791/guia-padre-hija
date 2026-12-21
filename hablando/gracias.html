@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F5A60">
+<title>Tu guía · Hablando con Amor</title>
+<style>
+:root{--navy:#1F5A60;--night:#14393D;--paper:#F7FBF9;--gold:#C8244B;--gold-d:#A51B3B;--butter:#F9D77E;--sky:#D6EEEA;--ink:#1F2B2A;--muted:#566B68;--line:#D5E5E1;--ok:#1F7A5C;--ok-bg:#E6F4EE;--ok-line:#BFE3D3;--warn-bg:#FFF7E0;--warn-line:#F0D58A;--bad:#9B1C1C;--bad-bg:#FDECEA}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.22;margin:0}
+a{color:var(--navy)}
+.wrap{max-width:38rem;margin:0 auto;padding:0 1rem}
+[hidden]{display:none!important}
+
+/* ---- Encabezado ---- */
+.hero{background:radial-gradient(120% 140% at 50% 0%,#2F7F86 0%,var(--navy) 45%,var(--night) 100%);color:#fff;text-align:center;padding:1.3rem 0 3.6rem}
+.marca{margin:0;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--butter);opacity:.92}
+.icono{width:68px;height:68px;border-radius:50%;margin:1.1rem auto .9rem;display:grid;place-items:center;background:rgba(252,231,154,.14);border:2px solid var(--butter)}
+.icono svg{width:34px;height:34px;display:none;fill:none;stroke:var(--butter);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.icono .gira{display:none;width:30px;height:30px;border:3px solid rgba(252,231,154,.28);border-top-color:var(--butter);border-radius:50%;animation:gira 1s linear infinite}
+.hero[data-estado=carga] .gira,.hero[data-estado=espera] .gira{display:block}
+.hero[data-estado=ok] .i-ok{display:block;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
+.hero[data-estado=error] .i-mal{display:block}
+.hero[data-estado=error] .icono{border-color:#F4A596;background:rgba(244,165,150,.14)}
+.hero[data-estado=error] .i-mal{stroke:#F4A596}
+.hero h1{color:#fff;font-size:1.75rem;margin:0 0 .35rem}
+.hero .sub{margin:0 auto;max-width:30rem;color:#DCE5F6;font-size:1.02rem}
+.pedido{display:inline-block;margin:.9rem 0 0;padding:.3rem .8rem;border-radius:99px;background:rgba(255,255,255,.1);color:#DCE5F6;font-size:.82rem}
+.pedido b{color:#fff;letter-spacing:.02em}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* ---- Tarjetas ---- */
+main{margin-top:-2.3rem;position:relative;padding-bottom:1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.25rem 1.15rem;margin:0 0 1rem;box-shadow:0 8px 24px rgba(11,27,63,.08)}
+.card h2{font-size:1.32rem;margin:.15rem 0 .45rem}
+.card p{margin:.4rem 0}
+.etq{display:flex;align-items:center;gap:.55rem;margin:0 0 .2rem!important;font-size:.76rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-d)}
+.num{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--navy);color:var(--butter);font-size:.9rem;letter-spacing:0}
+.lead{color:var(--muted)}
+.paso1{border:2px solid var(--gold);box-shadow:0 12px 30px rgba(201,154,27,.2)}
+.prueba{background:var(--warn-bg);border-color:var(--warn-line);box-shadow:none}
+.aviso{background:var(--warn-bg);border-color:var(--warn-line);box-shadow:none;font-size:.98rem}
+
+/* ---- Lo que incluye ---- */
+.chips{list-style:none;margin:.9rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.chip{display:flex;align-items:center;gap:.55rem;padding:.45rem .55rem;border:1px solid var(--line);border-radius:12px;background:#FAFBFD;font-size:.86rem;line-height:1.25;color:var(--ink);position:relative}
+.chip .ck{display:none;margin-left:auto;width:1.3rem;height:1.3rem;flex:none;border-radius:50%;background:var(--ok);color:#fff;font-size:.8rem;line-height:1.3rem;text-align:center;font-weight:700}
+.chip.hecho{background:var(--ok-bg);border-color:var(--ok-line)}
+.chip.hecho .ck{display:block}
+.mini{flex:none;display:grid;place-items:center;width:34px;height:46px;border-radius:5px 7px 7px 5px;font:800 .78rem/1 Georgia,serif;box-shadow:inset 4px 0 0 rgba(0,0,0,.18),0 2px 5px rgba(0,0,0,.14)}
+.mini.g{width:48px;height:66px;font-size:1rem}
+
+/* ---- Botón principal ---- */
+.gran{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;min-height:62px;margin:1.1rem 0 .35rem;padding:.9rem 1rem;border:0;border-radius:16px;background:linear-gradient(180deg,#F8D978,#E4B032);color:var(--navy);font:800 1.14rem/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 8px 18px rgba(201,154,27,.38),inset 0 -3px 0 rgba(143,106,14,.35);animation:late 2.4s ease-in-out 1.2s 3}
+.gran svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.gran:active{transform:translateY(1px)}
+.gran:disabled{opacity:.75;cursor:progress;animation:none}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.nota{font-size:.9rem;color:var(--muted);text-align:center}
+.cuenta{margin:.7rem 0 0!important;font-weight:700;font-size:.95rem;color:var(--navy);text-align:center}
+.barra{height:12px;border-radius:99px;background:#E8ECF4;overflow:hidden;margin-top:.6rem}
+.barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--gold),#F0C546);transition:width .25s}
+#txtProg{margin:.4rem 0 0;font-size:.92rem;color:var(--muted);text-align:center}
+.okbox,.malbox{margin-top:.8rem;border-radius:14px;padding:.85rem .95rem;font-size:.97rem}
+.okbox{background:var(--ok-bg);border:1px solid var(--ok-line)}
+.okbox strong{color:var(--ok)}
+.malbox{background:var(--bad-bg);border:1px solid #F1B9B2}
+.malbox strong{color:var(--bad)}
+.okbox p,.malbox p{margin:.3rem 0!important}
+.enlace-chico{display:inline-block;margin-top:.2rem;font-weight:700}
+
+/* ---- Uno por uno ---- */
+details.uno{margin-top:1rem;border:1px solid var(--line);border-radius:14px;background:#fff}
+details.uno summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;font-weight:700;color:var(--navy);min-height:52px}
+details.uno summary::-webkit-details-marker{display:none}
+details.uno summary::after{content:"";width:.6rem;height:.6rem;border-right:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);transform:rotate(45deg);transition:transform .2s;margin-right:.2rem}
+details.uno[open] summary::after{transform:rotate(-135deg)}
+#lista{padding:0 1rem .4rem}
+.arch{display:flex;gap:.85rem;padding:1rem 0;border-top:1px solid var(--line)}
+.arch .cuerpo{flex:1;min-width:0}
+.arch h3{font-size:1.04rem;margin:0}
+.arch .para{margin:.15rem 0 0;font-weight:700;font-size:.9rem;color:var(--gold-d)}
+.arch .desc{margin:.25rem 0 0;font-size:.9rem;color:var(--muted);line-height:1.45}
+.arch .meta{margin:.45rem 0 0;font-size:.8rem;color:var(--navy)}
+.pill{display:inline-block;margin:.15rem .3rem 0 0;padding:.12rem .55rem;border-radius:99px;background:#EEF1F7}
+.btn2{display:block;text-align:center;margin-top:.7rem;padding:.7rem .8rem;min-height:48px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-weight:800;text-decoration:none}
+.btn2.hecho{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+
+/* ---- Pestañas de dispositivo ---- */
+.tabs{display:flex;gap:.3rem;background:#EEF1F7;padding:.3rem;border-radius:13px;margin:.8rem 0 .6rem}
+.tabs button{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted);font:700 .95rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:var(--navy);box-shadow:0 1px 5px rgba(0,0,0,.14)}
+ol.pasos,ol.ruta{list-style:none;counter-reset:p;margin:.4rem 0 0;padding:0}
+ol.pasos li,ol.ruta li{counter-increment:p;position:relative;padding:.35rem 0 .35rem 2.5rem;min-height:2.2rem}
+ol.pasos li::before,ol.ruta li::before{content:counter(p);position:absolute;left:0;top:.35rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--sky);color:var(--navy);font-weight:800;font-size:.92rem;display:grid;place-items:center}
+ol.ruta li::before{background:var(--butter)}
+.tip{margin:.9rem 0 0;padding:.75rem .9rem;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-line);font-size:.94rem}
+
+/* ---- Guardar / ayuda ---- */
+.fila{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem}
+.fila button,.fila a{flex:1 1 12rem;min-height:50px;display:flex;align-items:center;justify-content:center;text-align:center;padding:.65rem .9rem;border-radius:12px;font:700 1rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--navy);background:#fff;color:var(--navy)}
+.fila .wa{background:#1FA855;border-color:#1FA855;color:#fff}
+.small{font-size:.9rem;color:var(--muted)}
+input[type=text]{width:100%;padding:.85rem;border:1px solid #B9C1D3;border-radius:12px;font-size:1rem;margin:.5rem 0}
+form button{width:100%;min-height:52px;padding:.85rem 1rem;background:var(--navy);color:#fff;border:0;border-radius:12px;font-weight:700;font-size:1rem;cursor:pointer}
+footer{padding:.4rem 0 2.2rem;text-align:center}
+
+@media (min-width:34rem){.chips{grid-template-columns:1fr 1fr 1fr}.hero h1{font-size:2rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+var PIXEL_ID='2602798103507347';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
+</head>
+<body>
+
+<header class="hero" id="hero" data-estado="carga">
+  <div class="wrap">
+    <p class="marca">Hablando con Amor</p>
+    <div class="icono" aria-hidden="true">
+      <span class="gira"></span>
+      <svg class="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      <svg class="i-mal" viewBox="0 0 24 24"><path d="M12 6.5v7M12 17.5h.01"/></svg>
+    </div>
+    <h1 id="titulo">Confirmando tu pago…</h1>
+    <p class="sub" id="sub">Estamos confirmando tu pago con Wompi. No cierres esta página.</p>
+    <p class="pedido" id="pedido" hidden>Código de pedido: <b id="ref"></b></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <noscript><div class="card aviso">Esta página necesita JavaScript para mostrarte tus descargas. Actívalo o ábrela desde otro navegador.</div></noscript>
+
+  <div class="card prueba" id="prueba" hidden><strong>Compra de prueba.</strong> En modo de pruebas no se cobra dinero real y se entrega un archivo de ejemplo en lugar de la guía.</div>
+
+  <div class="card aviso" id="navegador" hidden><strong>Un paso antes de descargar:</strong> estás viendo esta página dentro de otra aplicación (Facebook, Instagram, etc.) y ahí las descargas suelen fallar. Toca los <strong>tres puntos</strong> (⋮ o ···) y elige <strong>«Abrir en el navegador»</strong> (Chrome o Safari). Es un momento y después todo funciona.</div>
+
+  <div id="entrega" hidden>
+
+    <!-- PASO 1: descargar todo -->
+    <section class="card paso1" aria-labelledby="t1">
+      <p class="etq"><span class="num">1</span> Descarga todo de una vez</p>
+      <h2 id="t1">Tu compra incluye <span id="nArch">6</span> archivos</h2>
+      <p class="lead">Para que no se te quede ninguno, bájalos todos juntos con este botón.</p>
+
+      <ul class="chips" id="chips"></ul>
+
+      <button type="button" class="gran" id="btnTodo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0l-4.5-4.5M12 14.5l4.5-4.5M5 19.5h14"/></svg><span id="txtTodo">Descargar todo</span></button>
+      <a class="gran" id="btnUno" hidden download rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0l-4.5-4.5M12 14.5l4.5-4.5M5 19.5h14"/></svg><span>Descargar mi archivo</span></a>
+      <p class="nota" id="notaTodo">Se guarda <strong>un solo archivo ZIP</strong> con todo adentro, ya ordenado.</p>
+
+      <div id="progreso" hidden aria-live="polite">
+        <div class="barra"><i id="barra"></i></div>
+        <p id="txtProg"></p>
+      </div>
+
+      <div class="okbox" id="listo" hidden role="status">
+        <p><strong>✓ Listo, ya se descargó.</strong> Se guardó <span id="zipNombre"></span> (<span id="zipMb"></span>), normalmente en la carpeta «Descargas» de tu celular o computador.</p>
+        <p>Ahora toca el <strong>paso 2</strong>: abrir el ZIP.</p>
+        <a class="enlace-chico" href="#paso2">Ver cómo abrirlo ↓</a>
+        <p class="small">¿No ves que se haya descargado? <a id="reintento" href="#">Toca aquí para guardarlo de nuevo</a>.</p>
+      </div>
+
+      <div class="malbox" id="falla" hidden role="alert">
+        <p><strong>No pudimos armar el ZIP en este dispositivo.</strong> No pasa nada: descarga los archivos uno por uno con los botones de abajo (ya te los abrimos). Tienes que bajar los <span id="nFalla">6</span>.</p>
+      </div>
+
+      <p class="cuenta" id="cuenta" role="status"></p>
+
+      <details class="uno" id="uno">
+        <summary>Prefiero descargar uno por uno</summary>
+        <div id="lista"></div>
+      </details>
+    </section>
+
+    <!-- PASO 2: abrir -->
+    <section class="card" id="paso2" aria-labelledby="t2">
+      <p class="etq"><span class="num">2</span> Ábrelo</p>
+      <h2 id="t2">Cómo abrir lo que descargaste</h2>
+      <p class="lead">Elige dónde lo vas a abrir y sigue los pasos. Si los bajaste uno por uno, no hay nada que descomprimir: ábrelos desde «Descargas» y listo.</p>
+      <div class="tabs" role="tablist" aria-label="Tu dispositivo">
+        <button type="button" role="tab" id="tabAndroid" aria-selected="true" aria-controls="pAndroid">Android</button>
+        <button type="button" role="tab" id="tabIphone" aria-selected="false" aria-controls="pIphone">iPhone</button>
+        <button type="button" role="tab" id="tabPc" aria-selected="false" aria-controls="pPc">Computador</button>
+      </div>
+      <div id="pAndroid" role="tabpanel" aria-labelledby="tabAndroid">
+        <ol class="pasos">
+          <li>Cuando termine la descarga, toca el aviso <strong>«Abrir»</strong> que sale abajo o arriba. Si no lo ves, abre la aplicación <strong>«Archivos»</strong> (o «Mis archivos») y entra a <strong>«Descargas»</strong>.</li>
+          <li>Toca el archivo que termina en <strong>.zip</strong> y elige <strong>«Extraer»</strong> (o «Descomprimir»).</li>
+          <li>Se crea una carpeta con tus archivos. Abre la carpeta y toca el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+        </ol>
+      </div>
+      <div id="pIphone" role="tabpanel" aria-labelledby="tabIphone" hidden>
+        <ol class="pasos">
+          <li>Si Safari pregunta <strong>«¿Quieres descargar…?»</strong>, toca <strong>«Descargar»</strong>. Después toca el ícono de la flecha ↓ (arriba, junto a la barra de direcciones) y elige el archivo. También lo encuentras en la aplicación <strong>«Archivos»</strong> → <strong>«Descargas»</strong>.</li>
+          <li>Toca el .zip <strong>una vez</strong>: el iPhone lo abre solo y crea una carpeta con el mismo nombre.</li>
+          <li>Entra a la carpeta y toca el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+        </ol>
+      </div>
+      <div id="pPc" role="tabpanel" aria-labelledby="tabPc" hidden>
+        <ol class="pasos">
+          <li>El ZIP se guarda en tu carpeta <strong>«Descargas»</strong>. En Chrome también aparece abajo a la izquierda, o en el ícono de descargas (arriba a la derecha).</li>
+          <li>Windows: clic derecho sobre el ZIP → <strong>«Extraer todo…»</strong> → <strong>«Extraer»</strong>. Mac: doble clic.</li>
+          <li>Abre la carpeta que se creó y haz doble clic en el archivo <strong>«01»</strong>: es tu guía. Los demás son tus bonos.</li>
+        </ol>
+      </div>
+      <p class="tip">Si te pide con qué abrir el PDF, escoge <strong>«Visor de PDF»</strong>, <strong>«Drive»</strong> o <strong>«Adobe Acrobat»</strong>. La guía está pensada para leerla en el celular; los bonos, para imprimirlos.</p>
+    </section>
+
+    <!-- PASO 3: empezar -->
+    <section class="card" aria-labelledby="t3">
+      <p class="etq"><span class="num">3</span> Empieza por aquí</p>
+      <h2 id="t3">Cómo sacarle el mayor provecho</h2>
+      <p class="lead">No tienes que leerlo todo hoy. Sigue este orden:</p>
+      <ol class="ruta">
+        <li><strong>Hoy, 15 minutos.</strong> Abre la guía y lee los capítulos 1 y 2 («Cómo aprenden a hablar» y «Los 4 gestos»). Es la base de todos los juegos.</li>
+        <li><strong>Hoy mismo.</strong> Elige un juego (el 1, el 2 o el 4 son buenos para empezar) y juega de 10 a 15 minutos, con tu celular guardado.</li>
+        <li><strong>Este mes.</strong> Sigue el plan de 30 días (capítulo 8 y Bono 1) y anota lo que notes en el registro.</li>
+        <li><strong>Si algo te preocupa.</strong> Lee el capítulo 10 («Cuándo buscar apoyo profesional») y lleva el Bono 5 a la consulta con su pediatra.</li>
+      </ol>
+      <p class="tip"><strong>Para imprimir:</strong> si no tienes impresora, llévate los bonos en el celular a cualquier papelería. <strong>Para no perderlos:</strong> envíatelos a ti mismo por WhatsApp o súbelos a Google Drive.</p>
+    </section>
+
+    <!-- Guardar enlace -->
+    <section class="card" id="guardar" aria-labelledby="t4">
+      <h2 id="t4">Guarda este enlace</h2>
+      <p class="small">Es tu llave: con él puedes volver a bajar tu guía y tus bonos cuando quieras. Cada vez que lo abres, los botones de descarga se renuevan (duran 1 hora).</p>
+      <div class="fila">
+        <button type="button" id="copiar">Copiar mi enlace</button>
+        <a id="wa" class="wa" href="#" target="_blank" rel="noopener">Enviármelo por WhatsApp</a>
+      </div>
+      <p class="small" id="copiado" role="status"></p>
+    </section>
+
+    <!-- Ayuda -->
+    <section class="card" aria-labelledby="t5">
+      <h2 id="t5">¿Algo no se descargó o no se abre?</h2>
+      <p>Escríbenos por WhatsApp y te ayudamos paso a paso. Tienes garantía de 7 días. Y cuando ya hayas probado la guía, cuéntanos cómo te va: nos encantará saberlo.</p>
+      <div class="fila"><a id="ayuda" class="wa" href="https://wa.me/573117082179" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+      <p class="small" style="text-align:center">+57 311 708 2179</p>
+    </section>
+  </div>
+
+  <!-- Recuperar descarga -->
+  <section class="card" id="recuperar" hidden>
+    <h2>¿Cerraste la página y quieres volver a descargar?</h2>
+    <p class="small">Escribe el <strong>número de transacción</strong> de tu recibo de Wompi (sale en el correo del comprobante y en la pantalla de «Pago aprobado»). Ejemplo: 12295988-1797656624-86172</p>
+    <form id="form" autocomplete="off">
+      <input type="text" id="tx" inputmode="text" placeholder="Número de transacción" aria-label="Número de transacción" maxlength="80">
+      <button type="submit">Recuperar mi descarga</button>
+    </form>
+    <p class="small" id="errtx" style="color:var(--bad)" role="alert"></p>
+    <p class="small">¿Sigues sin poder? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a>.</p>
+  </section>
+
+  <footer>
+    <p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="../politica-privacidad.html">Privacidad</a></p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ======================================================================
+     CONFIGURACIÓN DEL PRODUCTO
+     Para otro producto digital se copia este archivo y se cambia solo esto
+     (y los textos de los pasos 2 y 3 en el HTML de arriba).
+     ====================================================================== */
+  var CFG={
+    api:'https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros',
+    producto:'Hablando con Amor',
+    whatsapp:'573117082179',
+    zip:'Hablando-con-Amor-Guia-y-bonos.zip',
+    catalogo:[
+      {re:/gu[ií]a principal/i,corto:'Guía principal',etq:'Guía',fondo:'#1F5A60',texto:'#F9D77E',para:'Empieza por aquí.',desc:'10 juegos para conversar con tu peque, rutinas habladas, plan de 30 días y cuándo buscar apoyo.',cap:'',pags:'40 páginas · 10 juegos'},
+      {re:/bono 1/i,corto:'Plan de 30 días y registro',etq:'1',fondo:'#F9D77E',texto:'#1F5A60',para:'Para jugar un poco cada día.',desc:'Marca cada día, anota las palabras nuevas y haz tu resumen del mes.',cap:'',pags:'4 páginas · imprimible'},
+      {re:/bono 2/i,corto:'Tarjetas para jugar',etq:'2',fondo:'#D6EEEA',texto:'#1F5A60',para:'Para los juegos 1, 2, 4, 6, 8 y 10.',desc:'62 tarjetas para recortar: animales, vehículos, comida, acciones, caras de emociones y lugares.',cap:'',pags:'7 páginas · imprimible'},
+      {re:/bono 3/i,corto:'Frases para cada momento del día',etq:'3',fondo:'#2F7F86',texto:'#FFFFFF',para:'Para pegar en la nevera.',desc:'Los 4 gestos y frases para el baño, la comida, vestirse, la calle y la noche.',cap:'',pags:'3 páginas · imprimible'},
+      {re:/bono 4/i,corto:'Cuentos y preguntas',etq:'4',fondo:'#E86F5B',texto:'#FFFFFF',para:'Para conversar e inventar cuentos.',desc:'40 preguntas por edad, 12 comienzos de cuento y una hoja para dibujarlo.',cap:'',pags:'5 páginas · imprimible'},
+      {re:/bono 5/i,corto:'Carpeta para la consulta',etq:'5',fondo:'#C8244B',texto:'#FFFFFF',para:'Para llevar al pediatra o al fonoaudiólogo.',desc:'Lista de hitos por edad y hojas para anotar lo que ves y tus preguntas.',cap:'',pags:'6 páginas · imprimible'}
+    ],
+    leeme:[
+      '1. Abre el archivo 01 (la guía) y lee los capítulos 1 a 5 (unos 15 minutos).',
+      '2. Elige un juego y pruébalo hoy, de 10 a 15 minutos.',
+      '3. Sigue el plan de 30 días (capítulo 8 y Bono 1) y anota lo que notes.',
+      '4. Imprime las tarjetas (Bono 2) y las frases para la nevera (Bono 3).',
+      '5. Si algo te preocupa, lee el capítulo 10 y lleva el Bono 5 a la consulta.'
+    ]
+  };
+
+  /* ====================== utilidades ====================== */
+  var $=function(i){return document.getElementById(i);};
+  function h(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  function pad(n){return (n<10?'0':'')+n;}
+  var params=new URLSearchParams(location.search);
+  var id=params.get('id');
+  var archivos=[], hechos={}, zipBlob=null, zipUrl=null, referencia='';
+
+  function hero(estado,titulo,sub){
+    $('hero').setAttribute('data-estado',estado);
+    $('titulo').textContent=titulo;
+    $('sub').textContent=sub;
+  }
+
+  if(params.get('env')==='test')$('prueba').hidden=false;
+  if(/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|Snapchat|TikTok|musical_ly|BytedanceWebview|MicroMessenger|\bLine\//i.test(navigator.userAgent))$('navegador').hidden=false;
+
+  /* ====================== ZIP (sin librerías) ====================== */
+  /*ZIP-INICIO*/
+  var TABLA=(function(){var t=new Uint32Array(256);for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
+  function crc32(u8){var c=0xFFFFFFFF;for(var i=0;i<u8.length;i++)c=TABLA[(c^u8[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+  function crearZip(items){
+    var enc=new TextEncoder(), partes=[], central=[], offset=0, d=new Date();
+    var dosT=((d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1))&0xFFFF;
+    var dosD=(((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate())&0xFFFF;
+    items.forEach(function(it){
+      var nom=enc.encode(it.nombre), crc=crc32(it.datos), tam=it.datos.length;
+      var l=new DataView(new ArrayBuffer(30));
+      l.setUint32(0,0x04034b50,true);l.setUint16(4,20,true);l.setUint16(6,0x0800,true);l.setUint16(8,0,true);
+      l.setUint16(10,dosT,true);l.setUint16(12,dosD,true);l.setUint32(14,crc,true);l.setUint32(18,tam,true);l.setUint32(22,tam,true);
+      l.setUint16(26,nom.length,true);l.setUint16(28,0,true);
+      partes.push(l.buffer,nom,it.datos);
+      var c=new DataView(new ArrayBuffer(46));
+      c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(10,0,true);
+      c.setUint16(12,dosT,true);c.setUint16(14,dosD,true);c.setUint32(16,crc,true);c.setUint32(20,tam,true);c.setUint32(24,tam,true);
+      c.setUint16(28,nom.length,true);c.setUint16(30,0,true);c.setUint16(32,0,true);c.setUint16(34,0,true);c.setUint16(36,0,true);c.setUint32(38,0,true);c.setUint32(42,offset,true);
+      central.push(c.buffer,nom);
+      offset+=30+nom.length+tam;
+    });
+    var tamC=0;central.forEach(function(p){tamC+=p.byteLength;});
+    var e=new DataView(new ArrayBuffer(22));
+    e.setUint32(0,0x06054b50,true);e.setUint16(4,0,true);e.setUint16(6,0,true);e.setUint16(8,items.length,true);e.setUint16(10,items.length,true);e.setUint32(12,tamC,true);e.setUint32(16,offset,true);e.setUint16(20,0,true);
+    return new Blob(partes.concat(central,[e.buffer]),{type:'application/zip'});
+  }
+  /*ZIP-FIN*/
+
+  function limpiar(s){
+    return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[·•]/g,'-').replace(/[^A-Za-z0-9 ._()\-]/g,'').replace(/\s+/g,' ').replace(/\s-\s(?:-\s)+/g,' - ').trim();
+  }
+  function extension(a){
+    try{var m=decodeURIComponent(new URL(a.url).pathname).match(/\.[A-Za-z0-9]{2,5}$/);if(m)return m[0].toLowerCase();}catch(e){}
+    return '.pdf';
+  }
+  function leeme(){
+    var L=['¡GRACIAS POR TU COMPRA!','',CFG.producto,'Tu guía y tus bonos: '+archivos.length+' archivos','','QUÉ HAY EN ESTA CARPETA',''];
+    archivos.forEach(function(a,i){L.push(pad(i+1)+'  '+String(a.nombre).replace(/·/g,'-'));});
+    L.push('','POR DÓNDE EMPEZAR','');
+    CFG.leeme.forEach(function(x){L.push(x);});
+    L.push('','Guarda estos archivos en un lugar seguro: envíatelos por WhatsApp o súbelos a Google Drive.','','¿NECESITAS AYUDA?','Escríbenos por WhatsApp al +57 311 708 2179 y dinos tu código de pedido'+(referencia?': '+referencia:'.'));
+    return L.join('\r\n')+'\r\n';
+  }
+
+  /* ====================== descarga de cada archivo ====================== */
+  function bajar(a,alProgreso){
+    return fetch(a.url).then(function(r){
+      if(!r.ok)throw new Error('http '+r.status);
+      var total=+r.headers.get('content-length')||0;
+      if(!r.body||!r.body.getReader)return r.arrayBuffer().then(function(b){alProgreso(1);return new Uint8Array(b);});
+      var lector=r.body.getReader(), partes=[], tengo=0;
+      function leer(){
+        return lector.read().then(function(x){
+          if(x.done){var out=new Uint8Array(tengo),o=0;partes.forEach(function(p){out.set(p,o);o+=p.length;});alProgreso(1);return out;}
+          partes.push(x.value);tengo+=x.value.length;if(total)alProgreso(Math.min(tengo/total,.99));
+          return leer();
+        });
+      }
+      return leer();
+    });
+  }
+  function progreso(f,txt){$('barra').style.width=Math.round(f*100)+'%';$('txtProg').textContent=txt;}
+
+  function construirZip(){
+    var n=archivos.length, datos=[];
+    function paso(i){
+      if(i>=n)return Promise.resolve();
+      return bajar(archivos[i],function(f){progreso((i+f)/n,'Preparando tus archivos… '+(i+1)+' de '+n);}).then(function(u8){datos.push(u8);return paso(i+1);});
+    }
+    return paso(0).then(function(){
+      progreso(1,'Armando tu ZIP…');
+      var items=[{nombre:'00 EMPIEZA AQUI.txt',datos:new TextEncoder().encode(leeme())}];
+      archivos.forEach(function(a,i){items.push({nombre:pad(i+1)+' '+limpiar(a.nombre)+extension(a),datos:datos[i]});});
+      return crearZip(items);
+    });
+  }
+
+  function guardarBlob(){
+    if(!zipUrl)zipUrl=URL.createObjectURL(zipBlob);
+    var a=document.createElement('a');
+    a.href=zipUrl;a.download=CFG.zip;a.rel='noopener';a.style.display='none';
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    $('reintento').href=zipUrl;$('reintento').setAttribute('download',CFG.zip);
+  }
+
+  function mb(bytes){return (bytes/1048576).toFixed(1).replace('.',',')+'\u00A0MB';}
+
+  function descargarTodo(reintentado){
+    var btn=$('btnTodo');
+    if(zipBlob){guardarBlob();$('listo').hidden=false;return;}
+    btn.disabled=true;$('txtTodo').textContent='Preparando tu descarga…';
+    $('falla').hidden=true;$('listo').hidden=true;$('progreso').hidden=false;progreso(0,'Preparando tus archivos…');
+    construirZip().then(function(blob){
+      zipBlob=blob;
+      $('progreso').hidden=true;
+      $('zipNombre').textContent='«'+CFG.zip+'»';$('zipMb').textContent=mb(blob.size);
+      $('listo').hidden=false;
+      $('txtTodo').textContent='Descargar todo otra vez';btn.disabled=false;
+      marcar(archivos.map(function(a){return a.nombre;}));
+      guardarBlob();
+    }).catch(function(){
+      if(!reintentado){
+        /* Los enlaces duran 1 hora: si vencieron, pedimos nuevos y probamos una vez más. */
+        refrescar().then(function(){descargarTodo(true);},function(){fallo();});
+        return;
+      }
+      fallo();
+    });
+    function fallo(){
+      $('progreso').hidden=true;btn.disabled=false;$('txtTodo').textContent='Intentar de nuevo';
+      $('falla').hidden=false;$('uno').open=true;
+      try{$('uno').scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}
+    }
+  }
+
+  /* ====================== marcar descargados ====================== */
+  var KEY='gph-hechos-'+(id||'');
+  function leerGuardados(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v:[];}catch(e){return [];}}
+  function persistir(){try{localStorage.setItem(KEY,JSON.stringify(Object.keys(hechos)));}catch(e){}}
+  function marcar(nombres){
+    nombres.forEach(function(n){hechos[n]=true;});
+    persistir();pintar();
+  }
+  function pintar(){
+    var n=0;
+    archivos.forEach(function(a,i){
+      var si=!!hechos[a.nombre];if(si)n++;
+      var chip=$('chip'+i),link=a.link;
+      if(chip)chip.classList.toggle('hecho',si);
+      if(link){link.classList.toggle('hecho',si);link.textContent=si?'✓ Descargado':'Descargar';}
+    });
+    var N=archivos.length,c=$('cuenta');
+    if(!N){c.textContent='';return;}
+    if(n===0)c.textContent='Descargados: 0 de '+N;
+    else if(n<N)c.textContent='Descargados: '+n+' de '+N+'. Te faltan '+(N-n)+': cada bono sirve para un momento distinto.';
+    else c.textContent='✓ Ya descargaste los '+N+' archivos. ¡Los tienes todos!';
+  }
+
+  /* ====================== pintar la entrega ====================== */
+  function infoDe(a,i){
+    for(var k=0;k<CFG.catalogo.length;k++){if(CFG.catalogo[k].re.test(a.nombre))return CFG.catalogo[k];}
+    return {corto:a.nombre,etq:String(i+1),fondo:'#CFE2F6',texto:'#12295B',para:'',desc:'',cap:'',pags:''};
+  }
+  function mini(info,grande){var m=h('span','mini'+(grande?' g':''),info.etq);m.style.background=info.fondo;m.style.color=info.texto;m.setAttribute('aria-hidden','true');return m;}
+
+  function dibujar(){
+    var chips=$('chips'),lista=$('lista');
+    chips.textContent='';lista.textContent='';
+    archivos.forEach(function(a,i){
+      a.info=infoDe(a,i);
+      var li=h('li','chip');li.id='chip'+i;
+      li.appendChild(mini(a.info,false));
+      li.appendChild(h('span','tx',a.info.corto));
+      li.appendChild(h('span','ck','✓'));
+      chips.appendChild(li);
+
+      var d=h('div','arch');
+      d.appendChild(mini(a.info,true));
+      var c=h('div','cuerpo');
+      c.appendChild(h('h3','',a.info.corto));
+      if(a.info.para)c.appendChild(h('p','para',a.info.para));
+      if(a.info.desc)c.appendChild(h('p','desc',a.info.desc));
+      var meta=h('p','meta');
+      if(a.info.cap)meta.appendChild(h('span','pill','Va con el '+a.info.cap));
+      if(a.info.pags)meta.appendChild(h('span','pill',a.info.pags));
+      if(meta.firstChild)c.appendChild(meta);
+      var l=h('a','btn2','Descargar');
+      l.href=a.url;l.rel='noopener';l.setAttribute('download','');
+      l.addEventListener('click',function(){marcar([a.nombre]);});
+      a.link=l;
+      c.appendChild(l);
+      d.appendChild(c);
+      lista.appendChild(d);
+    });
+    $('nArch').textContent=archivos.length;$('nFalla').textContent=archivos.length;
+    $('txtTodo').textContent='Descargar todo ('+archivos.length+' archivos)';
+    if(archivos.length<2){
+      $('btnTodo').hidden=true;$('notaTodo').hidden=true;$('btnUno').hidden=false;$('btnUno').href=archivos[0].url;
+      $('btnUno').addEventListener('click',function(){marcar([archivos[0].nombre]);});
+      $('uno').hidden=true;
+    }
+  }
+
+  function refrescar(){
+    return fetch(CFG.api+'/entrega?id='+encodeURIComponent(id)).then(function(r){return r.json();}).then(function(j){
+      if(j.estado!=='APPROVED'||!j.archivos||!j.archivos.length)throw new Error('sin archivos');
+      j.archivos.forEach(function(n){
+        archivos.forEach(function(a){if(a.nombre===n.nombre){a.url=n.url;if(a.link)a.link.href=n.url;}});
+      });
+    });
+  }
+
+  function mostrarEntrega(j){
+    referencia=j.referencia||'';
+    try{var kp='fbp_'+id,visto=false;try{visto=!!localStorage.getItem(kp);}catch(e){}if(window.fbq&&id&&!visto){fbq('track','PageView');fbq('track','Purchase',{value:19900,currency:'COP',content_ids:['hablando-con-amor'],content_type:'product',content_name:'Hablando con Amor'},{eventID:id});try{localStorage.setItem(kp,'1');}catch(e){}}}catch(e){}
+    hero('ok','¡Gracias! Tu pago fue confirmado','Tu guía y tus bonos ya son tuyos. Sigue estos 3 pasos y los tendrás en tu celular en un par de minutos.');
+    if(referencia){$('ref').textContent=referencia;$('pedido').hidden=false;}
+    archivos=j.archivos.map(function(a){return {nombre:a.nombre,url:a.url};});
+    var g=leerGuardados();g.forEach(function(n){hechos[n]=true;});
+    dibujar();pintar();
+    $('entrega').hidden=false;
+    $('ayuda').href='https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent('Hola, necesito ayuda con mi descarga. Mi código de pedido es '+(referencia||'(no lo veo)')+'.');
+    activarGuardar();
+    $('btnTodo').addEventListener('click',function(){descargarTodo(false);});
+  }
+
+  /* ====================== pestañas de dispositivo ====================== */
+  var tabs=[['tabAndroid','pAndroid'],['tabIphone','pIphone'],['tabPc','pPc']];
+  function elegir(t){
+    tabs.forEach(function(x){
+      var on=(x[0]===t);
+      $(x[0]).setAttribute('aria-selected',on?'true':'false');
+      $(x[1]).hidden=!on;
+    });
+  }
+  tabs.forEach(function(x){$(x[0]).addEventListener('click',function(){elegir(x[0]);});});
+  (function(){var ua=navigator.userAgent;elegir(/iPhone|iPad|iPod/i.test(ua)?'tabIphone':(/Android/i.test(ua)?'tabAndroid':'tabPc'));})();
+
+  /* ====================== guardar enlace ====================== */
+  function activarGuardar(){
+    var enlace=location.origin+location.pathname+'?id='+encodeURIComponent(id);
+    $('wa').href='https://wa.me/?text='+encodeURIComponent('Mi enlace para descargar la guía: '+enlace);
+    $('copiar').addEventListener('click',function(){
+      var ok=function(){$('copiado').textContent='Enlace copiado. Pégalo en tus notas o envíatelo por WhatsApp.';};
+      var no=function(){$('copiado').textContent='No pudimos copiarlo solo. Mantén presionada la barra de direcciones y copia el enlace.';};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(enlace).then(ok,no);}else{no();}
+    });
+  }
+
+  /* ====================== recuperar con el número de transacción ====================== */
+  $('form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=$('tx').value.trim(),err=$('errtx');
+    if(!/^[A-Za-z0-9_-]{5,80}$/.test(v)){err.textContent='Revisa el número: solo lleva letras, números y guiones, sin espacios.';return;}
+    err.textContent='';
+    location.href='gracias.html?id='+encodeURIComponent(v);
+  });
+
+  /* ====================== consultar el pago ====================== */
+  if(!id){
+    hero('espera','¿Buscas tu descarga?','Si ya pagaste, escribe abajo el número de transacción de tu recibo de Wompi y te mostramos tus archivos. Si aún no has pagado, puedes hacerlo desde la página de la guía.');
+    $('recuperar').hidden=false;
+    return;
+  }
+  var intentos=0;
+  function consultar(){
+    intentos++;
+    fetch(CFG.api+'/entrega?id='+encodeURIComponent(id)).then(function(r){return r.json();}).then(function(j){
+      j=j||{};
+      if(j.estado==='APPROVED'){
+        if(j.archivos&&j.archivos.length){
+          mostrarEntrega(j);
+        }else{
+          hero('ok','¡Pago confirmado!','Tu pago está confirmado, pero los archivos aún no están disponibles aquí. Escríbenos por WhatsApp con este código de pedido: '+(j.referencia||'')+' y te los enviamos.');
+        }
+      }else if(j.estado==='PENDING'){
+        hero('espera','Tu pago está pendiente','Esperando la confirmación del banco o de Nequi. Esta página se actualiza sola.');
+        if(intentos<36)setTimeout(consultar,5000);
+      }else if(j.estado){
+        hero('error','El pago no se completó','Wompi reporta el estado: '+j.estado+'. No se hizo ningún cobro por una compra incompleta. Puedes intentarlo de nuevo desde la página de la guía.');
+      }else{
+        hero('error','No pudimos confirmar el pago',j.error||'Escríbenos por WhatsApp y lo revisamos.');
+        $('recuperar').hidden=false;
+      }
+    }).catch(function(){
+      hero('error','No pudimos conectar','Revisa tu internet y recarga la página. Si sigue igual, escríbenos por WhatsApp.');
+    });
+  }
+  consultar();
+})();
+</script>
+</body>
+</html>
