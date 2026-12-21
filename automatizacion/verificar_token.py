@@ -22,11 +22,6 @@ PERMISOS_PUBLICAR = {
     'pages_manage_posts': 'publicar en Facebook',
     'instagram_content_publish': 'publicar en Instagram',
 }
-PERMISOS_COMENTARIOS = {
-    'pages_read_user_engagement': 'leer comentarios de Facebook',
-    'pages_manage_engagement': 'responder comentarios de Facebook',
-    'instagram_manage_comments': 'leer y responder comentarios de Instagram',
-}
 
 
 def main():
@@ -79,11 +74,20 @@ def main():
                     print(f'OK  Permiso para {v}.')
                 else:
                     fallas.append(f'Falta el permiso {k} ({v}).')
-            for k, v in PERMISOS_COMENTARIOS.items():
-                if k in scopes:
-                    print(f'OK  Permiso para {v}.')
-                else:
-                    avisos.append(f'Falta el permiso {k} ({v}).')
+
+    # Lectura real de comentarios de la última pieza publicada (es lo que necesitan las respuestas automáticas).
+    try:
+        import json
+        est = json.load(open(P.EST, encoding='utf-8'))
+        ult = sorted((v for v in est.values() if v.get('actualizado')), key=lambda v: v['actualizado'])[-1]
+        if ult.get('facebook'):
+            P.graph(f'{ult["facebook"]}/comments', dict(fields='id', limit=1), method='GET')
+            print('OK  Puede leer los comentarios de Facebook.')
+        if ult.get('instagram'):
+            P.graph(f'{ult["instagram"]}/comments', dict(fields='id', limit=1), method='GET')
+            print('OK  Puede leer los comentarios de Instagram.')
+    except Exception as e:
+        avisos.append('No pudo leer comentarios (las respuestas automáticas no funcionarían): ' + str(e)[:200])
 
     for a in avisos:
         print('AVISO', a)
