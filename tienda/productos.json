@@ -1,6 +1,6 @@
 {
   "_ayuda": "Para agregar un producto: copia un bloque de 'productos', cambia el id (solo letras minúsculas, números y guion), sube su portada a tienda/img/ y corre: python3 tienda/construir.py. Para cambiar el producto destacado: python3 tienda/construir.py --foco ID. Estado 'activo' se muestra con botón; 'pronto' se muestra sin enlace.",
-  "foco": "postres",
+  "foco": "guia",
   "whatsapp": "573117082179",
   "productos": [
     {
