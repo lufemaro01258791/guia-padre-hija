@@ -1,0 +1,27 @@
+name: Verificar token de Meta
+
+# Comprueba cada día (y cuando lo pidas) que el token de Meta sigue sirviendo.
+# Si falla, la ejecución sale en rojo y GitHub avisa por correo.
+
+on:
+  schedule:
+    - cron: '41 11 * * *'   # 6:41 a. m. hora de Colombia (GitHub puede tardar)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar token
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python automatizacion/verificar_token.py
