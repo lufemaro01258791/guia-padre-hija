@@ -3,7 +3,7 @@
 """
 Publica en la Página de Facebook y en Instagram lo que toque según contenido/calendario.json.
 
-Se ejecuta solo cada 30 minutos con GitHub Actions (.github/workflows/publicar.yml).
+Lo mantiene vivo automatizacion/bucle.py desde GitHub Actions (.github/workflows/publicar.yml): revisa el calendario cada minuto.
 Usa únicamente la biblioteca estándar de Python. Los secretos vienen del entorno:
   META_PAGE_TOKEN  token de acceso de la Página (larga duración)
   FB_PAGE_ID       id de la Página de Facebook
@@ -220,6 +220,10 @@ def main():
                     s.pop('error_' + canal, None)
                     log(f'  {canal}: publicado ({r[canal]})')
                     hechos += 1
+                    # se guarda enseguida: si algo falla después, esa pieza no se vuelve a publicar
+                    if not prueba:
+                        s['actualizado'] = ahora.isoformat(timespec='seconds')
+                        json.dump(est, open(EST, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             except Exception as e:
                 s['intentos'] = s.get('intentos', 0) + 1
                 s['error_' + canal] = str(e)[:400]

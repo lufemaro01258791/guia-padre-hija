@@ -1,8 +1,8 @@
 name: Responder comentarios
 
+# Las respuestas automáticas ahora las hace el publicador cada 10 minutos (automatizacion/bucle.py),
+# porque el reloj de GitHub corría cada 3 a 8 horas. Este flujo queda solo para lanzarlo a mano.
 on:
-  schedule:
-    - cron: '22,52 * * * *'
   workflow_dispatch:
     inputs:
       prueba:

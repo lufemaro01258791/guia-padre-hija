@@ -1,18 +1,22 @@
 name: Publicar contenido
 
+# El reloj (cron) de GitHub corre cada 3 a 8 horas aunque se pida cada 10 minutos, y por eso las piezas salían tarde.
+# Ahora esta ejecución se queda viva unas 5 h 30 min, revisa el calendario cada minuto y publica a la hora exacta.
+# Antes de empezar deja en cola la siguiente ejecución, así que siempre hay una corriendo o a punto de arrancar.
+
 on:
   schedule:
-    # GitHub salta muchas ejecuciones programadas: se pide cada 10 minutos para que alguna caiga cerca de la hora de cada pieza.
-    - cron: '7,17,27,37,47,57 * * * *'
+    # Respaldo: si por algún motivo la cadena se cortara, GitHub la vuelve a levantar.
+    - cron: '17 * * * *'
   push:
-    # Subir un cambio al calendario (o tocar disparar.txt) publica lo que ya esté a su hora, sin esperar al reloj de GitHub.
+    # Subir un cambio al calendario (o tocar disparar.txt) levanta la cadena si estuviera detenida.
     paths:
       - 'contenido/calendario.json'
       - 'contenido/disparar.txt'
   workflow_dispatch:
     inputs:
       solo:
-        description: 'ID de una pieza para publicar ahora (por ejemplo R01). Déjalo vacío para publicar lo que toque.'
+        description: 'ID de una pieza para publicar ahora (por ejemplo R01). Déjalo vacío para dejar corriendo el publicador.'
         required: false
         default: ''
       prueba:
@@ -22,20 +26,30 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: publicar
+  # Una sola ejecución automática a la vez. Las manuales (solo / prueba) van aparte para que salgan al instante.
+  group: ${{ (github.event_name == 'workflow_dispatch' && (github.event.inputs.solo != '' || github.event.inputs.prueba == 'true')) && 'publicar-manual' || 'publicar' }}
   cancel-in-progress: false
 
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Publicar lo que toque
+      - name: Dejar en cola la siguiente ejecución
+        if: ${{ github.event.inputs.solo == '' && github.event.inputs.prueba != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --ref "$GITHUB_REF_NAME"
+      - name: Publicar
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -43,13 +57,19 @@ jobs:
           SOLO: ${{ github.event.inputs.solo }}
           PRUEBA: ${{ github.event.inputs.prueba }}
         run: |
-          ARGS=""
-          if [ -n "$SOLO" ]; then ARGS="$ARGS --solo $SOLO"; fi
-          if [ "$PRUEBA" = "true" ]; then ARGS="$ARGS --prueba"; fi
-          python automatizacion/publicar.py $ARGS
+          if [ -n "$SOLO" ] || [ "$PRUEBA" = "true" ]; then
+            ARGS=""
+            if [ -n "$SOLO" ]; then ARGS="$ARGS --solo $SOLO"; fi
+            if [ "$PRUEBA" = "true" ]; then ARGS="$ARGS --prueba"; fi
+            python automatizacion/publicar.py $ARGS
+          else
+            python automatizacion/bucle.py
+          fi
       - name: Guardar estado
+        if: always()
         run: |
           git config user.name "publicador"
           git config user.email "publicador@users.noreply.github.com"
           git add contenido/estado.json || true
-          git diff --cached --quiet || (git commit -m "Estado de publicación" && git pull --rebase && git push)
+          git diff --cached --quiet || git commit -m "Estado de publicación"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
