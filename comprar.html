@@ -4,20 +4,76 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D2B35">
 <title>Compra tu guía · Criar a mi hija siendo padre soltero</title>
+<link rel="preload" href="fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-body{font-family:system-ui,sans-serif;max-width:36rem;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#17203A}
-h1{font-size:1.5rem;color:#12295B;margin-bottom:.2rem}
-h2{font-size:1.05rem;color:#12295B;margin:0 0 .5rem}
-.precio{font-size:2rem;font-weight:700;color:#12295B;margin:.2rem 0}
-.caja{background:#F6F7FA;border:1px solid #D9DEE8;border-radius:12px;padding:1rem 1.1rem;margin:1rem 0}
-.aviso{background:#FFF7E0;border-color:#F0D58A}
-ol{margin:.4rem 0 0;padding-left:1.3rem}
-li{margin:.35rem 0}
-button{width:100%;padding:1rem 1.2rem;background:#12295B;color:#fff;border:0;border-radius:10px;font-weight:700;font-size:1.05rem;cursor:pointer}
-button:disabled{opacity:.6;cursor:default}
-.small{font-size:.9rem;color:#566077}
-#estado{min-height:1.4rem}
+@font-face{font-family:'Poppins';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/lora-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/lora-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:500;font-style:italic;font-display:swap;src:url(fonts/lora-latin-500-italic.woff2) format('woff2')}
+:root{--noche:#0D2B35;--noche2:#14424B;--mar:#1D6A6B;--bruma:#F0F7F5;--bruma2:#E1EFEC;--blanco:#fff;--ambar:#FFB02E;--ambar-d:#B45F00;--ambar-t:#8F4A00;--coral:#D43F28;--mantequilla:#FFE9A8;--tinta:#12303A;--suave:#47636A;--linea:#C9DDD9;--display:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--texto:'Lora',Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--texto);font-size:18px;line-height:1.65;color:var(--tinta);background:var(--bruma)}
+h1,h2,h3,.brand{font-family:var(--display);color:var(--noche)}
+img{max-width:100%;height:auto;display:block}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.wrap{width:100%;max-width:680px;margin:0 auto;padding:0 20px}
+.s{padding:56px 0}
+.s.alt{background:var(--bruma2)}
+h2{font-weight:800;font-size:clamp(25px,6.6vw,34px);line-height:1.13;letter-spacing:-.02em;margin-bottom:14px}
+h3{font-weight:700;font-size:18px;line-height:1.3}
+p+p{margin-top:12px}
+.lead{font-size:19px;color:#2B4850}
+.small{font-size:15.5px;color:var(--suave)}
+.mob{white-space:nowrap}
+
+/* botón de compra: grande, cálido y con relieve */
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:76px;padding:14px 22px;border:0;border-radius:18px;cursor:pointer;overflow:hidden;font-family:var(--display);font-weight:800;font-size:clamp(18px,5vw,21px);line-height:1.15;color:#2A1600;text-align:center;background:linear-gradient(180deg,#FFC247 0%,#FFAA22 55%,#FF9A14 100%);box-shadow:0 6px 0 var(--ambar-d),0 18px 34px rgba(255,154,20,.34),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .12s ease,box-shadow .12s ease}
+.btn svg{width:26px;height:26px;flex:0 0 auto}
+.btn .bl{display:flex;flex-direction:column;align-items:center;gap:3px}
+.btn .bl b{font-size:clamp(21px,5.8vw,24px);font-weight:800;line-height:1.1}
+.btn .bl i{font-family:var(--display);font-style:normal;font-weight:700;font-size:clamp(13px,3.6vw,15px);line-height:1.2;color:#4A2A00}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--ambar-d),0 8px 18px rgba(255,154,20,.28),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn:after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:28%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:brillo 5.5s ease-in-out 1.8s infinite;pointer-events:none}
+@keyframes brillo{0%,68%{left:-45%}100%{left:140%}}
+.cta{margin-top:26px}
+.fine{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-family:var(--display);font-weight:700;font-size:13.5px;line-height:1.3}
+.fine span{display:inline-flex;align-items:center;gap:7px}
+.fine svg{width:16px;height:16px;flex:0 0 auto;stroke:var(--ambar);fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+
+
+body{background:var(--bruma)}
+.top{background:linear-gradient(180deg,#0D2B35,#13404A);padding:12px 0 16px;color:#CFE3E1}
+.top .brand{display:block;color:#fff;font-size:14.5px}
+.pr{display:flex;gap:16px;align-items:center;margin-top:16px}
+.pr img{flex:0 0 84px;width:84px;border-radius:3px;box-shadow:0 14px 26px rgba(0,0,0,.45);transform:rotate(-3deg)}
+.pr h1{color:#fff;font-size:20px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin-bottom:4px}
+.pr p{font-size:15px;line-height:1.4;color:#B9D3D1}
+.precio{margin-top:14px;font-family:var(--display);font-weight:800;font-size:clamp(34px,10vw,44px);line-height:1;letter-spacing:-.03em;color:var(--ambar)}
+.precio small{font-size:.4em;font-weight:700;color:#fff;letter-spacing:0}
+.box{margin:18px 0 0}
+.box h2{font-size:21px;margin-bottom:4px}
+.nota{margin-top:12px;font-size:14.5px;line-height:1.5;color:var(--suave)}
+.pagar{position:sticky;bottom:0;z-index:5;margin:0 -20px;padding:12px 20px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(240,247,245,0),var(--bruma) 34%)}
+#estado{min-height:1.5rem;margin-top:12px;font-size:15.5px;color:var(--suave)}
+.btn:disabled{opacity:.7;cursor:default;animation:none}
+.btn:disabled:after{display:none}
+.lock{display:inline-flex;gap:8px;align-items:center;margin-top:12px;font-family:var(--display);font-weight:700;font-size:13.5px;color:var(--noche)}
+.lock svg{width:16px;height:16px;stroke:var(--mar);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.steps{list-style:none;counter-reset:s;margin-top:12px}
+.steps li{counter-increment:s;position:relative;padding-left:52px;margin-top:18px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--noche);color:#fff;font:800 17px var(--display);display:flex;align-items:center;justify-content:center}
+.steps li{font-size:16.5px;line-height:1.5;margin-top:12px}
+.steps b,.steps strong{font-family:var(--display);font-weight:700;color:var(--noche)}
+.nw{white-space:nowrap}
+.links{padding:6px 0 40px;font-size:15px}
+.links a{color:var(--mar)}
+@media (min-width:900px){.sticky{display:none}}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -27,25 +83,37 @@ fbq('init',PIXEL_ID);
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
-<h1>Criar a mi hija siendo padre soltero</h1>
-<p class="small">Guía práctica LATAM + 5 bonos para imprimir · archivos PDF</p>
-<p class="precio">$24.900 COP <span class="small">· pago único</span></p>
+<header class="top">
+  <div class="wrap">
+    <span class="brand">Esencia de Hoy</span>
+    <div class="pr">
+      <img src="img/crianza-portada.jpg" width="84" height="119" alt="Portada de la guía">
+      <div>
+        <h1>Criar a mi hija siendo padre soltero</h1>
+        <p>Guía práctica LATAM + 5 bonos para imprimir · archivos PDF</p>
+      </div>
+    </div>
+    <p class="precio">$24.900<small> COP · pago único</small></p>
+  </div>
+</header>
 
-<div class="caja aviso">
-  <h2>Antes de pagar: cómo recibes tu guía</h2>
-  <ol>
-    <li>Pagas de forma segura en Wompi (tarjeta, Nequi, PSE u otro medio).</li>
-    <li>Cuando veas <strong>«¡Pago aprobado!»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de Wompi.</li>
-    <li>Ahí aparece la descarga de tu guía y de los 5 bonos. <strong>Guarda esa página en favoritos</strong> o cópiate el enlace que te mostramos.</li>
-  </ol>
-  <p class="small" style="margin-bottom:0">Si cierras la pantalla sin querer, no pasa nada: con el número de transacción de tu recibo de Wompi puedes recuperar tu descarga.</p>
-</div>
+<main class="wrap">
+  <section class="box">
+    <h2>Antes de pagar: cómo recibes tu guía</h2>
+    <ol class="steps">
+      <li>Pagas de forma segura en Wompi (tarjeta, Nequi, PSE u otro medio).</li>
+      <li>Cuando veas <strong>«¡Pago aprobado!»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de Wompi.</li>
+      <li>Ahí aparece la descarga de tu guía y de los 5 bonos. <strong>Guarda esa página en favoritos</strong> o cópiate el enlace que te mostramos.</li>
+    </ol>
+    <p class="nota">Si cierras la pantalla sin querer, no pasa nada: con el número de transacción de tu recibo de Wompi puedes recuperar tu descarga.</p>
+  </section>
 
-<p><button id="pagar" type="button">Pagar $24.900 COP con Wompi</button></p>
-<p class="small" id="estado" role="status"></p>
-
-<p class="small">Garantía de 7 días. ¿Dudas? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a>.</p>
-<p class="small"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
+  <p class="pagar"><button class="btn" id="pagar" type="button"><span class="bl"><b>Pagar con Wompi</b><i>$24.900 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+  <p class="small" id="estado" role="status" style="margin-top:0"></p>
+  <p class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro en Wompi. Garantía de 7 días.</p>
+  <p class="small" style="margin-top:10px">¿Dudas? Escríbenos por WhatsApp al <a class="nw" href="https://wa.me/573117082179" style="color:var(--mar)">+57 311 708 2179</a>.</p>
+  <p class="small links"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="politica-privacidad.html">Privacidad</a></p>
+</main>
 
 <script>
 try{fbq('track','PageView');}catch(e){}
