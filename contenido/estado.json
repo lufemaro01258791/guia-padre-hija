@@ -33,5 +33,11 @@
   "facebook": "1309500362252311_122129660289505550",
   "actualizado": "2026-12-21T12:30:52-05:00",
   "instagram": "18664066363029702"
+ },
+ "A03": {
+  "facebook": "1309500362252311_122129863815505550",
+  "actualizado": "2026-12-22T12:30:41-05:00",
+  "intentos": 1,
+  "error_instagram": "HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"A7mzuvUr2d5ejeGYkZlk4QT\"}}"
  }
 }
