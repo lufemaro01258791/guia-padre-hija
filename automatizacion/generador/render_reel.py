@@ -96,7 +96,7 @@ def end_card(items, t0, offer=False):
     cv = cover_layer(470)
     items.append(Item(cv, *at(cv, cx=540, y=410), t0 + 0.25, rise=60))
     y = 410 + cv.height - 60 + 14
-    t1 = text_layer(PRODUCT, 'B', 800, 900, 120, 52, 40, GOLD)
+    t1 = text_layer(MARCA, 'B', 800, 900, 120, 52, 40, GOLD)
     items.append(Item(t1, *at(t1, cx=540, y=y), t0 + 0.5))
     y += t1.height + 4
     sub = 'Guía de 68 páginas + 5 bonos' + (f' · {C.PRICE_TXT} COP' if offer else '')
@@ -120,7 +120,7 @@ def end_card(items, t0, offer=False):
 
 def build(p):
     items = []
-    tag = text_layer(PRODUCT, 'S', 700, 900, 50, 34, 28, GOLD, align='left')
+    tag = text_layer(MARCA, 'S', 700, 900, 50, 34, 28, GOLD, align='left')
     tpl = p['tpl']
     offer = bool(p.get('offer'))
     cover_t = 3.0

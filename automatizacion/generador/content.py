@@ -76,9 +76,9 @@ add(id='C05', date='2026-12-22', kind='carousel', tema='C', hash=H_FRASES,
     cap_hook='Escucharla de verdad en 4 gestos.',
     cap=['1. Suelta lo que tienes en la mano.', '2. Ponte a su altura.', '3. Repite lo que entendiste.', '4. Haz una sola pregunta curiosa.',
          'Cada gesto está explicado con un ejemplo en el capítulo 3 de la guía.'],
-    q='¿Cuál de los cuatro te cuesta más?',
+    q='¿Cuál de los cuatro gestos probarías primero?',
     slides=[
-        dict(k='cover', kicker='Capítulo 3 · Confianza y comunicación', t='Escucha activa en 4 gestos', sub='Para cuando tu hija te cuenta algo'),
+        dict(k='cover', kicker='Capítulo 3 · Confianza y comunicación', t='Escucha activa en 4 gestos', sub='Para cuando una hija cuenta algo'),
         dict(k='steps', n='1', t='Suelta lo que tienes en la mano', body='Celular abajo, televisor apagado. Aunque sean cinco minutos.'),
         dict(k='steps', n='2', t='Ponte a su altura', body='Si es pequeña, agáchate. Si es mayor, siéntate a su lado.'),
         dict(k='steps', n='3', t='Repite lo que entendiste', body='Te corregirá si te equivocaste, y sabrá que la escuchaste.',
@@ -98,15 +98,15 @@ add(id='I06', date='2026-12-23', kind='image', tpl='frase', tema='C', hash=H_FRA
     q='¿Te ha dicho algo parecido? ¿Cómo respondiste?')
 
 add(id='I07', date='2026-12-24', kind='image', tpl='cita', tema='D', hash=H_GEN,
-    fuente='Capítulo 1 · Lo que tu hija más necesita de ti', q_src='Presencia, no perfección',
-    label='Esta Nochebuena',
+    fuente='Capítulo 1 de la guía', q_src='Presencia, no perfección',
+    label='Esta Navidad',
     title='Presencia, no perfección.',
-    body='Diez minutos de atención real, sin celular en la mano, valen más que dos horas a medias. Tu hija no recuerda si la casa estaba ordenada; recuerda si te interesaste por ella.',
+    body='Diez minutos de atención real, sin celular en la mano, valen más que dos horas a medias. Una hija no recuerda si la casa estaba ordenada; recuerda si alguien se interesó por ella.',
     cap_hook='Esta noche no tiene que salir perfecta.',
     cap=['Diez minutos de atención real, sin celular en la mano, valen más que dos horas a medias.',
-         'Tu hija no recuerda si la casa estaba ordenada. Recuerda si te interesaste por ella.',
-         'Feliz Nochebuena.'],
-    q='¿Cuál es el momento que más disfrutas con tu hija en estas fechas?')
+         'Una hija no recuerda si la casa estaba ordenada. Recuerda si alguien se interesó por ella.',
+         'Feliz Navidad.'],
+    q='¿Cuál es un momento sencillo que hace especial una noche como esta?')
 
 add(id='R08', date='2026-12-25', kind='reel', tpl='frase', tema='D', hash=H_FRASES,
     fuente='Bono 2 · 50 frases para conectar', q_src='Es normal extrañarla',
@@ -121,11 +121,11 @@ add(id='R08', date='2026-12-25', kind='reel', tpl='frase', tema='D', hash=H_FRAS
 # ---------------------------------------------------------------- SEMANA 2 · qué incluye + reparar + pausa
 add(id='C09', date='2026-12-26', kind='carousel', tema='D', hash=H_GEN, offer=True,
     fuente='Guía + 5 bonos', q_src=None,
-    cap_hook='Esto es lo que trae «Criar a mi hija siendo padre soltero».',
+    cap_hook='Esto es lo que trae la guía para papás que crían a una hija.',
     cap=['Una guía de 68 páginas en 15 capítulos, para abrirla según lo que estés viviendo: las mañanas, el “no quiero hablar”, la primera menstruación, los límites sin gritar.',
          'Y 5 bonos de 39 páginas en total, para imprimir y llenar a mano.',
          f'Precio: {PRICE_TXT} COP, pago único. Garantía de 7 días: si no es lo que esperabas, escríbenos por WhatsApp. La descarga es al instante, apenas se aprueba el pago.'],
-    q='¿Qué momento con tu hija quisieras tener más resuelto?',
+    q='¿Qué capítulo te gustaría abrir primero?',
     slides=[
         dict(k='cover', kicker='Guía + 5 bonos', t='Una guía para abrir cuando la necesites', sub='68 páginas · 15 capítulos · 5 bonos para imprimir'),
         dict(k='list', t='Algunos de los 15 capítulos', items=[
@@ -142,18 +142,18 @@ add(id='C09', date='2026-12-26', kind='carousel', tema='D', hash=H_GEN, offer=Tr
 
 add(id='R10', date='2026-12-27', kind='reel', tpl='pasos', tema='D', hash=H_GEN,
     fuente='Capítulo 5 · Emociones', q_src='La pausa del papá',
-    hook='La pausa del papá: qué hacer cuando sientes que vas a explotar',
+    hook='La pausa del papá: qué hacer cuando la paciencia se agota',
     steps=[('Respira lento, tres veces', ''),
            ('Dilo en voz alta', '“Estoy muy molesto, necesito dos minutos para calmarme y luego hablamos.”'),
            ('Aléjate un momento', 'A un lugar seguro: lávate la cara o toma agua.'),
            ('Vuelve con voz baja', 'Retoma la conversación con calma.')],
-    cap_hook='La pausa del papá: 4 pasos para cuando sientes que vas a explotar.',
+    cap_hook='La pausa del papá: 4 pasos para cuando la paciencia se agota.',
     cap=['1. Respira lento, tres veces.',
          '2. Dilo en voz alta: “Estoy muy molesto, necesito dos minutos para calmarme y luego hablamos.”',
          '3. Aléjate un momento a un lugar seguro, lávate la cara o toma agua.',
          '4. Vuelve y retoma la conversación con voz baja.',
-         'Los golpes, insultos, amenazas y humillaciones enseñan miedo, no conducta, y dañan la confianza que estás construyendo.'],
-    q='¿Cuál es tu señal de que necesitas una pausa?')
+         'Los golpes, insultos, amenazas y humillaciones enseñan miedo, no conducta, y dañan la confianza que se está construyendo.'],
+    q='¿Qué otro paso agregarías a la pausa?')
 
 add(id='C11', date='2026-12-28', kind='carousel', tema='C', hash=H_FRASES,
     fuente='Capítulo 3 · Confianza y comunicación', q_src='Pide disculpas sin “peros”',
@@ -182,27 +182,27 @@ add(id='I12', date='2026-12-29', kind='image', tpl='frase', tema='C', hash=H_FRA
 
 add(id='R13', date='2026-12-30', kind='reel', tpl='frase', tema='C', hash=H_FRASES,
     fuente='Bono 2 · 50 frases para conectar', q_src='Hoy fue un día pesado',
-    hook='Tu hija llega diciendo:', says='“Todo me sale mal.”',
+    hook='Una hija llega diciendo:', says='“Todo me sale mal.”',
     reply='“Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”',
-    cap_hook='“Todo me sale mal.” Qué decirle a tu hija después de un mal día.',
+    cap_hook='“Todo me sale mal.” Qué decirle a una hija después de un mal día.',
     cap=['Prueba con: “Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”',
          'Primero reconoces el día. Después la ayudas a encontrar algo que sí funcionó.'],
-    q='¿Qué es lo mejor y lo más difícil del día de tu hija hoy?')
+    q='¿Qué salió bien hoy, aunque sea pequeño?')
 
 add(id='I14', date='2026-12-31', kind='image', tpl='cita', tema='D', hash=H_GEN,
     fuente='Capítulo 11 · Autoestima e imagen corporal', q_src='No necesitas ser perfecta para que te quiera',
     label='Para cerrar el año',
     title='“No necesitas ser perfecta para que te quiera. Te quiero incluso en los días difíciles.”',
-    body='Una frase para decirle a tu hija esta noche o en cualquier otra.',
-    cap_hook='Una frase para cerrar el año con tu hija.',
+    body='Una frase para decirle a una hija esta noche o en cualquier otra.',
+    cap_hook='Una frase para cerrar el año con una hija.',
     cap=['“No necesitas ser perfecta para que te quiera. Te quiero incluso en los días difíciles.”',
          'Dila con tus propias palabras. Una frase sincera pesa más que una perfecta.'],
-    q='¿Qué frase le quieres decir a tu hija en este nuevo año?')
+    q='¿Qué frase le dirías a una hija en este nuevo año?')
 
 # ---------------------------------------------------------------- SEMANA 3 · año nuevo, plan, límites
 add(id='C15', date='2027-01-01', kind='carousel', tema='D', hash=H_GEN,
     fuente='Capítulo 15 · Plan de 30 días', q_src='Diez minutos de su juego favorito',
-    cap_hook='Año nuevo: tu primera semana con tu hija, paso a paso.',
+    cap_hook='Año nuevo: la primera semana del plan, paso a paso.',
     cap=['El plan de 30 días de la guía propone un paso pequeño por día, de 5 a 15 minutos. Esta es la semana 1, la de conexión.',
          'Si un día no puedes, sigue con el siguiente.'],
     q='¿Con cuál día vas a empezar?',
@@ -215,7 +215,7 @@ add(id='C15', date='2027-01-01', kind='carousel', tema='D', hash=H_GEN,
         dict(k='steps', pre='Día', n='5', t='Pregunta', body='Y escucha la respuesta completa.', say='“¿Hay algo que quieras que yo entienda mejor?”'),
         dict(k='steps', pre='Día', n='6', t='Una actividad elegida por ella', body='Las ideas están en el Bono 3.'),
         dict(k='steps', pre='Día', n='7', t='Anota una cosa que funcionó', body='Una sola, de esta semana.'),
-        dict(k='cta', t='Quedan 3 semanas en la guía', sub='Rutinas, emociones y cuerpo, límites y tu red', offer=False),
+        dict(k='cta', t='Quedan 3 semanas en la guía', sub='Rutinas, emociones y cuerpo, límites y red de apoyo', offer=False),
     ])
 
 add(id='R16', date='2027-01-02', kind='reel', tpl='frase', tema='C', hash=H_FRASES,
@@ -231,16 +231,16 @@ add(id='C17', date='2027-01-03', kind='carousel', tema='D', hash=H_LIM,
     fuente='Bono 4 · Guía de disciplina positiva', q_src='Marca el límite',
     cap_hook='Poner un límite sin gritar: 4 pasos y un ejemplo.',
     cap=['1. Describe. 2. Conecta. 3. Marca el límite. 4. Enseña y repara.',
-         'Primero se conecta y después se corrige. Cuando tu hija se siente escuchada, escucha mejor.',
+         'Primero se conecta y después se corrige. Cuando una hija se siente escuchada, escucha mejor.',
          'El ejemplo completo y 10 situaciones frecuentes están en el Bono 4.'],
-    q='¿Qué límite es el que más te cuesta sostener en casa?',
+    q='¿Qué límite te gustaría practicar con estos 4 pasos?',
     slides=[
         dict(k='cover', kicker='Bono 4 · Guía de disciplina positiva', t='Poner un límite sin gritar: 4 pasos', sub='Con un ejemplo real'),
-        dict(k='steps', n='1', t='Describe', body='Habla de la conducta sin etiquetar a tu hija.', say='“Los juguetes quedaron en el pasillo.”'),
+        dict(k='steps', n='1', t='Describe', body='Habla de la conducta sin etiquetar a la hija.', say='“Los juguetes quedaron en el pasillo.”'),
         dict(k='steps', n='2', t='Conecta', body='Reconoce la emoción o necesidad sin aprobar el daño.', say='“Sé que querías seguir jugando.”'),
         dict(k='steps', n='3', t='Marca el límite', body='Di con claridad qué debe detenerse o cambiar.', say='“El pasillo debe quedar libre para caminar.”'),
         dict(k='steps', n='4', t='Enseña y repara', body='Ofrece una acción concreta y acorde a su edad.', say='“Guardemos juntos los juguetes y luego eliges otro juego.”'),
-        dict(k='quote', t='Primero se conecta y después se corrige. Cuando tu hija se siente escuchada, escucha mejor.', label='Idea clave'),
+        dict(k='quote', t='Primero se conecta y después se corrige. Cuando una hija se siente escuchada, escucha mejor.', label='Idea clave'),
         dict(k='cta', t='Hay 10 situaciones frecuentes en el Bono 4', sub='Con qué decir, consecuencias que enseñan y cómo reparar', offer=False),
     ])
 
@@ -255,11 +255,11 @@ add(id='I18', date='2027-01-04', kind='image', tpl='frase', tema='C', hash=H_FRA
 
 add(id='C19', date='2027-01-05', kind='carousel', tema='D', hash=H_CUERPO,
     fuente='Capítulo 8 · Cuerpo seguro y mundo digital', q_src='Tu cuerpo es tuyo',
-    cap_hook='Las 6 reglas del cuerpo seguro que tu hija debe conocer.',
+    cap_hook='Las 6 reglas del cuerpo seguro que toda hija debe conocer.',
     cap=['Dilas muchas veces, con tus palabras y según su edad. Están explicadas en el capítulo 8 de la guía, junto con el mapa de adultos de confianza y una palabra clave familiar.'],
-    q='¿Ya hablaste con tu hija sobre estas reglas?',
+    q='¿Cuál de las 6 reglas te parece más importante repetir?',
     slides=[
-        dict(k='cover', kicker='Capítulo 8 · Cuerpo seguro y mundo digital', t='6 reglas del cuerpo seguro que tu hija debe conocer', sub='Para decirlas muchas veces, con tus palabras'),
+        dict(k='cover', kicker='Capítulo 8 · Cuerpo seguro y mundo digital', t='6 reglas del cuerpo seguro que toda hija debe conocer', sub='Para decirlas muchas veces, con tus palabras'),
         dict(k='steps', n='1', t='Tu cuerpo es tuyo', body='Nadie puede tocarlo ni pedirte que lo muestres si tú no quieres.'),
         dict(k='steps', n='2', t='Usa los nombres correctos del cuerpo', body='Con palabras claras puede contar con claridad si algo pasa.'),
         dict(k='steps', n='3', t='No hay secretos sobre el cuerpo', body='Ningún adulto debe pedirle a una niña que guarde un secreto de sus padres.'),
@@ -279,36 +279,36 @@ add(id='R20', date='2027-01-06', kind='reel', tpl='pasos', tema='B', hash=H_RUT,
     cap_hook='Se acerca el regreso a clases. Así se crea una rutina en 4 pasos.',
     cap=['1. Elige un solo momento difícil. Empieza por la mañana o por la noche.',
          '2. Escribe 3 a 5 pasos cortos.',
-         '3. Hazla visible: pégala en la pared. Si tu hija es mayor, déjala elegir el orden.',
+         '3. Hazla visible: pégala en la pared. Si es mayor, deja que elija el orden.',
          '4. Pruébala 7 días y ajusta. Una rutina buena es la que se puede cumplir.',
          'Incluye plantillas de mañana, tarde y noche en el Bono 1.'],
-    q='¿Cuál es el momento más difícil de tu día con ella?')
+    q='¿En qué momento del día más ayudaría una rutina?')
 
 add(id='C21', date='2027-01-07', kind='carousel', tema='D', hash=H_GEN, offer=True,
     fuente='Guía + 5 bonos', q_src=None,
-    cap_hook='Si te pasa esto con tu hija, hay un capítulo para eso.',
-    cap=['La guía está pensada para consultarla según lo que estés viviendo, sin leerla de corrido.',
+    cap_hook='Cada situación con una hija tiene su capítulo en la guía.',
+    cap=['La guía está pensada para consultarla por tema, sin leerla de corrido.',
          f'68 páginas, 15 capítulos y 5 bonos para imprimir. {PRICE_TXT} COP, pago único, con garantía de 7 días.'],
-    q='¿Cuál de estas situaciones vives hoy?',
+    q='¿Qué capítulo te gustaría ver primero?',
     slides=[
-        dict(k='cover', kicker='Guía + 5 bonos', t='Si te pasa esto, abre esta página', sub='9 situaciones y el capítulo que las responde'),
-        dict(k='list', t='Si te pasa esto', items=[
+        dict(k='cover', kicker='Guía + 5 bonos', t='Una situación, un capítulo', sub='9 situaciones y el capítulo que las responde'),
+        dict(k='list', t='Situaciones del día a día', items=[
             'Las mañanas terminan en pelea → cap. 4', 'Se encierra y dice “no quiero hablar” → cap. 3',
-            'Se acerca su primera menstruación → cap. 7', 'No sabes cómo peinarla → cap. 6', 'Quiere celular y redes → cap. 8']),
-        dict(k='list', t='Y si también', items=[
-            'Pregunta por su mamá → cap. 9', 'Quieres poner límites sin gritar → cap. 10',
-            'Ya llegó la adolescencia → cap. 13', 'Estás agotado y sin apoyo → cap. 14']),
+            'Se acerca su primera menstruación → cap. 7', 'Cómo peinarla sin tirones → cap. 6', 'Quiere celular y redes → cap. 8']),
+        dict(k='list', t='Y también', items=[
+            'Pregunta por su mamá → cap. 9', 'Poner límites sin gritar → cap. 10',
+            'Ya llegó la adolescencia → cap. 13', 'Red de apoyo y cuidado del papá → cap. 14']),
         dict(k='cta', t='Una guía para abrir cuando la necesites', sub='68 páginas + 5 bonos. Pago único y garantía de 7 días', offer=True),
     ])
 
 add(id='I22', date='2027-01-08', kind='image', tpl='frase', tema='A', hash=H_MENS,
     fuente='Capítulo 7 · Pubertad y primera menstruación', q_src='Gracias por contármelo. Es normal',
-    lab1='Ella te cuenta', says='Que le llegó la menstruación.', lab2='Tu primera reacción',
+    lab1='Cuando ella cuenta', says='Que le llegó la menstruación.', lab2='La primera reacción',
     reply='“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”',
-    cap_hook='Tu hija te cuenta que le llegó la menstruación. Lo primero que le dices importa.',
+    cap_hook='Cuando una hija cuenta que le llegó la menstruación, lo primero que se le dice importa.',
     cap=['La guía propone esto: “Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”',
          'Los dos mensajes más importantes: es normal y no hay razón para avergonzarse. Dilo con tu voz y con tu cara tranquila.'],
-    q='¿Ya hablaste con tu hija sobre este tema?')
+    q='¿Qué palabras sencillas usarías para explicarlo?')
 
 add(id='R23', date='2027-01-09', kind='reel', tpl='pasos', tema='A', hash=H_MENS,
     fuente='Capítulo 7 · Pubertad y primera menstruación', q_src='Tu cuerpo va a cambiar',
@@ -329,7 +329,7 @@ add(id='C24', date='2027-01-10', kind='carousel', tema='A', hash=H_MENS,
     cap_hook='El kit de la primera menstruación, en una lista.',
     cap=['Prepara dos: uno para la mochila y otro para el baño de la casa. Que lo vea con tiempo, que sepa dónde está y que lo sienta como algo suyo.',
          'La guía lo trae completo, con la nota que puedes dejarle adentro.'],
-    q='¿Ya tienes armado el kit?',
+    q='¿Qué agregarías al kit?',
     slides=[
         dict(k='cover', kicker='Capítulo 7 · Pubertad y primera menstruación', t='El kit de la primera menstruación', sub='8 cosas para preparar con tiempo'),
         dict(k='list', t='Para la mochila y el baño', items=[
@@ -352,38 +352,38 @@ add(id='R25', date='2027-01-11', kind='reel', tpl='pasos', tema='B', hash=H_RUT,
            ('Peine de dientes anchos', 'Con crema para peinar o acondicionador.'),
            ('Sostén el pelo cerca de la raíz', 'Así el cuero cabelludo no siente el tirón.'),
            ('Una trenza suave antes de dormir', 'Evita los nudos de la mañana.')],
-    cap_hook='Peinar a tu hija puede ser un momento de cariño, no de pelea.',
+    cap_hook='Peinar a una hija puede ser un momento de cariño, no de pelea.',
     cap=['La clave es no tirar:', '1. Empieza por las puntas y sube poco a poco hacia la raíz.',
          '2. Usa un peine de dientes anchos y crema para peinar o acondicionador.',
          '3. Sostén el pelo cerca de la raíz con la otra mano.',
          '4. Pelo largo: una trenza suave antes de dormir evita los nudos de la mañana.',
          'Para pelo rizado o crespo, desenrédalo húmedo, con producto y en secciones. El capítulo 6 trae también la trenza de tres paso a paso.'],
-    q='¿Qué peinado le gusta a tu hija?')
+    q='¿Cuál es tu truco para desenredar sin tirones?')
 
 add(id='I26', date='2027-01-12', kind='image', tpl='cita', tema='D', hash=H_GEN,
     fuente='Capítulo 15 · Plan de 30 días (día 3)', q_src='Déjale una nota en la mochila',
     label='Una nota para su mochila',
     title='“Estoy orgulloso de ti. Si necesitas algo, solo dímelo.”',
     body='Día 3 del plan de 30 días: déjale una nota en la mochila.',
-    cap_hook='Una nota en la mochila de tu hija toma un minuto.',
+    cap_hook='Una nota en la mochila toma un minuto.',
     cap=['“Estoy orgulloso de ti. Si necesitas algo, solo dímelo.”',
          'Es el día 3 del plan de 30 días de la guía: déjale una nota en la mochila.'],
-    q='¿Qué le escribirías hoy a tu hija?')
+    q='¿Qué escribirías en una nota así?')
 
 add(id='C27', date='2027-01-13', kind='carousel', tema='C', hash=H_FRASES,
-    grupo_hook='Cuando tu hija pregunta por mamá: 4 respuestas posibles.',
+    grupo_hook='Cuando una hija pregunta por mamá: 4 respuestas posibles.',
     fuente='Capítulo 9 · Mamá no está', q_src='Lo que sí sé es que yo no me voy a ir',
-    cap_hook='Cuando tu hija pregunta por mamá, estas son 4 respuestas de la guía.',
+    cap_hook='Cuando una hija pregunta por mamá, estas son 4 respuestas de la guía.',
     cap=['Respuestas del capítulo 9, con la verdad que corresponda a su edad y sin culpar.',
-         'Si la tristeza, la rabia o las pesadillas duran varias semanas, conviene buscar apoyo profesional. Pedir ayuda no significa que lo estés haciendo mal.'],
-    q='¿Cuál de estas preguntas te ha hecho tu hija?',
+         'Si la tristeza, la rabia o las pesadillas duran varias semanas, conviene buscar apoyo profesional. Pedir ayuda no significa que algo se esté haciendo mal.'],
+    q='¿Cuál de estas preguntas es la más difícil de responder?',
     slides=[
-        dict(k='cover', kicker='Capítulo 9 · Mamá no está', t='Cuando tu hija pregunta por mamá', sub='4 preguntas difíciles y qué responder', cover_note='“¿Va a volver?”'),
+        dict(k='cover', kicker='Capítulo 9 · Mamá no está', t='Cuando una hija pregunta por mamá', sub='4 preguntas difíciles y qué responder', cover_note='“¿Va a volver?”'),
         dict(k='pair', says='“¿Va a volver?”', reply='“No lo sé. Lo que sí sé es que yo no me voy a ir.”'),
         dict(k='pair', says='“¿Fue mi culpa?”', reply='“No. Nunca. Esto es algo de los adultos.”'),
         dict(k='pair', says='“¿Por qué mamá no vive con nosotros?”', reply='“Es una decisión de adultos. Tú no tuviste nada que ver.”'),
         dict(k='pair', says='“¿Por qué los demás sí tienen mamá?”', reply='“Cada familia es distinta. La nuestra tiene mucho cariño, y hay otras personas que te quieren.”'),
-        dict(k='cta', t='El capítulo 9 trae más', sub='Qué decir según tu situación y cómo preparar fechas difíciles', offer=False),
+        dict(k='cta', t='El capítulo 9 trae más', sub='Qué decir según cada situación y cómo preparar fechas difíciles', offer=False),
     ])
 
 add(id='R28', date='2027-01-14', kind='reel', tpl='cambio', tema='C', hash=H_FRASES,
@@ -396,34 +396,34 @@ add(id='R28', date='2027-01-14', kind='reel', tpl='cambio', tema='C', hash=H_FRA
     cap=['En lugar de “No llores por eso.”, prueba: “Veo que te dolió. Estoy aquí.”',
          'En lugar de “No es para tanto.”, prueba: “Cuéntame qué fue lo más difícil para ti.”',
          'En lugar de “Eres una exagerada.”, prueba: “Esto te afectó mucho. Vamos a entenderlo.”',
-         'La conexión crece cuando tu hija se siente escuchada y, al mismo tiempo, encuentra límites claros y respetuosos.'],
-    q='¿Cuál de las tres frases te sale sin pensar?')
+         'La conexión crece cuando una hija se siente escuchada y, al mismo tiempo, encuentra límites claros y respetuosos.'],
+    q='¿Cuál de las tres frases te parece más útil?')
 
 add(id='C29', date='2027-01-15', kind='carousel', tema='D', hash=H_GEN, offer=True,
-    fuente='Capítulo 15 · Plan de 30 días', q_src='Escríbele una carta corta a tu hija',
-    cap_hook='El plan de 30 días con tu hija, visto en una sola mirada.',
-    cap=['Cuatro semanas y un paso pequeño por día: conexión, rutinas, emociones y cuerpo, límites y tu red.',
+    fuente='Capítulo 15 · Plan de 30 días', q_src='Escríbele una carta corta',
+    cap_hook='El plan de 30 días de la guía, visto en una sola mirada.',
+    cap=['Cuatro semanas y un paso pequeño por día: conexión, rutinas, emociones y cuerpo, límites y red de apoyo.',
          f'Está en el capítulo 15 de la guía, con casillas para marcar cada día. Guía + 5 bonos: {PRICE_TXT} COP, pago único y garantía de 7 días.'],
     q='¿Con qué semana vas a empezar?',
     slides=[
-        dict(k='cover', kicker='Capítulo 15 · Plan de 30 días', t='El plan de 30 días con tu hija', sub='4 semanas, un paso pequeño por día'),
+        dict(k='cover', kicker='Capítulo 15 · Plan de 30 días', t='El plan de 30 días con una hija', sub='4 semanas, un paso pequeño por día'),
         dict(k='list', t='Semana 1: conexión', items=[
             'Día 1. Pregúntale en la cena por lo mejor y lo más difícil de su día', 'Día 3. Déjale una nota en la mochila', 'Día 6. Una actividad elegida por ella']),
         dict(k='list', t='Semana 2: rutinas', items=[
             'Día 9. Escribe la rutina en 4 pasos y pégala', 'Día 12. Acuerden las reglas de pantallas', 'Día 14. Reunión familiar de 10 minutos']),
         dict(k='list', t='Semana 3: emociones, cuerpo y seguridad', items=[
             'Día 16. Arma el kit de primera menstruación', 'Día 18. Repasa las seis reglas del cuerpo seguro', 'Día 20. Elijan una palabra clave familiar']),
-        dict(k='list', t='Semana 4: límites y tu red', items=[
+        dict(k='list', t='Semana 4: límites y red de apoyo', items=[
             'Día 22. Define de 3 a 5 reglas de la casa en positivo', 'Día 24. Practica la pausa del papá', 'Día 27. Cita padre e hija']),
-        dict(k='quote', t='Día 30. Escríbele una carta corta a tu hija.', label='Para cerrar el mes'),
+        dict(k='quote', t='Día 30. Escríbele una carta corta.', label='Para cerrar el mes'),
         dict(k='cta', t='El plan completo está en la guía', sub='Con casillas para marcar cada día', offer=True),
     ])
 
 add(id='R30', date='2027-01-16', kind='reel', tpl='oferta', tema='D', hash=H_GEN, offer=True,
     fuente='Guía + 5 bonos', q_src=None,
-    hook='Criar a una hija solo, sin ser experto, da miedo. Esta guía te da frases y un plan.',
+    hook='Criar a una hija sin ser experto da miedo. Esta guía da frases y un plan.',
     bullets=['68 páginas en 15 capítulos', '5 bonos para imprimir', 'Plan de 30 días', 'Garantía de 7 días'],
-    cap_hook='Criar a una hija solo, sin ser experto, da miedo. Esta guía no te pide ser perfecto.',
+    cap_hook='Criar a una hija sin ser experto da miedo. Esta guía no pide ser perfecto.',
     cap=['Te da herramientas concretas, frases que puedes usar hoy y un mapa de lo que viene en cada etapa.',
          f'68 páginas en 15 capítulos, 5 bonos para imprimir y un plan de 30 días. {PRICE_TXT} COP, pago único. Garantía de 7 días: escríbenos por WhatsApp.'],
-    q='¿Qué es lo que más quisieras resolver con tu hija este año?')
+    q='¿Qué frase te gustaría tener lista este año?')

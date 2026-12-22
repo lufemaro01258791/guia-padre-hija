@@ -66,7 +66,7 @@ def _chrome(im, idx, n, fuente, dark):
     y = H - 86
     col = (160, 180, 215) if dark else MUTED
     ft = font('S', 28, 600)
-    txt = PRODUCT + ' · ' + fuente
+    txt = MARCA + ' · ' + fuente
     if ft.getlength(txt) > 800:
         txt = fuente
     if ft.getlength(txt) > 800:

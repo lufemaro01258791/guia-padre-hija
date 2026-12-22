@@ -23,7 +23,8 @@ INK = (23, 32, 58)
 MUTED = (86, 96, 119)
 WHITE = (255, 255, 255)
 
-PRODUCT = 'Criar a mi hija siendo padre soltero'
+PRODUCT = 'Criar a mi hija siendo padre soltero'   # nombre del producto: solo para cobros y WhatsApp, no se muestra en las piezas
+MARCA = 'Guía para papás que crían a una hija'      # lo que se ve en imágenes, carruseles y reels
 WA_SHOW = '311 708 2179'
 
 _fc = {}
@@ -151,7 +152,7 @@ _cover = None
 def cover(width):
     global _cover
     if _cover is None:
-        _cover = Image.open(B + 'assets/guia-01.png').convert('RGB')
+        _cover = Image.open(B + 'assets/guia-neutra.png').convert('RGB')
     return _cover.resize((width, int(_cover.height * width / _cover.width)), Image.LANCZOS)
 
 
@@ -184,7 +185,7 @@ def brand_footer(im, y0, sub=None, thumb=True):
         c = cover(96)
         im.paste(c, (60, y0 + 22))
         x = 190
-    d.text((x, y0 + 34), PRODUCT, font=font('B', 38, 700), fill=GOLD)
+    d.text((x, y0 + 34), MARCA, font=font('B', 38, 700), fill=GOLD)
     d.text((x, y0 + 90), sub or ('Guía de 68 páginas + 5 bonos · WhatsApp ' + WA_SHOW),
            font=font('S', 31, 600), fill=SKY)
     return y0 + h
