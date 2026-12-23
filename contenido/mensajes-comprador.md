@@ -33,3 +33,18 @@ Cambio: el inicio ahora abre con la misma escena del anuncio «Pelea» (niña en
 Referencia ANTES del cambio (panel admin, 23 dic 12:30 a. m. a 7:04 a. m.): 42 visitas, 31 personas; 90 % veía el inicio y 27 se iban ahí; 33 % se quedaba 15 s o más; 12 % leía la mitad; 5 % tocaba comprar (2); 3 pedidos llegaron a Wompi, 0 pagos; lectura típica 6 s; abre en 2,3 s.
 
 Cómo medir: comparar esas cifras con las visitas desde el cambio. Los toques en las frases quedan en el panel como «clic» con el texto de la frase (y «Ver otra frase» para la escena) y en Meta como evento OtraFrase. No juzgar con menos de ~100 visitas nuevas.
+
+## Medición del inicio nuevo (23 dic, 1:05 p. m.)
+Visitas de anuncio de pago a la página de crianza, sin visitas propias. «Antes» = de 12:30 a. m. a 7:50 a. m.; «después» = desde las 8:00 a. m. (el inicio nuevo se publicó a las 7:30 a. m.).
+- Visitas: 51 antes, 58 después (todas las visitas sin las propias: 56 antes, 59 después).
+- Lectores interesados (30 s y mitad leída): 2 de 51 (3,9 %) antes, 6 de 58 (10,3 %) después. Diferencia no probada (p = 0,28).
+- Tiempo activo mediano, todas las visitas: 7,0 s antes, 8,5 s después. Menos de 5 s: 41 % antes, 36 % después. Al menos 15 s: 34 % antes, 36 % después. Llegaron a la mitad de la página: 11 % antes, 15 % después.
+- Toques en «Quiero la guía»: 2 de 56 (3,6 %) antes, 2 de 59 (3,4 %) después. Se fueron sin pasar del inicio: 37 de 56 (66 %) antes, 40 de 59 (68 %) después.
+- Solo el anuncio Pelea (el que ve el inicio nuevo): 38 visitas antes, 28 después; mediana 7,7 s y 6,9 s; 2 toques de compra en cada periodo.
+- Frases tocadas en la escena nueva: 5 visitas de 58 (22 toques). Esas visitas se quedaron 43 s de media contra 19,3 s las demás. Ninguna tocó comprar.
+- Toques sin efecto en el inicio: todos vinieron de las variantes con video (B, C, E); en el inicio nuevo hubo 0.
+- Pago: 5 personas tocaron comprar hoy (entre las 7 y las 9 a. m.), 0 pagaron. Desde el 17 dic hay unos 11 intentos reales y ninguno envió un pago a Wompi (cero avisos de Wompi, ni rechazados; solo las 2 pruebas propias del 19 dic). De las 10 a. m. a la 1 p. m. hubo 31 visitas y ningún toque de comprar.
+- Wompi carga bien: $24.900, Esencia de Hoy, Transferencia (cuenta bancaria, billetera o QR), tarjeta y crédito. El 81 % de las visitas (47 de 58) entra por la app de Facebook en Android.
+
+## Campaña (23 dic, datos de Windsor con retraso)
+Gasto $15.889; 2.515 impresiones; 148 clics (CTR 5,88 %, CPC $107); 103 visitas a la página (69,6 % de los clics); 5 agregar al carrito (4,9 % de las visitas); 5 pagos iniciados; 0 compras. El gasto equivale a 0,68 de lo que deja una venta ($23.281,78), así que ningún anuncio llegó al gasto mínimo para juzgarlo. Pelea: $8.598 (54 % del gasto), 82 clics, 55 visitas, 4 de los 5 agregar al carrito. 24 anuncios activos; los de video B y P ya reciben impresiones; los videos C y E (largo y corto) siguen sin ninguna.
