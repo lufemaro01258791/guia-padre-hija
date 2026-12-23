@@ -48,3 +48,18 @@ Visitas de anuncio de pago a la página de crianza, sin visitas propias. «Antes
 
 ## Campaña (23 dic, datos de Windsor con retraso)
 Gasto $15.889; 2.515 impresiones; 148 clics (CTR 5,88 %, CPC $107); 103 visitas a la página (69,6 % de los clics); 5 agregar al carrito (4,9 % de las visitas); 5 pagos iniciados; 0 compras. El gasto equivale a 0,68 de lo que deja una venta ($23.281,78), así que ningún anuncio llegó al gasto mínimo para juzgarlo. Pelea: $8.598 (54 % del gasto), 82 clics, 55 visitas, 4 de los 5 agregar al carrito. 24 anuncios activos; los de video B y P ya reciben impresiones; los videos C y E (largo y corto) siguen sin ninguna.
+
+## Inicio tipo ficha de producto (23 dic, 3:12 p. m., commit c935a86)
+
+Por qué: de 140 visitas en el panel, el 91 % ve el inicio y el 68 % se va sin pasar de ahí; solo el 26 % llega a "Si te pasa esto", el 9 % ve los 5 bonos, el 3 % la garantía y el 2 % las preguntas. En Wompi la pantalla solo dice "Pago a ESENCIA DE HOY" por $24.900, sin el nombre de la guía. Todo lo que da valor y confianza estaba debajo de un inicio que casi nadie pasa.
+
+Qué cambió (solo `index.html` + `img/crianza-mockup.webp`, 67 KB):
+- Orden en celular: titular y subtítulo (siguen cambiando por `?a=` y `utm_content`) → maqueta (portada, páginas reales y guía abierta en un celular, sello "107 páginas con los 5 bonos") → ficha con precio ($24.900 COP, pago único, $830 por día del plan de 30 días) y botón → Entrega, Garantía de 7 días y Pago (Nequi, Bancolombia, PSE o tarjeta, con aviso de que en Wompi verán "ESENCIA DE HOY") → "Qué recibes por $24.900" (guía 68 p. + 5 bonos 39 p. con sus páginas = 107) → "Abre la página que necesites" (6 situaciones con página) → segundo botón → la escena de frases ("Toca una frase") queda debajo.
+- Escritorio: titular + ficha a la izquierda, maqueta fija a la derecha.
+- Variantes de video (E, B, C): el video reemplaza la maqueta y se oculta la escena de frases, como antes.
+- Sin tachados, sin escasez, sin testimonios; todas las cifras salen del contenido real de la guía.
+- Botón fijo: aparece cuando se ve menos de la mitad del primer botón (antes, con que se viera 1 píxel no aparecía).
+- Respaldo para volver atrás: el hero anterior está en el commit 8325adc (+ 357b4b8 del fbc).
+
+Línea base para comparar (visitas pagas con el inicio de frases, ≥ 8:00 a. m. del 23 dic, 58 visitas): lectores "interesados" 10,3 %; mediana de tiempo activo 8,5 s; se van sin pasar del inicio 68 %; toques en comprar 3,4 % (2/59); lectura ≥ 15 s 36 %; scroll ≥ 50 % 15 %.
+Qué mirar con ~100 visitas nuevas (desde 3:12 p. m.): % que toca comprar, % que baja hasta "Qué recibes" y garantía, tiempo activo, toques "sin efecto" (ahora el mockup es un enlace a "Así es una página de la guía"), y si alguien llega a pagar en Wompi.
