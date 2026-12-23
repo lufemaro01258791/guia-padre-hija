@@ -51,35 +51,58 @@ p+p{margin-top:12px}
 .fine{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-family:var(--display);font-weight:700;font-size:13.5px;line-height:1.3}
 .fine span{display:inline-flex;align-items:center;gap:7px}
 .fine svg{width:16px;height:16px;flex:0 0 auto;stroke:var(--ambar);fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.pay{display:flex;flex-wrap:wrap;align-items:center;gap:7px 7px;margin-top:12px;font-family:var(--display);font-size:12.5px;line-height:1.3;color:#A9C8C6}
+.pay b{padding:4px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700}
+.pay em{flex:1 1 100%;font-style:normal;font-weight:600}
 
 /* cabecera */
 .hero{color:#D3E6E4;padding-bottom:46px;background:radial-gradient(120% 70% at 100% 0%,rgba(255,176,46,.20),transparent 58%),linear-gradient(180deg,#0D2B35 0%,#13404A 100%)}
-.bar{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.bar{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14)}
 .brand{color:#fff;font-size:14.5px;font-weight:700}
 .hero-in{max-width:1080px;margin:0 auto}
 .main{max-width:680px;margin:0 auto;padding:0 20px}
-.chat{margin-top:22px}
+.chat{margin-top:8px}
+.scene{position:relative;margin:0 -20px;aspect-ratio:640/510;overflow:hidden;isolation:isolate}
+.scene-art{position:absolute;inset:0;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 80%,transparent 100%)}
+.scene-img{position:absolute;left:0;bottom:0;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transform-origin:42% 60%;animation:empuje 20s cubic-bezier(.2,.6,.3,1) both}
+.scene-sh{position:absolute;inset:0;pointer-events:none;background:radial-gradient(115% 85% at 46% 46%,transparent 52%,rgba(4,18,24,.5) 100%)}
+@keyframes empuje{from{transform:scale(1)}to{transform:scale(1.09)}}
+.scene-tap{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;z-index:3;-webkit-tap-highlight-color:transparent}
+.ia{position:absolute;z-index:1;right:10px;top:10px;padding:3px 9px;border-radius:999px;background:rgba(8,28,36,.62);color:#DCEBE9;font-size:11px;font-weight:600;line-height:1.3}
+.hers{position:absolute;z-index:2;left:14px;top:8px;max-width:57%;pointer-events:none}
+.her{display:none;position:relative;width:fit-content;background:#fff;color:#2B1B12;border-radius:20px 20px 20px 6px;padding:9px 14px 11px;font-family:var(--display);font-weight:800;font-size:clamp(17px,5vw,24px);line-height:1.15;letter-spacing:-.015em;box-shadow:0 14px 28px rgba(0,0,0,.4),0 2px 0 rgba(0,0,0,.08);transform-origin:20% 100%}
+.her:after{content:"";position:absolute;left:24px;bottom:-10px;border-style:solid;border-width:11px 9px 0 9px;border-color:#fff transparent transparent transparent}
+.her.on{display:block;animation:globo .55s cubic-bezier(.2,1.5,.4,1) var(--d,.4s) both}
+.her.sit{font-size:clamp(16px,4.6vw,21px);line-height:1.25}
+@keyframes globo{from{opacity:0;transform:translateY(8px) scale(.86)}to{opacity:1;transform:none}}
+.you{position:relative;z-index:2;margin:-64px 12px 0 auto;width:fit-content;max-width:calc(100% - 24px);animation:sube .5s ease-out 1.25s both}
+@keyframes sube{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .stack{display:grid}
-.stack>*{grid-area:1/1;visibility:hidden}
+.stack>*{grid-area:1/1;visibility:hidden;align-self:start;justify-self:end}
 .stack>.on{visibility:visible}
-.hers{display:inline-grid;max-width:94%;background:var(--coral);border-radius:22px 22px 22px 6px;padding:13px 20px 15px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
-.stack>*{align-self:center}
-.her{font-family:var(--display);font-weight:800;font-size:clamp(24px,6.9vw,36px);line-height:1.1;letter-spacing:-.02em;color:#fff}
-.her.sit{font-size:clamp(19px,5.3vw,25px);line-height:1.25}
-.you{margin:10px 0 0 auto;max-width:96%;width:fit-content;background:var(--mantequilla);color:var(--noche);border-radius:22px 22px 6px 22px;padding:10px 18px 14px;box-shadow:0 14px 30px rgba(0,0,0,.26)}
-.you-l{display:block;font-family:var(--display);font-weight:700;font-size:12.5px;color:#7A4A00;margin-bottom:2px}
-.rep{font-family:var(--texto);font-style:italic;font-weight:500;font-size:clamp(17px,4.7vw,20px);line-height:1.4}
+.rep,.dots{position:relative;background:var(--mantequilla);color:var(--noche);border-radius:20px 20px 6px 20px;box-shadow:0 16px 30px rgba(0,0,0,.4)}
+.rep{width:fit-content;max-width:100%;padding:8px 16px 11px;font-family:var(--texto);font-style:italic;font-weight:500;font-size:clamp(15.5px,4.4vw,19px);line-height:1.38}
+.rep:before,.dots:before{content:"";position:absolute;right:44px;top:-10px;border-style:solid;border-width:0 9px 11px 9px;border-color:transparent transparent var(--mantequilla) transparent}
+.you-l{display:block;font-family:var(--display);font-style:normal;font-weight:700;font-size:12.5px;line-height:1.35;color:#7A4A00;margin-bottom:2px}
 .rep .rest{visibility:hidden}
-.more{display:flex;align-items:center;gap:7px;margin:10px 0 0 auto;padding:7px 13px;border:1.5px solid rgba(13,43,53,.32);border-radius:999px;background:rgba(255,255,255,.5);color:var(--noche);font-family:var(--display);font-weight:700;font-size:13.5px;cursor:pointer}
-.more:hover{border-color:var(--noche);background:#fff}
-.more svg{width:15px;height:15px;stroke:var(--noche);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.more .cnt{color:#6A5A2E;font-weight:700}
+.dots{position:absolute;right:0;top:0;display:none;gap:5px;padding:14px 18px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#7A4A00;animation:bota 1s infinite ease-in-out}
+.dots i:nth-child(2){animation-delay:.15s}
+.dots i:nth-child(3){animation-delay:.3s}
+.you.typing .stack>.on{visibility:hidden}
+.you.typing .dots{display:flex;animation:aparece .25s var(--dd,0s) both}
+@keyframes bota{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+@keyframes aparece{from{opacity:0}to{opacity:1}}
+.chips{position:relative;display:flex;gap:8px;margin:10px -20px 0;padding:2px 20px 4px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;scroll-snap-align:start;padding:9px 15px;border-radius:999px;border:1.5px solid rgba(255,255,255,.32);background:rgba(255,255,255,.08);color:#E6F1F0;font-family:var(--display);font-weight:700;font-size:14px;line-height:1.1;white-space:nowrap;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:#2A1600}
 .hv{margin:22px 0 0;position:relative;border-radius:22px;overflow:hidden;background:#0D2B35;box-shadow:0 14px 30px rgba(0,0,0,.28);max-width:440px}
 .hv video{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
 .hv figcaption{position:absolute;left:10px;bottom:10px;padding:3px 10px;border-radius:999px;background:rgba(10,34,43,.74);color:#fff;font-size:11.5px;font-weight:600}
-.hero h1{color:#fff;font-weight:800;font-size:clamp(26px,7.2vw,40px);line-height:1.12;letter-spacing:-.022em;margin:24px 0 10px}
-.sub{font-size:17.5px;line-height:1.55;color:#C4DCDA}
-.hero .btn{margin-top:20px}
+.hero h1{color:#fff;font-weight:800;font-size:clamp(26px,7.2vw,40px);line-height:1.12;letter-spacing:-.022em;margin:16px 0 8px}
+.sub{font-size:16.5px;line-height:1.5;color:#C4DCDA}
+.hero .btn{margin-top:16px}
 .art{position:relative;max-width:440px;margin:34px auto 0;padding:0 14px 8%}
 .art .cover{width:58%;border-radius:4px;box-shadow:0 24px 44px rgba(0,0,0,.45);transform:rotate(-3deg)}
 .art .photo-p{position:absolute;right:14px;bottom:0;width:56%;background:#fff;padding:7px 7px 26px;border-radius:3px;box-shadow:0 18px 34px rgba(0,0,0,.4);transform:rotate(3.5deg)}
@@ -207,6 +230,8 @@ footer a{color:#CFE3E1;text-decoration:underline}
   .main{padding:0;max-width:none;margin:0}
   .hero h1{margin-top:30px}
   .hero .btn{max-width:440px}
+  .scene{margin:0;border-radius:22px}
+  .chips{margin:12px 0 0;padding:2px 0 4px}
   .art{margin:60px auto 0;max-width:460px}
   .esc-t .mob{display:none}
   .esc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;overflow:visible;max-width:1080px;margin:0 auto;padding:24px 28px 0}
@@ -217,7 +242,7 @@ footer a{color:#CFE3E1;text-decoration:underline}
   .btn{max-width:440px}
   footer{padding-bottom:40px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky{transition:none}.btn:after{display:none}.btn,.btn:hover,.btn:active{transition:none}}
+@media (prefers-reduced-motion:reduce){.scene-img,.her.on,.you,.dots,.dots i{animation:none!important}html{scroll-behavior:auto}.sticky{transition:none}.btn:after{display:none}.btn,.btn:hover,.btn:active{transition:none}}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -237,21 +262,27 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <div class="main">
       <figure class="hv" id="hv" hidden><video id="hvv" muted playsinline loop preload="none" width="640" height="640" aria-label="Escena animada de un papá y su hija en casa"></video><figcaption>Escena animada hecha con IA</figcaption></figure>
       <div class="chat" id="chat" role="group" aria-label="Ejemplo de frases de la guía">
-        <div class="stack hers" id="hers" aria-hidden="true"><p class="her on">“Eres el peor papá.”</p><p class="her">“No quiero hablar.”</p><p class="her">“Extraño a mamá.”</p><p class="her">“Me siento fea.”</p><p class="her">“Nadie me entiende.”</p><p class="her">“No es justo.”</p><p class="her">“Déjame en paz.”</p><p class="her">“Todo me sale mal.”</p><p class="her sit">Te cuenta que le llegó la menstruación.</p></div>
-        <div class="you">
-          <span class="you-l">Tú puedes decir</span>
-          <div class="stack" id="yous" aria-hidden="true"><p class="rep on">“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”</p><p class="rep">“Está bien. Estoy aquí cuando quieras.”</p><p class="rep">“Es normal extrañarla. Puedes decírmelo cuando quieras; aquí hay espacio para eso.”</p><p class="rep">“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”</p><p class="rep">“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”</p><p class="rep">“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</p><p class="rep">“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</p><p class="rep">“Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”</p><p class="rep">“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</p></div>
-          <button class="more" id="more" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18.5 3v4h-4M5.5 21v-4h4"/></svg>Otra frase <span class="cnt" id="cnt">1 de 9</span></button>
+        <div class="scene" id="scene">
+          <div class="scene-art"><img class="scene-img" src="img/hero-pelea.webp" width="640" height="480" alt="Ilustración: una niña de pie, con los brazos cruzados y gesto de enojo, frente a su papá sentado en el sofá con las manos abiertas" fetchpriority="high" decoding="async"><div class="scene-sh" aria-hidden="true"></div></div>
+          <span class="ia" aria-hidden="true">Imagen hecha con IA</span>
+          <div class="hers" id="hers" aria-hidden="true"><p class="her on" data-c="Eres el peor papá">“¡Eres el peor papá del mundo!”</p><p class="her" data-c="No quiero hablar">“No quiero hablar.”</p><p class="her" data-c="Extraño a mamá">“Extraño a mamá.”</p><p class="her" data-c="Me siento fea">“Me siento fea.”</p><p class="her" data-c="Nadie me entiende">“Nadie me entiende.”</p><p class="her" data-c="No es justo">“No es justo.”</p><p class="her" data-c="Déjame en paz">“Déjame en paz.”</p><p class="her" data-c="Todo me sale mal">“Todo me sale mal.”</p><p class="her sit" data-c="Primera menstruación">Te cuenta que le llegó la menstruación.</p></div>
+          <button class="scene-tap" id="sceneTap" type="button" aria-label="Ver otra frase" aria-hidden="true" tabindex="-1"></button>
         </div>
+        <div class="you" id="you">
+          <div class="stack" id="yous" aria-hidden="true"><p class="rep on"><span class="you-l">Tú puedes decir</span><span class="tx">“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Está bien. Estoy aquí cuando quieras.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Es normal extrañarla. Puedes decírmelo cuando quieras; aquí hay espacio para eso.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</span></p></div>
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Elige una frase para ver qué responder"></div>
         <p class="sr" id="srmsg" aria-live="polite"></p>
       </div>
-      <h1 id="h1">Qué decir cuando tu hija se enoja, y qué hacer en cada etapa</h1>
-      <p class="sub" id="sub">Guía en PDF para papás que crían a una hija de 3 a 17 años: 68 páginas con frases listas para usar y 5 bonos para imprimir.</p>
+      <h1 id="h1">Qué decir cuando se enoja, y qué hacer en cada etapa</h1>
+      <p class="sub" id="sub">Para papás que crían a una hija de 3 a 17 años. 68 páginas con frases listas para usar y 5 bonos para imprimir.</p>
       <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="fine"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago único</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Garantía de 7 días</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Nequi, Bancolombia, PSE o tarjeta</span></div>
+      <div class="fine"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago único</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Garantía de 7 días</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>107 páginas con los 5 bonos</span></div>
+      <p class="pay"><b>Nequi</b><b>Bancolombia</b><b>PSE</b><b>Tarjeta</b><em>Pago seguro con Wompi, de Bancolombia</em></p>
     </div>
     <div class="art">
-      <img class="cover" src="img/crianza-portada.jpg" width="405" height="575" alt="Portada de la guía «Criar a mi hija siendo padre soltero»" fetchpriority="high" decoding="async">
+      <img class="cover" src="img/crianza-portada.jpg" width="405" height="575" alt="Portada de la guía «Criar a mi hija siendo padre soltero»" loading="lazy" decoding="async">
       <figure class="photo-p"><img src="img/crianza-desayuno.jpg" width="632" height="416" alt="Un papá desayunando con su hija pequeña" loading="lazy" decoding="async"></figure>
     </div>
   </div>
@@ -541,33 +572,49 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     ['bonos','muestra'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
   }
 
-  /* Frases de ejemplo: la respuesta se escribe sola una vez y el visitante cambia de frase con el botón */
+  /* Frases de ejemplo: la escena abre sola (globo, puntos, respuesta que se escribe). El visitante toca una frase o la escena para ver otra */
   var hers=[].slice.call(document.querySelectorAll('#hers .her')),
       yous=[].slice.call(document.querySelectorAll('#yous .rep')),
-      more=document.getElementById('more'), cnt=document.getElementById('cnt'), sr=document.getElementById('srmsg');
-  var full=yous.map(function(e){return e.textContent;}), cur=0, timer=null, delay=null;
+      you=document.getElementById('you'), chipsEl=document.getElementById('chips'),
+      tap=document.getElementById('sceneTap'), sr=document.getElementById('srmsg');
+  var txs=yous.map(function(e){return e.querySelector('.tx');}), full=txs.map(function(e){return e.textContent;}), cur=0, timer=null, delay=null, auto=null, autos=0, usuario=false, chips=[];
   function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
   function partial(el,t,n){el.innerHTML='<span>'+esc(t.slice(0,n))+'</span><span class="rest">'+esc(t.slice(n))+'</span>';}
-  function show(i,animate){
-    clearInterval(timer);clearTimeout(delay);cur=i;
-    hers.forEach(function(e,k){e.classList.toggle('on',k===i);});
-    yous.forEach(function(e,k){e.classList.toggle('on',k===i);e.textContent=full[k];});
-    cnt.textContent=(i+1)+' de '+hers.length;
-    sr.textContent='Ella dice: '+hers[i].textContent+' Tú puedes decir: '+full[i];
-    if(!animate||reduce)return;
-    var el=yous[i],t=full[i],n=0;partial(el,t,0);
-    delay=setTimeout(function(){
-      timer=setInterval(function(){n+=1;partial(el,t,n);if(n>=t.length){clearInterval(timer);el.textContent=t;}},24);
-    },i===0&&!arguments[2]?650:250);
+  function parar(){clearInterval(timer);clearTimeout(delay);clearTimeout(auto);}
+  function sigue(){
+    clearTimeout(auto);
+    if(usuario||reduce||autos>=3)return;
+    auto=setTimeout(function(){if(usuario||document.hidden)return;autos++;show((cur+1)%hers.length,'auto');},5200);
   }
-  if(vk!=='A'&&hers.length>1){var h9=hers.pop(),y9=yous.pop();full.pop();h9.parentNode.removeChild(h9);y9.parentNode.removeChild(y9);}
-  if(hers.length&&more){
-    var start=(vk==='A')?hers.length-1:0;
-    show(start,true,false);
-    more.addEventListener('click',function(){
-      fb('trackCustom','OtraFrase',{variant:vk});
-      show((cur+1)%hers.length,true,true);
-    });
+  function show(i,modo){
+    parar();cur=i;
+    hers.forEach(function(e,k){e.classList.toggle('on',k===i);});
+    yous.forEach(function(e,k){e.classList.toggle('on',k===i);txs[k].textContent=full[k];});
+    chips.forEach(function(c,k){c.setAttribute('aria-pressed',k===i?'true':'false');});
+    if(chips[i]&&chipsEl){var x=Math.max(0,chips[i].offsetLeft-20);try{chipsEl.scrollTo({left:x,behavior:reduce?'auto':'smooth'});}catch(e){chipsEl.scrollLeft=x;}}
+    if(modo==='usuario')sr.textContent='Ella dice: '+hers[i].textContent+' Tú puedes decir: '+full[i];
+    if(modo!=='inicio')document.getElementById('hers').style.setProperty('--d','0s');
+    if(reduce){you.classList.remove('typing');return;}
+    var el=txs[i],t=full[i],n=0,primera=(modo==='inicio');
+    partial(el,t,0);
+    you.style.setProperty('--dd',primera?'1.3s':'0s');
+    you.classList.add('typing');
+    delay=setTimeout(function(){
+      you.classList.remove('typing');
+      timer=setInterval(function(){n+=1;partial(el,t,n);if(n>=t.length){clearInterval(timer);el.textContent=t;sigue();}},22);
+    },primera?2300:650);
+  }
+  if(vk!=='A'&&hers.length>1){var h9=hers.pop(),y9=yous.pop();txs.pop();full.pop();h9.parentNode.removeChild(h9);y9.parentNode.removeChild(y9);}
+  if(hers.length&&you){
+    if(chipsEl){
+      hers.forEach(function(h,k){
+        var c=document.createElement('button');c.type='button';c.className='chip';c.textContent=h.getAttribute('data-c')||h.textContent;c.setAttribute('aria-pressed','false');
+        c.addEventListener('click',function(){usuario=true;fb('trackCustom','OtraFrase',{variant:vk,frase:c.textContent});show(k,'usuario');});
+        chipsEl.appendChild(c);chips.push(c);
+      });
+    }
+    if(tap)tap.addEventListener('click',function(){usuario=true;fb('trackCustom','OtraFrase',{variant:vk,frase:'escena'});show((cur+1)%hers.length,'usuario');});
+    show((vk==='A')?hers.length-1:0,'inicio');
   }
 
   /* Botón de compra: crea el pedido y lleva directo a Wompi (sin página intermedia).
