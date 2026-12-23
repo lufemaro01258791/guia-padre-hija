@@ -6,7 +6,7 @@
     var URL_REG='https://fobmhmmhtdxdprnvyqoh.supabase.co/rest/v1/rpc/registro?apikey=sb_publishable_Nx2JT_WxAziWfsfBX1eZXA_PpjVjfmX';
     var ruta=location.pathname;
     var prod=/\/concilia-tu-banco\//.test(ruta)?'kit':/\/tienda\//.test(ruta)?'tienda':/\/postres\//.test(ruta)?'postres':/\/hablando\//.test(ruta)?'hablando':/\/calma-mental\//.test(ruta)?'calma':'guia';
-    var pag=/comprar\.html/.test(ruta)?'comprar':/gracias\.html/.test(ruta)?'gracias':prod==='tienda'?'tienda':'venta';
+    var pag=/(comprar|pagar)\.html/.test(ruta)?'comprar':/gracias\.html/.test(ruta)?'gracias':prod==='tienda'?'tienda':'venta';
 
     function uuid(){
       if(window.crypto&&crypto.randomUUID)return crypto.randomUUID();

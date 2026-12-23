@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D2B35">
+<title>Te llevamos a pagar · Criar a mi hija</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(180deg,#0D2B35,#13404A);color:#D3E6E4;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:17px;line-height:1.5;text-align:center}
+.c{width:100%;max-width:420px}
+h1{color:#fff;font-size:24px;line-height:1.2;font-weight:800;margin-bottom:8px}
+.p{font-size:34px;font-weight:800;color:#FFB02E;letter-spacing:-.02em;margin:6px 0 14px}
+.p small{font-size:15px;color:#fff;font-weight:700}
+.sp{width:44px;height:44px;margin:0 auto 18px;border-radius:50%;border:4px solid rgba(255,255,255,.2);border-top-color:#FFB02E;animation:g .9s linear infinite}
+@keyframes g{to{transform:rotate(360deg)}}
+.n{margin-top:16px;font-size:15px;color:#A9C8C6}
+.n b{color:#fff}
+.btn{display:none;width:100%;margin-top:18px;min-height:64px;border:0;border-radius:16px;background:linear-gradient(180deg,#FFC247,#FF9A14);color:#2A1600;font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 5px 0 #B45F00}
+.btn.on{display:block}
+.err{margin-top:12px;color:#FFE9A8;font-size:15px}
+a{color:#CFE3E1}
+@media (prefers-reduced-motion:reduce){.sp{animation:none}}
+</style>
+<script>
+var PIXEL_ID='2602798103507347';
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a-f-]{36}$/.test(v)){if(!window.crypto||!crypto.randomUUID)return '';v=crypto.randomUUID();localStorage.setItem(k,v);}return v;}catch(e){return '';}})();
+var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
+if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=comprar.html"></noscript>
+</head>
+<body>
+<main class="c">
+  <div class="sp" id="sp" aria-hidden="true"></div>
+  <h1 id="t">Te llevamos a pagar en Wompi</h1>
+  <p class="p">$24.900<small> COP · pago único</small></p>
+  <p id="estado" role="status">Preparando tu pedido…</p>
+  <button class="btn" id="ir" type="button">Ir a pagar con Wompi</button>
+  <p class="err" id="err" hidden></p>
+  <p class="n">Paga con Nequi, Bancolombia, PSE o tarjeta. Cuando salga <b>«Pago aprobado»</b>, toca <b>«Volver al comercio»</b> para descargar tu guía y los 5 bonos.</p>
+  <p class="n">Garantía de 7 días · <a href="./">Ver la página de la guía</a></p>
+</main>
+<script>
+(function(){
+  var ENDPOINT='https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear';
+  var prod={content_name:'Criar a mi hija siendo padre soltero',content_ids:['guia-padre-hija'],content_type:'product',value:24900,currency:'COP'};
+  function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
+  function galleta(re){try{return (document.cookie.match(re)||[])[1]||'';}catch(e){return '';}}
+  function marcaFbc(){
+    var c=galleta(/(?:^|; )_fbc=([^;]*)/);if(c)return c;
+    try{var id=new URLSearchParams(location.search).get('fbclid');if(id&&/^[\w-]{10,500}$/.test(id))return 'fb.1.'+Date.now()+'.'+id;}catch(e){}
+    return '';
+  }
+  function respaldo(){location.replace('comprar.html'+location.search);}
+  var estado=document.getElementById('estado'),btn=document.getElementById('ir'),sp=document.getElementById('sp'),err=document.getElementById('err');
+  var url='',yendo=false,fin=false;
+  function ir(u){if(yendo)return;yendo=true;estado.textContent='Abriendo Wompi…';setTimeout(function(){location.href=u;},200);}
+  function falla(msg){
+    if(fin)return;fin=true;sp.style.display='none';
+    estado.textContent='';err.hidden=false;err.textContent=msg;
+    btn.textContent='Ir a la página de pago';btn.classList.add('on');btn.onclick=respaldo;
+  }
+  function crear(){
+    fb('track','PageView');
+    fb('track','InitiateCheckout',prod);
+    var plazo=setTimeout(function(){falla('Está tardando más de lo normal.');},9000);
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({producto:'guia-padre-hija',fbp:galleta(/(?:^|; )_fbp=([^;]*)/),fbc:marcaFbc()})})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(fin)return;
+        if(j&&j.checkout_url&&j.entorno==='prod'){fin=true;clearTimeout(plazo);url=j.checkout_url;ir(url);}
+        else{clearTimeout(plazo);falla('No pudimos abrir el pago directo.');}
+      })
+      .catch(function(){clearTimeout(plazo);falla('No pudimos conectar.');});
+  }
+  /* Se espera un momento a que el píxel cree la cookie _fbp (máx. 1,2 s) para que Meta pueda unir la compra con el anuncio */
+  var t0=Date.now();
+  (function esperar(){
+    if(galleta(/(?:^|; )_fbp=([^;]*)/)||EHI||Date.now()-t0>1200)crear();else setTimeout(esperar,150);
+  })();
+  window.addEventListener('pageshow',function(e){if(e.persisted){yendo=false;fin=false;sp.style.display='';btn.classList.remove('on');err.hidden=true;estado.textContent='Preparando tu pedido…';crear();}});
+})();
+</script>
+<script src="/guia-padre-hija/tienda/registro.js" defer></script>
+</body>
+</html>
