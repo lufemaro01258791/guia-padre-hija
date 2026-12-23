@@ -59,8 +59,12 @@ p+p{margin-top:12px}
 .hero{color:#D3E6E4;padding-bottom:46px;background:radial-gradient(120% 70% at 100% 0%,rgba(255,176,46,.20),transparent 58%),linear-gradient(180deg,#0D2B35 0%,#13404A 100%)}
 .bar{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14)}
 .brand{color:#fff;font-size:14.5px;font-weight:700}
-.hero-in{max-width:1080px;margin:0 auto}
-.main{max-width:680px;margin:0 auto;padding:0 20px}
+.hero-in{max-width:680px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"hv" "hh" "art" "pc" "chat"}
+.hv{grid-area:hv}
+.hh{grid-area:hh}
+.art{grid-area:art}
+.pcard{grid-area:pc}
+.hchat{grid-area:chat}
 .chat{margin-top:8px}
 .scene{position:relative;margin:0 -20px;aspect-ratio:640/510;overflow:hidden;isolation:isolate}
 .scene-art{position:absolute;inset:0;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 80%,transparent 100%)}
@@ -97,15 +101,46 @@ p+p{margin-top:12px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;scroll-snap-align:start;padding:9px 15px;border-radius:999px;border:1.5px solid rgba(255,255,255,.32);background:rgba(255,255,255,.08);color:#E6F1F0;font-family:var(--display);font-weight:700;font-size:14px;line-height:1.1;white-space:nowrap;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:#2A1600}
-.hv{margin:22px 0 0;position:relative;border-radius:22px;overflow:hidden;background:#0D2B35;box-shadow:0 14px 30px rgba(0,0,0,.28);max-width:440px}
+.hv{margin:16px 0 0;position:relative;border-radius:22px;overflow:hidden;background:#0D2B35;box-shadow:0 14px 30px rgba(0,0,0,.28);max-width:440px}
 .hv video{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
 .hv figcaption{position:absolute;left:10px;bottom:10px;padding:3px 10px;border-radius:999px;background:rgba(10,34,43,.74);color:#fff;font-size:11.5px;font-weight:600}
-.hero h1{color:#fff;font-weight:800;font-size:clamp(26px,7.2vw,40px);line-height:1.12;letter-spacing:-.022em;margin:16px 0 8px}
-.sub{font-size:16.5px;line-height:1.5;color:#C4DCDA}
-.hero .btn{margin-top:16px}
-.art{position:relative;max-width:440px;margin:34px auto 0;padding:0 14px 8%}
-.art .cover{width:58%;border-radius:4px;box-shadow:0 24px 44px rgba(0,0,0,.45);transform:rotate(-3deg)}
-.art .photo-p{position:absolute;right:14px;bottom:0;width:56%;background:#fff;padding:7px 7px 26px;border-radius:3px;box-shadow:0 18px 34px rgba(0,0,0,.4);transform:rotate(3.5deg)}
+.hero h1{color:#fff;font-weight:800;font-size:clamp(25px,6.9vw,40px);line-height:1.12;letter-spacing:-.022em;margin:14px 0 8px}
+.sub{font-size:15.5px;line-height:1.45;color:#C4DCDA}
+.art{position:relative;margin:12px 0 0;max-width:560px;justify-self:center;width:92%}
+.mk{display:block;position:relative;-webkit-tap-highlight-color:transparent}
+.mk img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 26px rgba(0,0,0,.28))}
+.mkseal{position:absolute;left:-2px;top:-12px;width:70px;height:70px;border-radius:50%;background:var(--ambar);color:#2A1600;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);box-shadow:0 8px 18px rgba(0,0,0,.35),inset 0 0 0 3px rgba(255,255,255,.55)}
+.mkseal b{font-family:var(--display);font-weight:800;font-size:24px;line-height:1;letter-spacing:-.03em}
+.mkseal i{font-style:normal;font-family:var(--display);font-weight:700;font-size:9px;line-height:1.1;max-width:52px;margin-top:1px}
+.pcard{margin-top:10px;padding:15px 16px 18px;border-radius:22px;background:var(--bruma);color:var(--tinta);box-shadow:0 22px 44px rgba(0,0,0,.38);border:1px solid #fff}
+.p-kind{font-family:var(--display);font-weight:600;font-size:13px;line-height:1.3;color:var(--suave)}
+.p-name{font-family:var(--display);font-weight:800;font-size:clamp(18px,5.2vw,24px);line-height:1.2;letter-spacing:-.015em;color:var(--noche)}
+.p-price{display:flex;align-items:center;gap:12px;margin-top:8px}
+.p-big{flex:0 0 auto;font-family:var(--display);font-weight:800;font-size:clamp(34px,10vw,48px);line-height:1;letter-spacing:-.035em;color:var(--noche)}
+.p-big small{font-size:.38em;font-weight:700;letter-spacing:0;margin-left:5px;color:var(--suave)}
+.p-note{flex:1 1 0;min-width:0;font-size:13.5px;line-height:1.35;color:var(--suave)}
+.p-note b{font-family:var(--display);color:var(--noche)}
+.pcard .btn{margin-top:12px;min-height:68px}
+.p-rows{list-style:none;margin-top:16px;border-top:1px solid var(--linea)}
+.p-rows li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--linea);font-size:15px;line-height:1.42;color:var(--suave)}
+.p-rows svg{flex:0 0 26px;width:26px;height:26px;margin-top:1px;stroke:var(--mar);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.p-rows b{display:block;font-family:var(--display);font-weight:700;font-size:15.5px;line-height:1.3;color:var(--noche)}
+.p-get{margin-top:16px;padding:14px 14px 12px;border-radius:16px;background:#fff;border:1px solid var(--linea)}
+.p-h{font-family:var(--display);font-weight:800;font-size:16.5px;line-height:1.25;color:var(--noche)}
+.p-get ul{list-style:none;margin-top:6px}
+.p-get li{padding:9px 0;border-top:1px solid var(--bruma2);font-size:15px;line-height:1.42;color:var(--suave)}
+.p-get li:first-child{border-top:0}
+.p-get li b{display:block;font-family:var(--display);font-weight:700;font-size:15.5px;line-height:1.3;color:var(--noche)}
+.p-get li span{display:block;margin-top:2px}
+.p-total{margin-top:6px;padding-top:10px;border-top:2px solid var(--ambar);font-size:15.5px;color:var(--noche)}
+.p-total b{font-family:var(--display);font-weight:800}
+.p-solve li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--noche)}
+.p-solve i{flex:0 0 auto;font-style:normal;font-family:var(--display);font-weight:700;font-size:12.5px;color:var(--ambar-d)}
+.pcard .btn:last-of-type{margin-top:16px}
+.p-fine{margin-top:10px;font-size:12.5px;line-height:1.4;color:var(--suave);text-align:center}
+.hchat{margin-top:22px}
+.chat-t{font-family:var(--display);font-weight:700;font-size:15.5px;line-height:1.35;color:#fff}
+.hchat .chat{margin-top:10px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* oferta */
@@ -226,13 +261,18 @@ footer a{color:#CFE3E1;text-decoration:underline}
   .s{padding:72px 0}
   .bar .wrap{max-width:1080px;padding:0 28px}
   .hero{padding-bottom:70px}
-  .hero-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;padding:0 28px;align-items:center}
-  .main{padding:0;max-width:none;margin:0}
+  .hero-in{max-width:1080px;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);column-gap:56px;padding:0 28px;grid-template-areas:"hh art" "pc art" "chat art";align-items:start;grid-template-rows:auto auto 1fr}
+  .hv{grid-area:art;margin-top:34px}
+  .art{position:sticky;top:22px;margin:34px 0 0;width:100%;max-width:none;align-self:start}
   .hero h1{margin-top:30px}
-  .hero .btn{max-width:440px}
+  .pcard{margin-top:18px}
+  .pcard .btn{max-width:none}
+  .mkseal{width:96px;height:96px;left:6px;top:-6px}
+  .mkseal b{font-size:33px}
+  .mkseal i{font-size:11.5px;max-width:70px}
+  .hchat{margin-top:34px}
   .scene{margin:0;border-radius:22px}
   .chips{margin:12px 0 0;padding:2px 0 4px}
-  .art{margin:60px auto 0;max-width:460px}
   .esc-t .mob{display:none}
   .esc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;overflow:visible;max-width:1080px;margin:0 auto;padding:24px 28px 0}
   .esc figure{flex:none}
@@ -259,8 +299,53 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <header class="hero">
   <div class="bar"><div class="wrap"><span class="brand">Criar a mi hija siendo padre soltero</span></div></div>
   <div class="hero-in">
-    <div class="main">
-      <figure class="hv" id="hv" hidden><video id="hvv" muted playsinline loop preload="none" width="640" height="640" aria-label="Escena animada de un papá y su hija en casa"></video><figcaption>Escena animada hecha con IA</figcaption></figure>
+    <figure class="hv" id="hv" hidden><video id="hvv" muted playsinline loop preload="none" width="640" height="640" aria-label="Escena animada de un papá y su hija en casa"></video><figcaption>Escena animada hecha con IA</figcaption></figure>
+    <div class="hh">
+      <h1 id="h1">Qué decir cuando se enoja, y qué hacer en cada etapa</h1>
+      <p class="sub" id="sub">Para papás que crían a una hija de 3 a 17 años. 68 páginas con frases listas para usar y 5 bonos para imprimir.</p>
+    </div>
+    <div class="art" id="art">
+      <a class="mk" href="#muestra" aria-label="Ver páginas de la guía por dentro">
+        <img src="img/crianza-mockup.webp" width="780" height="659" alt="La guía «Criar a mi hija»: portada, páginas por dentro y la guía abierta en un celular" fetchpriority="high" decoding="async">
+        <span class="mkseal" aria-hidden="true"><b>107</b><i>páginas con los 5 bonos</i></span>
+      </a>
+    </div>
+    <section class="pcard" id="pcard" aria-label="La guía, su precio y lo que incluye">
+      <p class="p-name">Guía práctica «Criar a mi hija»</p>
+      <div class="p-price">
+        <span class="p-big">$24.900<small>COP</small></span>
+        <span class="p-note"><b>Pago único</b>, sin suscripción. Son $830 por cada día del plan de 30 días.</span>
+      </div>
+      <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <ul class="p-rows">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span><b>Entrega</b>Pagas, tocas «Volver al comercio» y descargas el PDF. El acceso también llega a tu correo.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.7-7 9.5-4.1-1.8-7-5.2-7-9.5V6l7-3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span><b>Garantía de 7 días</b>Si no es lo que esperabas, escríbenos por WhatsApp y te devolvemos tu dinero.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h3"/></svg><span><b>Pagas con Nequi, Bancolombia, PSE o tarjeta</b>En Wompi, la pasarela de Bancolombia. En esa pantalla verás «Pago a ESENCIA DE HOY» por $24.900: es el nombre de nuestra tienda.</span></li>
+      </ul>
+      <div class="p-get">
+        <p class="p-h">Qué recibes por $24.900</p>
+        <ul>
+          <li><b>La guía: 68 páginas y 15 capítulos</b><span>Frases listas para usar, qué hacer en cada etapa y un plan de 30 días. Se lee bien en el celular.</span></li>
+          <li><b>5 bonos para imprimir: 39 páginas</b><span>Planificador de rutinas (9 p.), 50 frases para conectar (7 p.), 45 actividades padre e hija (7 p.), Guía de disciplina positiva (8 p.) y Cuaderno de bienestar del padre (8 p.).</span></li>
+        </ul>
+        <p class="p-total">Total: <b>107 páginas</b> por un solo pago.</p>
+      </div>
+      <div class="p-get p-solve">
+        <p class="p-h">Abre la página que necesites</p>
+        <ul>
+          <li>Se encierra y dice «no quiero hablar»<i>p. 11</i></li>
+          <li>Las mañanas terminan en pelea<i>p. 15</i></li>
+          <li>No sabes cómo peinarla o enseñarle higiene<i>p. 24</i></li>
+          <li>Se acerca su primera menstruación<i>p. 29</i></li>
+          <li>Quieres poner límites sin gritar<i>p. 45</i></li>
+          <li>Estás agotado y sin apoyo<i>p. 59</i></li>
+        </ul>
+      </div>
+      <button class="btn" id="btn6" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <p class="p-fine">Material educativo: no reemplaza a un profesional de la salud.</p>
+    </section>
+    <div class="hchat">
+      <p class="chat-t">Cuando se enoja, esto puedes decirle. Toca una frase:</p>
       <div class="chat" id="chat" role="group" aria-label="Ejemplo de frases de la guía">
         <div class="scene" id="scene">
           <div class="scene-art"><img class="scene-img" src="img/hero-pelea.webp" width="640" height="480" alt="Ilustración: una niña de pie, con los brazos cruzados y gesto de enojo, frente a su papá sentado en el sofá con las manos abiertas" fetchpriority="high" decoding="async"><div class="scene-sh" aria-hidden="true"></div></div>
@@ -275,15 +360,6 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
         <div class="chips" id="chips" role="group" aria-label="Elige una frase para ver qué responder"></div>
         <p class="sr" id="srmsg" aria-live="polite"></p>
       </div>
-      <h1 id="h1">Qué decir cuando se enoja, y qué hacer en cada etapa</h1>
-      <p class="sub" id="sub">Para papás que crían a una hija de 3 a 17 años. 68 páginas con frases listas para usar y 5 bonos para imprimir.</p>
-      <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="fine"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago único</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Garantía de 7 días</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>107 páginas con los 5 bonos</span></div>
-      <p class="pay"><b>Nequi</b><b>Bancolombia</b><b>PSE</b><b>Tarjeta</b><em>Pago seguro con Wompi, de Bancolombia</em></p>
-    </div>
-    <div class="art">
-      <img class="cover" src="img/crianza-portada.jpg" width="405" height="575" alt="Portada de la guía «Criar a mi hija siendo padre soltero»" loading="lazy" decoding="async">
-      <figure class="photo-p"><img src="img/crianza-desayuno.jpg" width="632" height="416" alt="Un papá desayunando con su hija pequeña" loading="lazy" decoding="async"></figure>
     </div>
   </div>
 </header>
@@ -506,7 +582,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <script>
 (function(){
   var PRICE=24900;
-  var BTN_IDS=['btn1','btn2','btn3','btn4','btn5','btnSticky'];
+  var BTN_IDS=['btn1','btn2','btn3','btn4','btn5','btn6','btnSticky'];
   var reduce=false;try{reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
 
   /* Variantes por anuncio: la página cambia el titular según el parámetro ?a=A|B|C|D */
@@ -550,7 +626,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
         document.getElementById('sub').textContent=g.s;
         var hv=document.getElementById('hv'),vv=document.getElementById('hvv'),ch=document.getElementById('chat');
         vv.poster='img/'+g.v+'.jpg';
-        hv.hidden=false;ch.style.display='none';
+        hv.hidden=false;ch.style.display='none';var ar=document.getElementById('art'),hc=ch.parentNode;if(ar)ar.style.display='none';if(hc&&hc.className==='hchat')hc.style.display='none';
         var sd=false;try{sd=!!(navigator.connection&&navigator.connection.saveData);}catch(e){}
         if(!reduce&&!sd){
           var go=function(){vv.src='img/'+g.v+'.mp4';var p=vv.play();if(p&&p.catch)p.catch(function(){});};
@@ -670,7 +746,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   var state={hero:true,fin:false};
   function upd(){st.classList.toggle('show',!state.hero&&!state.fin);}
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){state.hero=es[0].isIntersecting;upd();}).observe(b1);
+    new IntersectionObserver(function(es){state.hero=es[0].isIntersecting;upd();},{threshold:.5}).observe(b1);
     new IntersectionObserver(function(es){state.fin=es[0].isIntersecting;upd();},{threshold:.15}).observe(fin);
   }else{st.classList.add('show');}
 })();
