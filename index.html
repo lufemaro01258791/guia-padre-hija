@@ -245,7 +245,7 @@ fbq('init',PIXEL_ID);
       <h1 id="h1">Qué decir cuando tu hija se enoja, y qué hacer en cada etapa</h1>
       <p class="sub" id="sub">Guía en PDF para papás que crían a una hija de 3 a 17 años: 68 páginas con frases listas para usar y 5 bonos para imprimir.</p>
       <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="fine"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago único</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Garantía de 7 días</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago seguro con Wompi</span></div>
+      <div class="fine"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Pago único</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Garantía de 7 días</span><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>Nequi, Bancolombia, PSE o tarjeta</span></div>
     </div>
     <div class="art">
       <img class="cover" src="img/crianza-portada.jpg" width="405" height="575" alt="Portada de la guía «Criar a mi hija siendo padre soltero»" fetchpriority="high" decoding="async">
@@ -328,7 +328,7 @@ fbq('init',PIXEL_ID);
       <p>Pago único, sin suscripción. Son $830 por cada día del plan de 30 días de la guía.</p>
     </div>
     <button class="btn cta" id="btn2" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <p class="small" style="margin-top:12px">Pagas en Wompi, con los medios que tengas disponibles (tarjeta, Nequi, PSE u otros).</p>
+    <p class="small" style="margin-top:12px">Pagas en Wompi con Nequi, Bancolombia, PSE o tarjeta.</p>
   </div>
 </section>
 <section class="s" id="muestra">
@@ -394,7 +394,7 @@ fbq('init',PIXEL_ID);
     </ul>
     <p class="total">68 páginas de guía + 39 de bonos = 107 páginas</p>
   <button class="btn cta" id="btn3" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-    <p class="small" style="margin-top:12px">Pagas en Wompi, con los medios que tengas disponibles (tarjeta, Nequi, PSE u otros).</p>
+    <p class="small" style="margin-top:12px">Pagas en Wompi con Nequi, Bancolombia, PSE o tarjeta.</p>
   </div>
 </section>
 <section class="s guar-s">
@@ -440,7 +440,7 @@ fbq('init',PIXEL_ID);
     <details><summary>¿Y si tengo un hijo varón?</summary><div class="in">Las herramientas de rutinas, emociones, límites y comunicación también sirven con hijos varones. Los capítulos de pubertad y primera menstruación son específicos para niñas.</div></details>
     <details><summary>¿Puedo imprimir los bonos?</summary><div class="in">Sí. Están diseñados para imprimir en hoja A4 y llenarlos a mano.</div></details>
     <details><summary>¿Reemplaza a un pediatra o a un psicólogo?</summary><div class="in">No. Es material educativo. La guía te dice cuándo conviene consultar a un profesional.</div></details>
-    <details><summary>¿Cómo puedo pagar?</summary><div class="in">El precio es de $24.900 COP, pago único. En el checkout de Wompi ves los medios de pago disponibles (tarjeta, Nequi, PSE u otros).</div></details>
+    <details><summary>¿Cómo puedo pagar?</summary><div class="in">El precio es de $24.900 COP, pago único. En el checkout de Wompi pagas con Nequi, Bancolombia (transferencia), PSE o tarjeta débito o crédito.</div></details>
     <details><summary>¿Qué pasa si no me sirve?</summary><div class="in">Tienes 7 días de garantía: escríbenos por WhatsApp y te devolvemos tu dinero.</div></details>
   </div>
 </section>
@@ -567,13 +567,44 @@ fbq('init',PIXEL_ID);
     });
   }
 
-  /* Botón de compra: lleva a la página de pago con Wompi (conserva ?a= y los UTM) */
+  /* Botón de compra: crea el pedido y lleva directo a Wompi (sin página intermedia).
+     Si algo falla o tarda más de 9 s, usa la página comprar.html de siempre (conserva ?a= y los UTM). */
+  var ENDPOINT_PEDIDO='https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear';
+  var pagando=false;
+  function porComprar(){window.location.href='comprar.html'+(location.search||'');}
+  function ocupado(on){
+    BTN_IDS.forEach(function(id){
+      var el=document.getElementById(id),b=el&&el.querySelector('b');
+      if(!el||!b)return;
+      if(on){if(!el.getAttribute('data-t'))el.setAttribute('data-t',b.textContent);b.textContent='Te llevamos a Wompi…';el.disabled=true;}
+      else{var t=el.getAttribute('data-t');if(t)b.textContent=t;el.disabled=false;}
+    });
+  }
+  function galleta(re){try{return (document.cookie.match(re)||[])[1]||'';}catch(e){return '';}}
+  function irAPagar(){
+    if(pagando)return;
+    pagando=true;ocupado(true);
+    var fin=false;
+    var plazo=setTimeout(function(){if(!fin){fin=true;porComprar();}},9000);
+    fetch(ENDPOINT_PEDIDO,{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({producto:'guia-padre-hija',fbp:galleta(/(?:^|; )_fbp=([^;]*)/),fbc:galleta(/(?:^|; )_fbc=([^;]*)/)})})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(fin)return;fin=true;clearTimeout(plazo);
+        if(j&&j.checkout_url&&j.entorno==='prod'){setTimeout(function(){window.location.href=j.checkout_url;},250);}
+        else{porComprar();}
+      })
+      .catch(function(){if(fin)return;fin=true;clearTimeout(plazo);porComprar();});
+  }
+  window.addEventListener('pageshow',function(e){if(e.persisted){pagando=false;ocupado(false);}});
   BTN_IDS.forEach(function(id){
     var el=document.getElementById(id);
     if(!el)return;
     el.addEventListener('click',function(){
+      if(pagando)return;
       fb('track','AddToCart',prod);
-      setTimeout(function(){window.location.href='comprar.html'+(location.search||'');},200);
+      fb('track','InitiateCheckout',prod);
+      irAPagar();
     });
   });
 
