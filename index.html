@@ -74,6 +74,9 @@ p+p{margin-top:12px}
 .more:hover{border-color:var(--noche);background:#fff}
 .more svg{width:15px;height:15px;stroke:var(--noche);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .more .cnt{color:#6A5A2E;font-weight:700}
+.hv{margin:22px 0 0;position:relative;border-radius:22px;overflow:hidden;background:#0D2B35;box-shadow:0 14px 30px rgba(0,0,0,.28);max-width:440px}
+.hv video{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.hv figcaption{position:absolute;left:10px;bottom:10px;padding:3px 10px;border-radius:999px;background:rgba(10,34,43,.74);color:#fff;font-size:11.5px;font-weight:600}
 .hero h1{color:#fff;font-weight:800;font-size:clamp(26px,7.2vw,40px);line-height:1.12;letter-spacing:-.022em;margin:24px 0 10px}
 .sub{font-size:17.5px;line-height:1.55;color:#C4DCDA}
 .hero .btn{margin-top:20px}
@@ -229,6 +232,7 @@ fbq('init',PIXEL_ID);
   <div class="bar"><div class="wrap"><span class="brand">Criar a mi hija siendo padre soltero</span></div></div>
   <div class="hero-in">
     <div class="main">
+      <figure class="hv" id="hv" hidden><video id="hvv" muted playsinline loop preload="none" width="640" height="640" aria-label="Escena animada de un papá y su hija en casa"></video><figcaption>Escena animada hecha con IA</figcaption></figure>
       <div class="chat" id="chat" role="group" aria-label="Ejemplo de frases de la guía">
         <div class="stack hers" id="hers" aria-hidden="true"><p class="her on">“Eres el peor papá.”</p><p class="her">“No quiero hablar.”</p><p class="her">“Extraño a mamá.”</p><p class="her">“Me siento fea.”</p><p class="her">“Nadie me entiende.”</p><p class="her">“No es justo.”</p><p class="her">“Déjame en paz.”</p><p class="her">“Todo me sale mal.”</p><p class="her sit">Te cuenta que le llegó la menstruación.</p></div>
         <div class="you">
@@ -488,6 +492,39 @@ fbq('init',PIXEL_ID);
     document.getElementById('h1').textContent=V[vk].h;
     document.getElementById('sub').textContent=V[vk].s;
   }
+
+  /* Coincidencia con el anuncio: según utm_content (E_, B_, C_) cambia el titular y se muestra un video corto en bucle, sin sonido.
+     Los anuncios A y O, y los visitantes sin utm_content, ven la página de siempre. Si llega ?a=, manda ese. */
+  var ANG={
+    E:{k:'E10',v:'hero-e10',
+       h:'10 minutos al día con tu hija, sin pantallas, y cómo hacer que cuenten',
+       s:'Capítulo 12 (p. 53) y Bono 3: 45 actividades de 15 minutos, 30 minutos o más, gratis o de bajo costo. Guía de 68 páginas con 5 bonos para imprimir.'},
+    B:{k:'B20',v:'hero-b20',
+       h:'La noche en 20 minutos, con pasos claros y frases listas para usar',
+       s:'Está en el capítulo 4 (p. 15) y en el Planificador de rutinas del Bono 1. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'},
+    C:{k:'CT',v:'hero-ct',
+       h:'La trenza de tres, paso a paso, y cómo cuidar el pelo de tu hija sin perder la paciencia',
+       s:'Capítulo 6 (p. 24): pelo, higiene, ropa y salud. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'}
+  };
+  try{
+    if(!V[vk]){
+      var uc=(new URLSearchParams(location.search).get('utm_content')||'').toUpperCase().split('_')[0];
+      var g=ANG[uc];
+      if(g){
+        vk=g.k;
+        document.getElementById('h1').textContent=g.h;
+        document.getElementById('sub').textContent=g.s;
+        var hv=document.getElementById('hv'),vv=document.getElementById('hvv'),ch=document.getElementById('chat');
+        vv.poster='img/'+g.v+'.jpg';
+        hv.hidden=false;ch.style.display='none';
+        var sd=false;try{sd=!!(navigator.connection&&navigator.connection.saveData);}catch(e){}
+        if(!reduce&&!sd){
+          var go=function(){vv.src='img/'+g.v+'.mp4';var p=vv.play();if(p&&p.catch)p.catch(function(){});};
+          if(document.readyState==='complete')go();else window.addEventListener('load',go);
+        }
+      }
+    }
+  }catch(e){}
 
   /* Píxel de Meta */
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
