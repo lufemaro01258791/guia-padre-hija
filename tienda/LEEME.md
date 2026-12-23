@@ -18,3 +18,10 @@ Un solo enlace en TikTok, Instagram, Facebook y WhatsApp:
 - El destacado siempre es un producto activo.
 - Un anuncio o publicación habla de UN solo producto: el enlace del anuncio va a la página de ventas de ese producto; las publicaciones orgánicas mandan al perfil (tienda con `&p=` del producto).
 - Sin testimonios inventados, sin escasez falsa, sin promesas de ingresos ni médicas.
+
+## Panel del propietario y registro de visitas
+- Panel: `tienda/admin/` (usuario y contraseña; los datos solo los entrega Supabase al propietario). El código es público, los datos no.
+- `tienda/registro.js` va en todas las páginas (`<script src="/guia-padre-hija/tienda/registro.js" defer>`), también en las de `concilia-tu-banco`. Una página nueva necesita esa línea y su producto en `registro.js`, en `public.registrar`, en `public.clave_producto` y en el panel.
+- Los nombres de los anuncios del panel salen de `utm_content` (lista `AD` en `admin/index.html`). Cada anuncio debe llevar un `utm_content` distinto.
+- Eventos para Meta: PageView, ViewContent, AddToCart, InitiateCheckout, Purchase y `LectorInteresado` (30 s de lectura y media página). Llevan `external_id` anónimo.
+- Las visitas con `localStorage.eh_interno = 1` (el dueño) no se cuentan ni se mandan a Meta.

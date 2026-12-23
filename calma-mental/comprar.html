@@ -73,7 +73,10 @@ button.btn:disabled{opacity:.6;cursor:default}
 <script>
 var PIXEL_ID='2602798103507347';
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init',PIXEL_ID);
+/* Código anónimo del navegador: ayuda a Meta a reconocer la misma visita entre páginas. Las visitas del dueño (eh_interno) no se envían a Meta. */
+var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a-f-]{36}$/.test(v)){if(!window.crypto||!crypto.randomUUID)return '';v=crypto.randomUUID();localStorage.setItem(k,v);}return v;}catch(e){return '';}})();
+var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
+if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
@@ -118,5 +121,6 @@ fbq('init',PIXEL_ID);
   });
 })();
 </script>
+<script src="/guia-padre-hija/tienda/registro.js" defer></script>
 </body>
 </html>
