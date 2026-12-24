@@ -1,0 +1,167 @@
+{
+ "120250087532080027": {
+  "type": "VISUAL_EDITOR",
+  "version": 2,
+  "landing_screen_type": "welcome_message",
+  "media_type": "text",
+  "text_format": {
+   "customer_action_type": "ice_breakers",
+   "message": {
+    "ice_breakers": [
+     {
+      "title": "Quiero comprar la guía",
+      "response": "¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:\nhttps://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSon $24.900 COP, pago único. Cuando salga «Pago aprobado», toca «Volver al comercio» para descargar la guía y los 5 bonos."
+     },
+     {
+      "title": "Quiero ver la guía por dentro",
+      "response": "Aquí ves cómo es por dentro, con páginas de ejemplo, los capítulos y los bonos:\nhttps://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSi tienes dudas, me escribes por aquí."
+     },
+     {
+      "title": "¿Qué incluye?",
+      "response": "La guía de 68 páginas (15 capítulos: frases para cuando se enoja, rutinas, límites y plan de 30 días) y 5 bonos para imprimir: planificador de rutinas, 50 frases para conectar, 45 actividades padre e hija, disciplina positiva y cuaderno de bienestar. Son 107 páginas en PDF."
+     },
+     {
+      "title": "¿Cómo se paga y se recibe?",
+      "response": "Pagas en Wompi (de Bancolombia) con Nequi, Bancolombia, PSE o tarjeta. Cuando salga «Pago aprobado», tocas «Volver al comercio» y descargas todo con un botón. Garantía de 7 días: si no es lo que esperabas, escríbenos y te devolvemos tu dinero."
+     }
+    ],
+    "quick_replies": [],
+    "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. La guía «Criar a mi hija» cuesta $24.900 COP, con descarga al instante y garantía de 7 días.\nVer por dentro: https://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n¿La quieres comprar o te cuento qué incluye?"
+   }
+  },
+  "user_edit": false,
+  "surface": "visual_editor_new"
+ },
+ "120250087534150027": {
+  "type": "VISUAL_EDITOR",
+  "version": 2,
+  "landing_screen_type": "welcome_message",
+  "media_type": "text",
+  "text_format": {
+   "customer_action_type": "ice_breakers",
+   "message": {
+    "ice_breakers": [
+     {
+      "title": "Quiero comprar la guía",
+      "response": "¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:\nhttps://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSon $24.900 COP, pago único. Cuando salga «Pago aprobado», toca «Volver al comercio» para descargar la guía y los 5 bonos."
+     },
+     {
+      "title": "Quiero ver la guía por dentro",
+      "response": "Aquí ves cómo es por dentro, con páginas de ejemplo, los capítulos y los bonos:\nhttps://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSi tienes dudas, me escribes por aquí."
+     },
+     {
+      "title": "¿Qué incluye?",
+      "response": "La guía de 68 páginas (15 capítulos: frases para cuando se enoja, rutinas, límites y plan de 30 días) y 5 bonos para imprimir: planificador de rutinas, 50 frases para conectar, 45 actividades padre e hija, disciplina positiva y cuaderno de bienestar. Son 107 páginas en PDF."
+     },
+     {
+      "title": "¿Cómo se paga y se recibe?",
+      "response": "Pagas en Wompi (de Bancolombia) con Nequi, Bancolombia, PSE o tarjeta. Cuando salga «Pago aprobado», tocas «Volver al comercio» y descargas todo con un botón. Garantía de 7 días: si no es lo que esperabas, escríbenos y te devolvemos tu dinero."
+     }
+    ],
+    "quick_replies": [],
+    "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. La guía «Criar a mi hija» cuesta $24.900 COP, con descarga al instante y garantía de 7 días.\nVer por dentro: https://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n¿La quieres comprar o te cuento qué incluye?"
+   }
+  },
+  "user_edit": false,
+  "surface": "visual_editor_new"
+ },
+ "120250087534330027": {
+  "type": "VISUAL_EDITOR",
+  "version": 2,
+  "landing_screen_type": "welcome_message",
+  "media_type": "text",
+  "text_format": {
+   "customer_action_type": "ice_breakers",
+   "message": {
+    "ice_breakers": [
+     {
+      "title": "Quiero comprar la guía",
+      "response": "¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:\nhttps://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSon $24.900 COP, pago único. Cuando salga «Pago aprobado», toca «Volver al comercio» para descargar la guía y los 5 bonos."
+     },
+     {
+      "title": "Quiero ver la guía por dentro",
+      "response": "Aquí ves cómo es por dentro, con páginas de ejemplo, los capítulos y los bonos:\nhttps://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSi tienes dudas, me escribes por aquí."
+     },
+     {
+      "title": "¿Qué incluye?",
+      "response": "La guía de 68 páginas (15 capítulos: frases para cuando se enoja, rutinas, límites y plan de 30 días) y 5 bonos para imprimir: planificador de rutinas, 50 frases para conectar, 45 actividades padre e hija, disciplina positiva y cuaderno de bienestar. Son 107 páginas en PDF."
+     },
+     {
+      "title": "¿Cómo se paga y se recibe?",
+      "response": "Pagas en Wompi (de Bancolombia) con Nequi, Bancolombia, PSE o tarjeta. Cuando salga «Pago aprobado», tocas «Volver al comercio» y descargas todo con un botón. Garantía de 7 días: si no es lo que esperabas, escríbenos y te devolvemos tu dinero."
+     }
+    ],
+    "quick_replies": [],
+    "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. La guía «Criar a mi hija» cuesta $24.900 COP, con descarga al instante y garantía de 7 días.\nVer por dentro: https://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n¿La quieres comprar o te cuento qué incluye?"
+   }
+  },
+  "user_edit": false,
+  "surface": "visual_editor_new"
+ },
+ "120250087534660027": {
+  "type": "VISUAL_EDITOR",
+  "version": 2,
+  "landing_screen_type": "welcome_message",
+  "media_type": "text",
+  "text_format": {
+   "customer_action_type": "ice_breakers",
+   "message": {
+    "ice_breakers": [
+     {
+      "title": "Quiero comprar la guía",
+      "response": "¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:\nhttps://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSon $24.900 COP, pago único. Cuando salga «Pago aprobado», toca «Volver al comercio» para descargar la guía y los 5 bonos."
+     },
+     {
+      "title": "Quiero ver la guía por dentro",
+      "response": "Aquí ves cómo es por dentro, con páginas de ejemplo, los capítulos y los bonos:\nhttps://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSi tienes dudas, me escribes por aquí."
+     },
+     {
+      "title": "¿Qué incluye?",
+      "response": "La guía de 68 páginas (15 capítulos: frases para cuando se enoja, rutinas, límites y plan de 30 días) y 5 bonos para imprimir: planificador de rutinas, 50 frases para conectar, 45 actividades padre e hija, disciplina positiva y cuaderno de bienestar. Son 107 páginas en PDF."
+     },
+     {
+      "title": "¿Cómo se paga y se recibe?",
+      "response": "Pagas en Wompi (de Bancolombia) con Nequi, Bancolombia, PSE o tarjeta. Cuando salga «Pago aprobado», tocas «Volver al comercio» y descargas todo con un botón. Garantía de 7 días: si no es lo que esperabas, escríbenos y te devolvemos tu dinero."
+     }
+    ],
+    "quick_replies": [],
+    "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. La guía «Criar a mi hija» cuesta $24.900 COP, con descarga al instante y garantía de 7 días.\nVer por dentro: https://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n¿La quieres comprar o te cuento qué incluye?"
+   }
+  },
+  "user_edit": false,
+  "surface": "visual_editor_new"
+ },
+ "120250087534980027": {
+  "type": "VISUAL_EDITOR",
+  "version": 2,
+  "landing_screen_type": "welcome_message",
+  "media_type": "text",
+  "text_format": {
+   "customer_action_type": "ice_breakers",
+   "message": {
+    "ice_breakers": [
+     {
+      "title": "Quiero comprar la guía",
+      "response": "¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:\nhttps://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSon $24.900 COP, pago único. Cuando salga «Pago aprobado», toca «Volver al comercio» para descargar la guía y los 5 bonos."
+     },
+     {
+      "title": "Quiero ver la guía por dentro",
+      "response": "Aquí ves cómo es por dentro, con páginas de ejemplo, los capítulos y los bonos:\nhttps://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n\nSi tienes dudas, me escribes por aquí."
+     },
+     {
+      "title": "¿Qué incluye?",
+      "response": "La guía de 68 páginas (15 capítulos: frases para cuando se enoja, rutinas, límites y plan de 30 días) y 5 bonos para imprimir: planificador de rutinas, 50 frases para conectar, 45 actividades padre e hija, disciplina positiva y cuaderno de bienestar. Son 107 páginas en PDF."
+     },
+     {
+      "title": "¿Cómo se paga y se recibe?",
+      "response": "Pagas en Wompi (de Bancolombia) con Nequi, Bancolombia, PSE o tarjeta. Cuando salga «Pago aprobado», tocas «Volver al comercio» y descargas todo con un botón. Garantía de 7 días: si no es lo que esperabas, escríbenos y te devolvemos tu dinero."
+     }
+    ],
+    "quick_replies": [],
+    "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. La guía «Criar a mi hija» cuesta $24.900 COP, con descarga al instante y garantía de 7 días.\nVer por dentro: https://lufemaro01258791.github.io/guia-padre-hija/?utm_source=whatsapp&utm_campaign=wa_anuncio\n¿La quieres comprar o te cuento qué incluye?"
+   }
+  },
+  "user_edit": false,
+  "surface": "visual_editor_new"
+ }
+}
