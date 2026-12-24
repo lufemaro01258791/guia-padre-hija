@@ -283,6 +283,16 @@ footer a{color:#CFE3E1;text-decoration:underline}
   footer{padding-bottom:40px}
 }
 @media (prefers-reduced-motion:reduce){.scene-img,.her.on,.you,.dots,.dots i{animation:none!important}html{scroll-behavior:auto}.sticky{transition:none}.btn:after{display:none}.btn,.btn:hover,.btn:active{transition:none}}
+
+/* video de la escena y ayuda por WhatsApp */
+.escv{display:block;width:100%;height:auto;max-width:300px;margin:22px auto 0;aspect-ratio:9/16;border-radius:16px;background:var(--noche);box-shadow:0 12px 26px rgba(13,43,53,.18)}
+.escv-c{margin:12px auto 0;max-width:300px;text-align:center}
+a.wa{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin-top:14px;padding:10px 18px;border:2px solid var(--mar);border-radius:14px;color:var(--noche);background:#fff;font-family:var(--display);font-weight:700;font-size:16px;line-height:1.25;text-align:center;text-decoration:none}
+a.wa svg{flex:0 0 22px;width:22px;height:22px;fill:none;stroke:var(--mar);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+.final a.wa{background:transparent;border-color:#CFE2F6;color:#fff;max-width:440px;margin-left:auto;margin-right:auto}
+.final a.wa svg{stroke:#CFE2F6}
+.fq-wa{margin-top:18px;max-width:440px}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -342,6 +352,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
         </ul>
       </div>
       <button class="btn" id="btn6" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <a class="wa" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20duda%20sobre%20la%20gu%C3%ADa%20%C2%ABCriar%20a%20mi%20hija%C2%BB.%20Ref%3A%20WEB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 8.5h7M8.5 11.5h4.5"/></svg><span>¿Tienes una duda? Escríbenos por WhatsApp</span></a>
       <p class="p-fine">Material educativo: no reemplaza a un profesional de la salud.</p>
     </section>
     <div class="hchat">
@@ -422,6 +433,14 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       <img src="img/crianza-escena-actividad.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Ilustración: un papá y su hija arman un rompecabezas en la mesa, con un temporizador al lado">
       <figcaption><span class="et">Tiempo juntos sin gastar mucho</span>Bono 3, <b>45 actividades padre e hija</b>: ideas de 15 minutos, 30 minutos o más, con calendario de 4 semanas.</figcaption>
     </figure>
+  </div>
+</section>
+<section class="s" id="escena">
+  <div class="wrap">
+    <h2>Cuando te dice “eres el peor papá del mundo”</h2>
+    <p class="lead">Una escena creada con IA para mostrar ese momento. La guía te da qué decir y qué hacer: Bono 2, <b>50 frases para conectar</b>, y el capítulo 3, página 11.</p>
+    <video class="escv" id="escV" controls playsinline preload="none" poster="img/escena-flow.jpg" width="540" height="960" aria-label="Escena creada con IA: una niña dice “eres el peor papá del mundo” y su papá responde con calma"><source src="img/escena-flow.mp4" type="video/mp4"></video>
+    <p class="small escv-c">Escena creada con IA. Toca para verla con sonido.</p>
   </div>
 </section>
 <section class="s dark" id="recibes">
@@ -552,6 +571,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <details><summary>¿Reemplaza a un pediatra o a un psicólogo?</summary><div class="in">No. Es material educativo. La guía te dice cuándo conviene consultar a un profesional.</div></details>
     <details><summary>¿Cómo puedo pagar?</summary><div class="in">El precio es de $24.900 COP, pago único. En el checkout de Wompi pagas con Nequi, Bancolombia (transferencia), PSE o tarjeta débito o crédito.</div></details>
     <details><summary>¿Qué pasa si no me sirve?</summary><div class="in">Tienes 7 días de garantía: escríbenos por WhatsApp y te devolvemos tu dinero.</div></details>
+    <a class="wa fq-wa" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20duda%20sobre%20la%20gu%C3%ADa%20%C2%ABCriar%20a%20mi%20hija%C2%BB.%20Ref%3A%20WEB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 8.5h7M8.5 11.5h4.5"/></svg><span>¿Otra pregunta? Escríbenos por WhatsApp</span></a>
   </div>
 </section>
 <section class="s alt" id="fuentes">
@@ -568,6 +588,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <p class="lead" style="color:#D5E6E4">68 páginas, 15 capítulos y 5 bonos para imprimir.</p>
     <button class="btn cta" id="btn4" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <p class="small">Garantía de 7 días. Pago seguro con Wompi.</p>
+    <a class="wa" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20duda%20sobre%20la%20gu%C3%ADa%20%C2%ABCriar%20a%20mi%20hija%C2%BB.%20Ref%3A%20WEB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 8.5h7M8.5 11.5h4.5"/></svg><span>¿Dudas antes de pagar? Escríbenos por WhatsApp</span></a>
   </div>
 </section>
 <footer>
@@ -647,6 +668,11 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.id==='bonos')seenBonos();if(e.target.id==='muestra')seen50();}});},{threshold:.25});
     ['bonos','muestra'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
   }
+
+  /* Ayuda por WhatsApp y video de la escena */
+  [].slice.call(document.querySelectorAll('a.wa')).forEach(function(a){a.addEventListener('click',function(){fb('track','Contact',{variant:vk});});});
+  var escV=document.getElementById('escV');
+  if(escV){escV.addEventListener('play',once('VioVideo'));}
 
   /* Frases de ejemplo: la escena abre sola (globo, puntos, respuesta que se escribe). El visitante toca una frase o la escena para ver otra */
   var hers=[].slice.call(document.querySelectorAll('#hers .her')),
