@@ -93,3 +93,45 @@ La conversión mínima es la misma en los tres, porque el costo por conversació
 **Cómo leerla.** Primeros 7 días o 60 conversaciones, lo que pase primero. No juzgar un anuncio antes de gastar lo que vale una venta ($23.282). Para que Meta aprenda quién compra, marcar en WhatsApp Business los chats con las listas «Cliente potencial» y «Pagado» dentro de los 7 días del clic. Con 10 clientes potenciales en 30 días, cambiar a optimizar por clientes potenciales.
 
 **Estado:** campaña, conjunto y 5 anuncios apagados. Para encender se necesita la confirmación de Luis de monto ($15.000 al día) y cuenta 1543898690021900.
+
+## Actualización 24 dic (02:30): video de Flow + creativos que ya habían dado resultado — todo PAUSADO
+**Qué dicen los datos de Meta (30 días, cuenta 1543898690021900; CTR = clics en el enlace ÷ impresiones; calculado con código).** La campaña web de crianza «DIC 21» gastó $69.313, tuvo 10.304 impresiones, 500 clics en el enlace, 36 carritos y 0 compras. Los anuncios con más clics y más baratos fueron las imágenes Pixar con frase en burbuja (muestras chicas salvo el flexible):
+| Anuncio | Impresiones | Clics enlace | CTR | CPC | Carritos |
+|---|---|---|---|---|---|
+| C - 50 frases (web DIC 17, «Ella dice / Tú puedes decir») | 238 | 67 | 28,15 % | $204 | 17 |
+| E - 10 minutos tú eliges (imagen Pixar) | 139 | 9 | 6,47 % | $96 | 2 |
+| A - pelea, «eres el peor papá del mundo» (imagen Pixar) | 1.275 | 73 | 5,73 % | $125 | 4 |
+| C - me encanta papá (imagen Pixar) | 428 | 22 | 5,14 % | $94 | 3 |
+| C - ay me jalas (imagen Pixar) | 216 | 11 | 5,09 % | $78 | 0 |
+| A - video + 4 imágenes + 5 textos (flexible, el de más volumen) | 6.929 | 339 | 4,89 % | $141 | 25 |
+- Los videos Pixar casi no se entregaron (B video: 2 impresiones; P video: 1). **Nunca se probaron de verdad**, así que «los videos no funcionaron» no está demostrado.
+- Esas mismas imágenes en la campaña de WhatsApp «DIC 23» (solo Stories y Reels, hombres 25–55) sacaron CTR de 1,07 % a 2,44 % y 5 conversaciones con $7.142 (957 impresiones). Muestra muy pequeña; el conjunto nuevo es amplio.
+- Lo que no apareció fue la venta: 0 compras en la web. Por eso la prueba va por WhatsApp.
+
+**Video nuevo hecho en Google Flow (el que Luis subió, «Padre e hija conversando»).** 15 s, 9:16, personas realistas generadas con IA, con voz. Se transcribió con Whisper para poner subtítulos exactos: 0,0–2,1 s «Eres el peor papá del mundo» (niña), 3,3–5,4 «Veo que estás muy enojada», 5,9–7,7 «Cuando quieras, me cuentas», 9,1–12,0 «Una frase a tiempo puede cambiar la conversación». Montaje: `fuente/montar_video.py` (1080x1920, subtítulos grandes en zona segura, niña en dorado, etiqueta «Escena creada con IA», cuadro «Frases listas para esos momentos» y 4 s de tarjeta final `CTWA_cierre_9x16.jpg`, sonido a -16 LUFS). Flow gastó 60 puntos y avisa que quedan pocos; descarga 720p gratis.
+
+**Videos Pixar reutilizados con tarjeta final nueva** (la vieja decía «Toca Más información», que no existe en WhatsApp): se recortó la tarjeta vieja y se pegó la nueva con «Escríbenos por WhatsApp». Música suave de fondo y diálogos en subtítulos (sin voz).
+
+**Tres tarjetas de frase inspiradas en las referencias de Luis** (publicaciones de Facebook con 1,5 mil y 4,1 mil «me gusta»). Lo que repiten: una sola idea, letra grande que ocupa casi todo, tonos cálidos o fondo limpio, frase de valor que invita a compartir, firma pequeña. Textos propios sacados de la guía (págs. 5, 13 y 54); no se copió ningún texto ni arte de las referencias. Generador: `fuente/build_citas.py`.
+- Q1 foto (fotograma de Flow) + mayúsculas: «Cuando dice “no quiero hablar”, respétalo, pero deja la puerta abierta. Presionar hace que se cierre más.» (pág. 13).
+- Q2 círculo con garabatos propios: «Las conversaciones importantes rara vez salen cara a cara. Salen lado a lado…» (pág. 13).
+- Q3 foto del abrazo + caja crema: «No hace falta ser un papá perfecto. Hacen falta frases a la mano y diez minutos al día.» (págs. 5 y 54).
+
+**Anuncios agregados al mismo conjunto (id 120250092279240027), todos PAUSADOS, botón «Enviar mensaje de WhatsApp», enlace https://api.whatsapp.com/send?phone=573117082179, saludo v4 con ice breakers verificado en cada uno:**
+| Anuncio | ad_id | Pieza | video_id |
+|---|---|---|---|
+| V1 Flow: qué decir cuando se enoja | 120250092767560027 | `video/FLOW1_padre_hija_9x16.mp4` (19 s) | 1722321462971981 |
+| V2 Pixar A: escuchar primero | 120250092771010027 | `video/PIXAR_A_enojo_9x16.mp4` (27,7 s) | 1842732013599926 |
+| V3 Pixar C: trenza sin lágrimas | 120250092774170027 | `video/PIXAR_C_trenza_9x16.mp4` (12,3 s) | 1493103965520683 |
+| V4 Pixar E: 10 minutos | 120250092778440027 | `video/PIXAR_E_10min_9x16.mp4` (12,5 s) | 1212168451237746 |
+| P1 Pixar imagen: pelea | 120250092780140027 | `crianza/img_pelea_9x16.jpg` | |
+| P2 Pixar imagen: me encanta papá | 120250092781010027 | `crianza/Anuncio_C_trenza_9x16.jpg` | |
+| P3 Pixar imagen: 10 minutos tú eliges | 120250092781420027 | `crianza/Anuncio_E_tueliges_9x16.jpg` | |
+| Q1 cita: no quiero hablar | 120250092782420027 | `CITA_noquierohablar_4x5.jpg` | |
+| Q2 cita: lado a lado | 120250092784150027 | `CITA_ladoalado_4x5.jpg` | |
+| Q3 cita: papá perfecto | 120250092785150027 | `CITA_perfecto_4x5.jpg` | |
+Con los 5 anteriores (F1 frases, F2 nevera, F3 trenza, F4 oferta, F5 10 minutos) el conjunto tiene 15 anuncios, todos apagados.
+
+**Qué encender cuando Luis confirme (8 anuncios, un concepto distinto cada uno, para Andromeda):** V1, V2, P1, P2, P3, Q1, Q2 y F4. Quedan de reserva V3, V4, Q3, F1, F2, F3 y F5. Con $15.000 al día repartidos en 8 anuncios, Meta concentra el gasto en los que dan conversación más barata; no juzgar un anuncio antes de gastar lo que vale una venta ($23.282).
+**Límites honestos.** El video de Flow tiene personas generadas con IA (lleva etiqueta en pantalla; Meta puede agregar su propia etiqueta «Información de IA»). Las muestras de los anuncios Pixar son chicas (139 a 1.275 impresiones), salvo el flexible. Ningún creativo garantiza ventas: 0 compras en la web con clics baratos indica que también puede fallar lo que pasa después del clic.
+**Estado:** campaña, conjunto y 15 anuncios apagados (verificado en el Administrador de anuncios: interruptores en falso, conjunto «Desactivado»). Para encender se necesita la confirmación de Luis del monto ($15.000 al día) y la cuenta 1543898690021900.
