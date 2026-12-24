@@ -4,7 +4,9 @@ tarjeta final de 4 s (CTWA_cierre_9x16.jpg) y sonido normalizado.
 
 Uso:
   python3 montar_video.py clip.mp4 salida.mp4 "0,3,Eres el peor papá del mundo" "3,9,Veo que estás muy enojada.|Cuando quieras, me cuentas." ...
-Cada cue es  inicio,fin,texto  (segundos; '|' = salto de línea). También escribe salida_miniatura.jpg.
+Cada cue es  inicio,fin,texto  (segundos; '|' = salto de línea; prefijos g: voz de la niña en dorado,
+i: cuadro informativo, t: etiqueta pequeña arriba). También escribe salida_miniatura.jpg.
+Variable CORTAR=seg recorta el clip antes de poner la tarjeta final (para reemplazar una tarjeta vieja).
 """
 import os, subprocess, sys, tempfile
 
@@ -29,18 +31,27 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
 Style: Cap,{FUENTE},76,&H00FFFFFF,&H00FFFFFF,&H00351A0B,&H96000000,-1,0,0,0,100,100,0,0,1,7,2,2,70,70,430,1
+Style: Info,{FUENTE},62,&H00FFFFFF,&H00FFFFFF,&H00351A0B,&H00351A0B,-1,0,0,0,100,100,0,0,3,26,0,2,70,70,430,1
+Style: Tag,{FUENTE},34,&H00FFFFFF,&H00FFFFFF,&H00351A0B,&H96000000,0,0,0,0,100,100,0,0,1,3,0,8,70,70,300,1
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
 """
     lin = []
     for ini, fin, txt in cues:
-        lin.append(f"Dialogue: 0,{t(ini)},{t(fin)},Cap,,0,0,0,,{{\\fad(120,120)}}{txt.replace('|', chr(92) + 'N')}")
+        estilo, pre = "Cap", ""
+        if txt[:2] == "g:":   # voz de la niña, en dorado
+            txt, pre = txt[2:], "{\\c&H006BD3FF&}"
+        elif txt[:2] == "i:":  # cuadro informativo
+            txt, estilo = txt[2:], "Info"
+        elif txt[:2] == "t:":  # etiqueta pequeña arriba
+            txt, estilo = txt[2:], "Tag"
+        lin.append(f"Dialogue: 0,{t(ini)},{t(fin)},{estilo},,0,0,0,,{{\\fad(120,120)}}{pre}{txt.replace('|', chr(92) + 'N')}")
     open(ruta, "w", encoding="utf-8").write(enc + "\n".join(lin) + "\n")
 
 
 def main():
-    if len(sys.argv) < 4:
+    if len(sys.argv) < 3:
         sys.exit(__doc__)
     clip, salida, *crudos = sys.argv[1:]
     cues = []
@@ -49,6 +60,8 @@ def main():
         cues.append((float(a), float(b), txt))
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", clip]).decode().strip())
+    if os.environ.get("CORTAR"):   # recorta el clip (por ejemplo para quitar una tarjeta final vieja)
+        dur = min(dur, float(os.environ["CORTAR"]))
     tiene_audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries",
                                   "stream=codec_type", "-of", "csv=p=0", clip],
                                  capture_output=True).stdout.strip() != b""
@@ -65,7 +78,7 @@ def main():
                    f"afade=t=out:st={total-0.4:.2f}:d=0.4[a]")
         else:
             fc += f"anullsrc=r=44100:cl=stereo,atrim=0:{total}[a]"
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-loop", "1", "-t", str(DUR_CIERRE), "-i", CIERRE,
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-t", f"{dur:.2f}", "-i", clip, "-loop", "1", "-t", str(DUR_CIERRE), "-i", CIERRE,
                "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
                "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
                "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", salida]
