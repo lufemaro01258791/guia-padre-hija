@@ -1,0 +1,39 @@
+# Estrategia única para «Criar a mi hija» (24 dic 2026)
+
+## Lo que dicen los datos
+- Página de ventas, 175 visitas externas desde el 23 dic 00:30 (el registro propio empezó ese día): 82 % ve la primera pantalla, 28 % llega a «Si te pasa esto», 17 % a «Así es una página de la guía», 10 % a los bonos, 6 % a «Cómo la recibes», 3 % a la garantía.
+- Toques muertos (en algo que no responde): 40 sin detalle en 15 visitas más 21 sobre ilustraciones. Lo más tocado fue el chat de frases del inicio: «Ver otra frase» 22 veces en 5 visitas. La gente quiere probar la ayuda antes de decidir.
+- Anuncios de la campaña web (pausada), gasto total $69.293 COP, 498 clics en el enlace, 0 compras. Mejor clic en el enlace: «trenza paso a paso» 7,27 %, «escuchar primero» 6,90 %, «10 minutos tú eliges» 6,47 %, «pelea» 5,66 % (con más volumen y más gasto). «Oferta guía + 5 bonos» tuvo 0 clics.
+- Ángulos con más intención en la página: «pelea» (68 visitas, 5 clics en comprar, 7,4 %) y «trenza» (20 visitas, 3 clics, 15 %).
+- WhatsApp (campaña activa desde el 23 dic 16:50): 5 conversaciones, $7.128 COP, $1.426 por conversación, 25 % de los clics en el enlace se volvieron conversación.
+- Pago: Wompi activo en producción, todos los medios habilitados. 34 personas empezaron a pagar y 0 pagaron: la fuga está después de tocar «pagar».
+
+## Decisión
+Una sola estrategia con dos puertas, el mismo mensaje y los mismos ángulos ganadores:
+1. Anuncio con el dolor concreto que ya funcionó (qué decir cuando se enoja / la trenza) que invita a mirar y preguntar, no a pagar.
+2. Conversación en WhatsApp con preguntas abiertas: entender, conectar con un capítulo, dar prueba (una página por dentro), explicar cómo se paga y se recibe, y solo entonces el enlace de pago.
+3. La página de ventas queda como material de confianza (muestra, garantía, cómo se recibe) que el bot comparte. La campaña web sigue pausada hasta tener la conversación funcionando.
+4. Precio especial de $17.900 solo dentro de la conversación, una vez, para quien duda del precio. Sin urgencia falsa.
+
+## Precio especial
+- Enlace: https://lufemaro01258791.github.io/guia-padre-hija/oferta/pagar.html
+- Función `oferta` (Supabase) crea el pedido con referencia GPO- por $1.790.000 centavos; `cobros` sigue manejando el aviso de Wompi, la entrega y la compra enviada a Meta con el monto real. En gracias.html el valor de Purchase es 17.900 si la referencia empieza por GPO-.
+- Cuentas: bajar de $24.900 a $17.900 es −28,1 %. Para igualar los ingresos hacen falta 39,1 % más ventas. Se usa solo para recuperar a quien dudaba; si se muestra a todos, el precio normal deja de venderse.
+- Un anuncio de recuperación en Meta no es viable hoy: la audiencia personalizada necesita al menos 100 personas y solo 34 empezaron a pagar.
+
+## Textos de anuncio propuestos (sin afirmar nada sobre quien los ve)
+Pendiente de aplicar a los anuncios A (pelea) y C (trenza) con la acción `update_ad_creative`:
+- A. Principal: «Qué decir cuando una hija se enoja y grita “eres el peor papá del mundo”. La guía «Criar a mi hija» trae frases listas para esos momentos, qué hacer en cada etapa (3 a 17 años) y un plan de 30 días. Escríbenos por WhatsApp, cuéntanos qué situación te interesa y te mostramos cómo es por dentro antes de decidir.» Título: «Mira cómo es por dentro».
+- C. Principal: «La trenza de tres, paso a paso, y cómo cuidar el pelo de una hija sin pelear en el intento. Está en la guía «Criar a mi hija»: 68 páginas, 15 capítulos y 5 bonos para imprimir. Escríbenos por WhatsApp y te mostramos una página por dentro, sin compromiso.» Título: «Mira una página de la guía».
+- B, E y O casi no entregan o no dieron conversaciones: candidatos a pausar para concentrar los $20.000 diarios en A y C.
+
+## Saludo de WhatsApp v3 (sin respuestas automáticas)
+Archivo `chatbot/saludo-v3-sin-respuestas.json`. Se aplica a todos los anuncios cuando el agente ya tenga las instrucciones nuevas (bloques 1 a 4). Aplicado solo al anuncio B como prueba (Meta lo aceptó).
+
+## Pasos que dependen del panel de WhatsApp Web
+1. Pegar los 4 bloques de instrucciones nuevos (`chatbot/bloque-1.txt` a `bloque-4.txt`).
+2. Aplicar el saludo v3 a los 5 anuncios.
+3. Decidir si «Otros» pasa a «Responde la IA»: hoy solo responde la IA a quien viene del anuncio; quien escriba desde un botón de la página recibiría solo sugerencias para ti.
+
+## Cómo decidir
+No juzgar el canal antes de 20 a 30 conversaciones con el saludo nuevo. Con $1.426 por conversación hacen falta cerca de 6 % de cierre para no perder dinero ($24.900 menos el costo de conseguir la venta).

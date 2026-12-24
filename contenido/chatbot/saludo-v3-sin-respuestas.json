@@ -1,0 +1,29 @@
+{
+ "type": "VISUAL_EDITOR",
+ "version": 2,
+ "landing_screen_type": "welcome_message",
+ "media_type": "text",
+ "text_format": {
+  "customer_action_type": "ice_breakers",
+  "message": {
+   "ice_breakers": [
+    {
+     "title": "Qué hacer cuando se enoja"
+    },
+    {
+     "title": "Ver cómo es la guía por dentro"
+    },
+    {
+     "title": "Tengo una duda antes de decidir"
+    },
+    {
+     "title": "Quiero comprar la guía"
+    }
+   ],
+   "quick_replies": [],
+   "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. Cuéntame, ¿qué fue lo que te llamó la atención del anuncio? Toca una opción o escríbeme con tus palabras y te ayudo."
+  }
+ },
+ "user_edit": false,
+ "surface": "visual_editor_new"
+}
