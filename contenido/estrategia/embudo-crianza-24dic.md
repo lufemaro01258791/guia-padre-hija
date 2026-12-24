@@ -37,3 +37,12 @@ Archivo `chatbot/saludo-v3-sin-respuestas.json`. Se aplica a todos los anuncios 
 
 ## Cómo decidir
 No juzgar el canal antes de 20 a 30 conversaciones con el saludo nuevo. Con $1.426 por conversación hacen falta cerca de 6 % de cierre para no perder dinero ($24.900 menos el costo de conseguir la venta).
+
+## Estado aplicado (24 dic, 00:55 Bogotá)
+- Instrucciones del agente de WhatsApp: bloques 1, 2 y 4 pegados y guardados desde WhatsApp Web (bloque 3 ya estaba idéntico). Fuente: `contenido/chatbot/bloque-1..4.txt`.
+- Anuncios que quedan activos en la campaña de WhatsApp ($20.000/día, sin cambios de presupuesto): A pelea (120250087532080027) y C trenza (120250087534330027).
+- Textos nuevos aplicados en A y C (mensaje y título de la sección "Anuncios propuestos" de este documento). Creativos nuevos: A 1213266537817777, C 1757054646126654.
+- Saludo v3 (abierto, 4 botones sin respuesta automática) aplicado en A, C y B. Verificado en Meta.
+- Pausados: B aviso (120250087534150027), E tu eliges (120250087534660027), O oferta (120250087534980027). Se reactivan con `enable_ad`.
+- E y O conservan el saludo v2 por si se reactivan.
+- Pendiente de decisión de Luis: ajuste "Otros" de WhatsApp a "Responde la IA" (hoy solo responde la IA a quienes llegan de anuncios).
