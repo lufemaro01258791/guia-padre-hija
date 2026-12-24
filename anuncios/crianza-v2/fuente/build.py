@@ -115,25 +115,32 @@ ol li::marker{{font-weight:700;color:#1b3a7d}}
     return pagina(h, top, bottom, css, cuerpo)
 
 
-def c4(h, top, bottom):  # oferta: portada + qué incluye + precio
+def c4(h, top, bottom):  # oferta: qué incluye + precio (sin portada: la portada lleva el nombre del producto)
     css = f"""
 .lienzo{{background:{NAVY};color:{CREMA}}}
-h1{{font-size:68px;margin-bottom:34px}}
-.fila{{display:flex;align-items:center;gap:44px;width:920px;text-align:left}}
-.portada{{width:430px;flex:none;border-radius:10px;box-shadow:0 24px 54px rgba(0,0,0,.55);transform:rotate(-3deg)}}
-ul{{list-style:none;font-size:35px;font-weight:600;line-height:1.28}}
-li{{padding:11px 0 11px 52px;position:relative}}
-li:before{{content:'';position:absolute;left:0;top:19px;width:30px;height:30px;border-radius:50%;background:{GOLD}}}
-li:after{{content:'';position:absolute;left:10px;top:25px;width:9px;height:17px;border:solid {NAVY};border-width:0 4px 4px 0;transform:rotate(45deg)}}
-.precio{{margin-top:44px;background:{GOLD};color:{NAVY};font-weight:800;font-size:52px;padding:14px 46px;border-radius:60px}}
+h1{{font-size:72px;margin-bottom:14px}}
+.sub{{font-size:34px;color:#ecd48f;margin-bottom:38px}}
+.paquete{{width:920px;background:{CREMA};color:{NAVY};border:6px solid {GOLD};border-radius:22px;padding:26px 36px;text-align:left;box-shadow:0 24px 54px rgba(0,0,0,.5)}}
+.fila{{display:flex;align-items:center;gap:22px;padding:13px 0;border-bottom:2px solid {AZUL};font-size:36px;font-weight:600;line-height:1.15}}
+.fila:last-child{{border-bottom:0}}
+.fila i{{flex:none;font-style:normal;background:{GOLD};color:{NAVY};font-weight:800;font-size:24px;border-radius:30px;padding:8px 18px}}
+.fila.base{{font-family:'Lora',serif;font-size:40px;font-weight:700}}
+.precio{{margin-top:40px;background:{GOLD};color:{NAVY};font-weight:800;font-size:56px;padding:14px 50px;border-radius:60px}}
 .pie{{margin-top:22px;color:#cfd8ee;font-size:30px}}
 """
     cuerpo = """
 <h1>Guía práctica para papás que crían a una hija</h1>
-<div class="fila"><img class="portada" src="crops/p1_portada.png">
-<ul><li>68 páginas, 15 capítulos</li><li>5 bonos para imprimir</li><li>Descarga al instante</li><li>Garantía de 7 días</li></ul></div>
+<div class="sub">68 páginas, 15 capítulos y 5 bonos para imprimir</div>
+<div class="paquete">
+<div class="fila base">La guía en PDF</div>
+<div class="fila"><i>Bono 1</i>Planificador de rutinas</div>
+<div class="fila"><i>Bono 2</i>50 frases para conectar</div>
+<div class="fila"><i>Bono 3</i>45 actividades padre e hija</div>
+<div class="fila"><i>Bono 4</i>Guía de disciplina positiva</div>
+<div class="fila"><i>Bono 5</i>Cuaderno de bienestar del padre</div>
+</div>
 <div class="precio">$24.900 COP</div>
-<div class="pie">Pago con Wompi · escríbenos por WhatsApp</div>"""
+<div class="pie">Descarga al instante · Garantía de 7 días</div>"""
     return pagina(h, top, bottom, css, cuerpo)
 
 
@@ -154,7 +161,28 @@ def c5(h, top, bottom):  # regla de los 10 minutos (pág. 54): solo tipografía
     return pagina(h, top, bottom, css, cuerpo)
 
 
-CONCEPTOS = {"frases": c1, "nevera": c2, "trenza": c3, "oferta": c4, "diezminutos": c5}
+def c6(h, top, bottom):  # tarjeta final de los videos (se pega al final del clip)
+    css = f"""
+.lienzo{{background:{NAVY};color:{CREMA}}}
+h1{{font-size:96px;margin-bottom:16px}}
+.sub{{font-size:40px;color:#ecd48f;margin-bottom:56px;font-weight:500}}
+ul{{list-style:none;font-size:46px;font-weight:600;line-height:1.3;text-align:left;margin-bottom:56px}}
+li{{padding:9px 0 9px 66px;position:relative}}
+li:before{{content:'';position:absolute;left:0;top:17px;width:40px;height:40px;border-radius:50%;background:{GOLD}}}
+li:after{{content:'';position:absolute;left:13px;top:23px;width:12px;height:22px;border:solid {NAVY};border-width:0 5px 5px 0;transform:rotate(45deg)}}
+.precio{{background:{GOLD};color:{NAVY};font-weight:800;font-size:70px;padding:18px 62px;border-radius:80px;margin-bottom:34px}}
+.pie{{color:#e6ecfa;font-size:42px;font-weight:600}}
+"""
+    cuerpo = """
+<h1>Criar a mi hija</h1>
+<div class="sub">Guía práctica para papás que crían a una hija</div>
+<ul><li>68 páginas + 5 bonos</li><li>Descarga al instante</li><li>Garantía de 7 días</li></ul>
+<div class="precio">$24.900 COP</div>
+<div class="pie">Escríbenos por WhatsApp</div>"""
+    return pagina(h, top, bottom, css, cuerpo)
+
+
+CONCEPTOS = {"frases": c1, "nevera": c2, "trenza": c3, "oferta": c4, "diezminutos": c5, "cierre": c6}
 
 
 def main():
