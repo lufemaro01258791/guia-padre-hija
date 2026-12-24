@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tarjeta · Esencia de Hoy</title>
+<style>
+@font-face{font-family:'Poppins';font-weight:700;src:url(../../../fonts/poppins-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;src:url(../../../fonts/poppins-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:400;src:url(../../../fonts/lora-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:700;src:url(../../../fonts/lora-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Lora';font-weight:500;font-style:italic;src:url(../../../fonts/lora-latin-500-italic.woff2) format('woff2')}
+:root{--u:1px;--navy:#12295b;--gold:#c99a1b;--crema:#fbf8f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--navy);cursor:none}
+body{font-family:'Lora',serif;color:#fff;-webkit-font-smoothing:antialiased}
+.card{position:absolute;left:0;top:0;width:calc(var(--u)*980);height:calc(var(--u)*599);display:flex;background:var(--navy)}
+.l{flex:0 0 calc(var(--u)*336);padding:calc(var(--u)*44) calc(var(--u)*26) calc(var(--u)*30) calc(var(--u)*38);display:flex;flex-direction:column}
+.l h1{font-family:'Lora',serif;font-weight:700;font-size:calc(var(--u)*39);line-height:1.13}
+.l .sub{font-family:'Lora',serif;font-weight:400;font-size:calc(var(--u)*19);line-height:1.3;color:#f3dfa6;margin-top:calc(var(--u)*16)}
+.l .pie{margin-top:auto;font-family:'Poppins',sans-serif;font-weight:700;font-size:calc(var(--u)*17);line-height:1.3;color:#d7defa}
+.l .marca{font-family:'Lora',serif;font-style:italic;font-weight:500;font-size:calc(var(--u)*19);color:#e8dcc2;margin-top:calc(var(--u)*14)}
+.r{flex:1;padding:calc(var(--u)*26) calc(var(--u)*30) calc(var(--u)*26) calc(var(--u)*4);display:flex}
+.panel{flex:1;background:var(--crema);color:var(--navy);border:calc(var(--u)*4) solid var(--gold);border-radius:calc(var(--u)*26);padding:calc(var(--u)*6) calc(var(--u)*26);display:flex;flex-direction:column;justify-content:space-around}
+.row{display:flex;align-items:center;gap:calc(var(--u)*18);padding:calc(var(--u)*8) 0;border-bottom:calc(var(--u)*2) solid #e6e9f4;flex:1}
+.row:last-child{border-bottom:0}
+.row b{font-family:'Poppins',sans-serif;font-weight:700;display:block;line-height:1.15}
+.row span{font-family:'Lora',serif;font-weight:400;display:block;color:#3d4f7c;line-height:1.25}
+.num{font-family:'Lora',serif;font-weight:700;color:var(--gold);text-align:right}
+.pill{font-family:'Poppins',sans-serif;font-weight:700;background:var(--gold);color:var(--navy);border-radius:999px;white-space:nowrap}
+.dot{flex:0 0 calc(var(--u)*46);height:calc(var(--u)*46);border-radius:50%;background:var(--gold);color:var(--navy);font-family:'Poppins',sans-serif;font-weight:700;font-size:calc(var(--u)*25);display:flex;align-items:center;justify-content:center}
+/* tipos */
+.t-num .num{flex:0 0 calc(var(--u)*118);font-size:calc(var(--u)*64);line-height:1}
+.t-num b{font-size:calc(var(--u)*26)} .t-num span{font-size:calc(var(--u)*19);margin-top:calc(var(--u)*3)}
+.t-steps b{font-size:calc(var(--u)*24)} .t-steps span{font-size:calc(var(--u)*18);margin-top:calc(var(--u)*3)}
+.t-map .row b{font-size:calc(var(--u)*23);flex:1} .t-map .pill{font-size:calc(var(--u)*20);padding:calc(var(--u)*4) calc(var(--u)*16)}
+.t-bon .row b{font-size:calc(var(--u)*24);flex:1} .t-bon .pill{font-size:calc(var(--u)*17);padding:calc(var(--u)*4) calc(var(--u)*13)} .t-bon .pg{font-family:'Poppins',sans-serif;font-weight:700;font-size:calc(var(--u)*20);color:#6a5310}
+.precio{display:block;text-align:center;background:var(--gold);color:var(--navy);border-radius:999px;font-family:'Poppins',sans-serif;font-weight:800;font-size:calc(var(--u)*64);line-height:1;padding:calc(var(--u)*14) 0 calc(var(--u)*16);margin:calc(var(--u)*14) 0 calc(var(--u)*4)}
+.precio small{font-size:calc(var(--u)*26);margin-left:calc(var(--u)*8)}
+.nota{font-family:'Poppins',sans-serif;font-weight:700;text-align:center;font-size:calc(var(--u)*17);color:#3d4f7c;padding-bottom:calc(var(--u)*4)}
+.t-chk .row b{font-size:calc(var(--u)*21)}
+.chk{flex:0 0 calc(var(--u)*30);height:calc(var(--u)*30)}
+.pagina{flex:1;display:flex;align-items:center;justify-content:center}
+.pagina div{height:100%;aspect-ratio:583/770;border:calc(var(--u)*4) solid var(--gold);border-radius:calc(var(--u)*12);overflow:hidden;background:#fff;box-shadow:0 calc(var(--u)*14) calc(var(--u)*30) rgba(0,0,0,.4)}
+.pagina img{width:100%;height:100%;display:block;object-fit:cover;object-position:top}
+</style></head>
+<body><div class="card" id="card"></div>
+<script>
+(function(){
+  var C={
+  1:{t:'num',h:'Qué trae la guía «Criar a mi hija»',s:'Para papás que crían a una hija',pie:'Descarga al instante · Garantía de 7 días',
+     rows:[['68','páginas · 15 capítulos','Frases listas y qué hacer en cada etapa'],['5','bonos para imprimir','39 páginas para llenar a mano'],['30','días de plan','Un paso pequeño por día'],['107','páginas en total','Un solo pago de $24.900 COP']]},
+  2:{t:'steps',h:'Cómo pagas y recibes la guía',s:'Todo desde el celular, en pesos colombianos',pie:'Pago único · Sin suscripción · Descarga al instante',
+     rows:[['Toca el botón de pago','Te lleva a Wompi, la pasarela de Bancolombia.'],['Paga en Wompi','Con los medios que veas disponibles. Dice «Pago a ESENCIA DE HOY»: es nuestra tienda.'],['Toca «Volver al comercio»','Cuando salga «Pago aprobado».'],['Descarga todo','La guía y los 5 bonos, con un botón.']]},
+  3:{t:'steps',h:'Garantía de 7 días',s:'Si no es lo que esperabas, te devolvemos tu dinero.',pie:'Escribes por WhatsApp y una persona te ayuda',
+     rows:[['Escríbenos por este WhatsApp','Dentro de los 7 días de tu compra.'],['Cuéntanos qué pasó','Nos ayuda a mejorar la guía.'],['Una persona te ayuda','Con la devolución, con tu comprobante de Wompi.']]},
+  4:{t:'map',h:'¿Por dónde empiezo?',s:'Abre la página que necesites',pie:'La guía tiene 68 páginas y 15 capítulos',
+     rows:[['Se cierra y dice «no quiero hablar»','p. 11'],['Mañanas y noches sin pelea','p. 15'],['Peinado, higiene y ropa','p. 24'],['Poner límites sin gritar','p. 45'],['10 minutos al día sin pantallas','p. 53'],['Tu red de apoyo y tu cuidado','p. 59']]},
+  5:{t:'bon',h:'5 bonos para imprimir',s:'39 páginas para llenar a mano',pie:'Vienen incluidos en el mismo pago',
+     rows:[['Bono 1','Planificador de rutinas','9 p.'],['Bono 2','50 frases para conectar','7 p.'],['Bono 3','45 actividades padre e hija','7 p.'],['Bono 4','Guía de disciplina positiva','8 p.'],['Bono 5','Cuaderno de bienestar del padre','8 p.']]},
+  6:{t:'precio',h:'Precio especial por WhatsApp',s:'Para quien el precio normal le queda difícil',pie:'Pago único · Descarga al instante',
+     rows:['La misma guía: 68 páginas y 15 capítulos','Los mismos 5 bonos para imprimir','La misma garantía de 7 días']},
+  7:{t:'steps',h:'¿Ya pagaste y no puedes descargar?',s:'Tu compra no se pierde. Prueba así:',pie:'Si sigue sin abrir, escríbenos con tu comprobante',
+     rows:[['Ábrelo en el navegador','Desde Facebook o Instagram: toca ⋮ y «Abrir en el navegador».'],['Toca «Descargar todo»','Baja un ZIP con la guía y los 5 bonos.'],['Abre el ZIP','Archivos, Descargas, toca el .zip. En Android, Extraer.'],['¿Cerraste la página?','Pega el número de tu comprobante de Wompi en «Recuperar mi descarga».']]},
+  8:{t:'pagina',h:'Así es una página por dentro',s:'Página 14 de la guía: frases que puedes usar hoy',pie:'La guía completa tiene 68 páginas'}
+  };
+  var q=new URLSearchParams(location.search), n=q.get('c')||'1', d=C[n]||C[1];
+  function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  var rows='';
+  if(d.t==='num') rows=d.rows.map(function(r){return '<div class="row"><div class="num">'+esc(r[0])+'</div><div><b>'+esc(r[1])+'</b><span>'+esc(r[2])+'</span></div></div>';}).join('');
+  if(d.t==='steps') rows=d.rows.map(function(r,i){return '<div class="row"><div class="dot">'+(i+1)+'</div><div><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div></div>';}).join('');
+  if(d.t==='map') rows=d.rows.map(function(r){return '<div class="row"><b>'+esc(r[0])+'</b><i class="pill" style="font-style:normal">'+esc(r[1])+'</i></div>';}).join('');
+  if(d.t==='bon') rows=d.rows.map(function(r){return '<div class="row"><i class="pill" style="font-style:normal">'+esc(r[0])+'</i><b>'+esc(r[1])+'</b><span class="pg">'+esc(r[2])+'</span></div>';}).join('');
+  var chk='<svg class="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#c99a1b"/><path d="M6.5 12.5l4 4 7-8" fill="none" stroke="#12295b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var right;
+  if(d.t==='precio') right='<div class="panel t-chk"><span class="precio">$17.900<small>COP</small></span><div class="nota">Pago único · El precio normal es $24.900</div>'+d.rows.map(function(r){return '<div class="row">'+chk+'<b>'+esc(r)+'</b></div>';}).join('')+'</div>';
+  else if(d.t==='pagina') right='<div class="pagina"><div><img src="../../../img/crianza-pag-conexion.jpg" alt="Página 14 de la guía"></div></div>';
+  else right='<div class="panel t-'+d.t+'">'+rows+'</div>';
+  document.getElementById('card').innerHTML='<div class="l"><h1>'+esc(d.h)+'</h1><p class="sub">'+esc(d.s)+'</p><p class="pie">'+esc(d.pie)+'</p><p class="marca">Esencia de Hoy</p></div><div class="r">'+right+'</div>';
+  function fit(){
+    var u=Math.min(innerWidth/980, innerHeight/599);
+    document.documentElement.style.setProperty('--u',u+'px');
+    var c=document.getElementById('card');
+    c.style.left=((innerWidth-980*u)/2)+'px'; c.style.top=((innerHeight-599*u)/2)+'px';
+  }
+  fit(); addEventListener('resize',fit);
+  document.fonts&&document.fonts.ready.then(function(){document.title='listo '+n;});
+})();
+</script></body></html>
