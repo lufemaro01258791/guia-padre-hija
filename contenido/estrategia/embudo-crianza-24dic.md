@@ -61,3 +61,11 @@ Se probó el agente desde el chat "Meta Business Agent" de WhatsApp Web, pidién
 - Opciones que ofrece hoy la cuenta con destino WhatsApp (Ventas): conversiones en el sitio web, conversaciones, clics en el enlace, alcance e impresiones. No aparece «optimizar por compras en el chat» ni «por clientes potenciales»: Meta lo muestra solo a cuentas elegibles.
 - Decisión: seguir con conversaciones hasta tener las primeras ventas. Optimizar por Compra en el sitio exige unas 50 compras por semana para que Meta aprenda, y hoy hay 0. Cuando haya ventas, probar un conjunto nuevo (Ventas, destino WhatsApp, conversiones en el sitio, evento Compra) con presupuesto que confirme Luis.
 - No se aplicó la recomendación de Meta de subir el presupuesto a $102.585.
+
+## Datos de WhatsApp para Meta: origen "Mensajes" y listas (24 dic, 02:00)
+- Origen de datos nuevo (Administrador de eventos, Conectar datos > Mensajes): "Esencia de Hoy | Chats WhatsApp", ID 1005245549009401, ligado a la página Esencia de Hoy (1309500362252311). No se fusionó con el origen del pixel 2602798103507347 (fusionar no se puede deshacer). Estado: sin actividad todavía (normal, tarda hasta 30 minutos y depende de listas aplicadas).
+- WhatsApp Business > Ajustes > Actividad del cliente: "Permitir que Meta reciba información sobre eventos" ya estaba activado. No comparte contenido de mensajes ni nombres, correos o teléfonos de clientes.
+- Listas (antes etiquetas): existe "Pagado" (1 chat). "Listas creadas automáticamente" está activado y aplica "Nuevo pedido" y "Cliente potencial" (lead).
+- Cómo distingue Meta al que compra del que solo pregunta: por la lista del chat. Cliente potencial = interesado. Pagado = compró. La venta se cierra en Wompi, fuera del chat, así que "Pagado" lo pone una persona en el chat del comprador.
+- Reglas de Meta (fuente: ayuda de WhatsApp Business/Meta): marcar cada chat dentro de 7 días del clic en el anuncio; la optimización por lead o compra aparece cuando hay 10 o más eventos en 30 días; solo listas predefinidas cuentan (no personalizadas).
+- Campaña actual (optimiza por conversaciones, $20.000/día) no se cambia. Cuando haya 10 eventos, se crea campaña nueva (Clientes potenciales o Ventas/Interacción con configuración manual, destino WhatsApp), solo con confirmación de Luis del monto y la cuenta 1543898690021900.
