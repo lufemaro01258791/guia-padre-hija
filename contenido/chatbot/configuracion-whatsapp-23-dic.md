@@ -22,3 +22,10 @@ Lo que quedó puesto desde WhatsApp Web (cuenta Esencia de hoy). Sirve para rest
 - descarga: pedir nombre, guía y comprobante para recuperar la descarga.
 - garantia: garantía de 7 días y cómo pedirla.
 - gracias: ya existía.
+
+## Actualización 24 dic: imágenes del agente (Conocimientos → Información del producto)
+Cada entrada lleva su imagen (tarjeta horizontal) y en «Detalles» cuándo compartirla. Las tarjetas viven en `anuncios/crianza-v2/bot/` (JPG 1080x1350 `BOT_01..08` y la versión viva `tarjeta.html?c=N`, que se usa para subirlas desde el navegador).
+- Guía «Criar a mi hija» ($24.900 COP, antes decía $14.900): Qué trae (BOT_01), Por dónde empiezo (BOT_04), Los 5 bonos (BOT_05), Página por dentro (BOT_08).
+- Cómo pagar y recibir la guía (BOT_02), Garantía de 7 días (BOT_03), Ayuda para descargar (BOT_07).
+- Precio especial: solo si dicen que está cara (BOT_06, $17.900, una sola vez, regla 5).
+Bloque 6 de instrucciones (`bloque-6.txt`): primeras respuestas de los botones nuevos del saludo («¿Qué incluye la guía?», «¿Cómo pago y la recibo?», «Tengo una duda») y reglas para compartir imágenes (una por mensaje, sin repetir, siempre con una sola pregunta).
