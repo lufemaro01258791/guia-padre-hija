@@ -69,3 +69,27 @@ Se probó el agente desde el chat "Meta Business Agent" de WhatsApp Web, pidién
 - Cómo distingue Meta al que compra del que solo pregunta: por la lista del chat. Cliente potencial = interesado. Pagado = compró. La venta se cierra en Wompi, fuera del chat, así que "Pagado" lo pone una persona en el chat del comprador.
 - Reglas de Meta (fuente: ayuda de WhatsApp Business/Meta): marcar cada chat dentro de 7 días del clic en el anuncio; la optimización por lead o compra aparece cuando hay 10 o más eventos en 30 días; solo listas predefinidas cuentan (no personalizadas).
 - Campaña actual (optimiza por conversaciones, $20.000/día) no se cambia. Cuando haya 10 eventos, se crea campaña nueva (Clientes potenciales o Ventas/Interacción con configuración manual, destino WhatsApp), solo con confirmación de Luis del monto y la cuenta 1543898690021900.
+
+## Campaña nueva de WhatsApp «V2 AMPLIO» (24 dic) — armada y PAUSADA
+**Por qué se rehízo.** La campaña vieja (120250087527130027) quedó pausada por decisión de Luis. En 30 días las campañas de WhatsApp de la cuenta dieron 42 conversaciones con $61.513 gastados ($1.465 por conversación). La de crianza dio 5 conversaciones con $8.781 ($1.756 cada una) y solo 1.149 impresiones: muestra muy chica para juzgar ángulos. Además su conjunto era restrictivo (solo hombres de 25 a 55, solo Stories y Reels, Advantage+ apagado). Las campañas dirigidas a mujeres de 25 o más salieron más baratas por conversación ($1.055 a $1.084).
+
+**Estructura (todo en pausa, cuenta 1543898690021900, página 1309500362252311, WhatsApp +57 311 7082179).**
+- Campaña `CRIANZA | WHATSAPP | COLOMBIA | DIC 24 | V2 AMPLIO` (id 120250092278860027), objetivo Clientes potenciales (así, cuando haya 10 clientes potenciales en 30 días, se cambia la optimización sin rehacer la campaña).
+- Un solo conjunto `CO | Amplio | Advantage+ | Conversaciones WhatsApp` (id 120250092279240027): destino WhatsApp, optimiza por conversaciones, Colombia, edad sugerida 25 a 55 (Meta puede ampliar hasta 65), todos los géneros, Advantage+ audiencia y ubicaciones automáticas, presupuesto $15.000 al día. Excluye compradores: audiencia `Compradores guía crianza 180d (pixel Esencia)` (id 120250092278800027, evento Compra del píxel 2602798103507347).
+- 5 anuncios (imagen 4x5, uno por concepto, para dar diversidad a Andromeda): F1 frases (120250092282290027), F2 nevera (120250092282770027), F3 trenza (120250092283550027), F4 oferta (120250092284070027), F5 10 minutos (120250092284490027). Todos con el botón «Enviar mensaje de WhatsApp».
+- Creativos: `anuncios/crianza-v2/` (versiones 4x5 y 9x16 de los 5; el generador es `fuente/build.py`). Ya no son estilo Pixar: usan texto real de la guía y su paleta (azul marino, dorado, crema). Nada de testimonios, escasez ni precios tachados; el texto de los anuncios no habla de quien lo ve.
+  - F1 frases: tabla «En lugar de… / Prueba con…» (pág. 13). F2 nevera: 5 de las 10 frases de la tarjeta (pág. 65). F3 trenza: claves del pelo y trenza de tres (cap. 6, pág. 26). F4 oferta: portada, 68 páginas, 15 capítulos, 5 bonos, descarga al instante, garantía de 7 días, $24.900. F5: regla de los 10 minutos (cap. 12, pág. 54).
+- Saludo v4 (`chatbot/saludo-v4/*.json`): cada anuncio abre diciendo de qué parte de la guía venía (mensaje igual a anuncio), recuerda PDF + descarga al instante + garantía de 7 días y ofrece cuatro botones de acción: «Quiero comprar la guía», «¿Qué incluye la guía?», «¿Cómo pago y la recibo?», «Tengo una duda». Sin respuestas automáticas: contesta el agente.
+
+**Presupuesto (calculado con código; neto por venta de $24.900 = $23.282 tras la comisión de Wompi, 2,65 % + $700 + IVA).**
+Punto de equilibrio por semana = gasto semanal ÷ $23.282. Conversión mínima = ventas de equilibrio ÷ conversaciones.
+| Al día | Gasto semanal | Ventas de equilibrio | Conversaciones/semana a $1.756 | Conversión mínima |
+|---|---|---|---|---|
+| $15.000 | $105.000 | 4,5 | 59,8 | 7,5 % |
+| $20.000 | $140.000 | 6,0 | 79,7 | 7,5 % |
+| $30.000 | $210.000 | 9,0 | 119,6 | 7,5 % |
+La conversión mínima es la misma en los tres, porque el costo por conversación no cambia. Lo que cambia es cuánto se arriesga mientras se aprende. Meta pide unos 50 eventos por semana para salir del aprendizaje: a $1.756 por conversación eso se logra con $12.543 al día (con $2.500, $17.857). Decisión recomendada: $15.000 al día, el mínimo que llega a los 50 eventos con holgura. Más presupuesto no enseña más rápido, solo arriesga más. Si hay ventas, subir máximo 20 % cada vez.
+
+**Cómo leerla.** Primeros 7 días o 60 conversaciones, lo que pase primero. No juzgar un anuncio antes de gastar lo que vale una venta ($23.282). Para que Meta aprenda quién compra, marcar en WhatsApp Business los chats con las listas «Cliente potencial» y «Pagado» dentro de los 7 días del clic. Con 10 clientes potenciales en 30 días, cambiar a optimizar por clientes potenciales.
+
+**Estado:** campaña, conjunto y 5 anuncios apagados. Para encender se necesita la confirmación de Luis de monto ($15.000 al día) y cuenta 1543898690021900.

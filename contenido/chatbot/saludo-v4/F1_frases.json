@@ -1,0 +1,29 @@
+{
+ "type": "VISUAL_EDITOR",
+ "version": 2,
+ "landing_screen_type": "welcome_message",
+ "media_type": "text",
+ "text_format": {
+  "customer_action_type": "ice_breakers",
+  "message": {
+   "ice_breakers": [
+    {
+     "title": "Quiero comprar la guía"
+    },
+    {
+     "title": "¿Qué incluye la guía?"
+    },
+    {
+     "title": "¿Cómo pago y la recibo?"
+    },
+    {
+     "title": "Tengo una duda"
+    }
+   ],
+   "quick_replies": [],
+   "text": "¡Hola! 👋 Gracias por escribir a Esencia de Hoy. Esa tabla de frases está en la página 13 de la guía. Es un PDF con descarga al instante y garantía de 7 días. ¿Qué quieres saber? Toca una opción o escríbeme con tus palabras."
+  }
+ },
+ "user_edit": false,
+ "surface": "visual_editor_new"
+}

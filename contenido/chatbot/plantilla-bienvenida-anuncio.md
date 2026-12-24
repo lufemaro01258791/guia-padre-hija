@@ -1,5 +1,7 @@
 # Plantilla de bienvenida del anuncio de WhatsApp (guía «Criar a mi hija»)
 
+> **Versión 4 (24 dic 2026, campaña V2 AMPLIO):** una plantilla por anuncio en `saludo-v4/*.json` con botones de acción (comprar, qué incluye, cómo pago y recibo, duda). Esta versión 2 queda como referencia de la campaña pausada «DIC 23».
+
 **Versión 2, aplicada el 24 dic 2026** a los 5 anuncios de la campaña «CRIANZA | WHATSAPP | COLOMBIA | DIC 23» (id 120250087527130027).
 Motivo del cambio: la versión 1 abría con el precio, un enlace y «¿La quieres comprar o te cuento qué incluye?», que sonaba a que la persona ya venía decidida a pagar. En 5 conversaciones nadie interactuó con el bot. La versión 2 abre con una pregunta suave, sin precio ni enlace.
 La versión 1 quedó respaldada en `respaldo/saludo-anuncios-23dic.json` (se puede restaurar con la acción `set_page_welcome_message` de Windsor).
