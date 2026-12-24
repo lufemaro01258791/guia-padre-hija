@@ -46,3 +46,10 @@ No juzgar el canal antes de 20 a 30 conversaciones con el saludo nuevo. Con $1.4
 - Pausados: B aviso (120250087534150027), E tu eliges (120250087534660027), O oferta (120250087534980027). Se reactivan con `enable_ad`.
 - E y O conservan el saludo v2 por si se reactivan.
 - Pendiente de decisión de Luis: ajuste "Otros" de WhatsApp a "Responde la IA" (hoy solo responde la IA a quienes llegan de anuncios).
+
+## Entrenamiento del agente con simulaciones (24 dic, 01:15 Bogotá)
+Se probó el agente desde el chat "Meta Business Agent" de WhatsApp Web, pidiéndole simular al cliente "sin guardar nada y usando solo lo guardado ahora". Es la misma IA y las mismas instrucciones, pero no es un chat real de cliente: la prueba real son las primeras conversaciones.
+- Bloque 5 nuevo (`chatbot/bloque-5.txt`, guardado en WhatsApp, 5.103 caracteres de 10.000): reglas de oro 1 a 16 y primeras respuestas por botón.
+- Fallas halladas y corregidas: respuesta larga con consejos inventados y dos enlaces con precio en el primer mensaje (reglas 1 a 5); nombre viejo "siendo padre soltero" (regla 8); "muchos papás me cuentan" inventado (regla 9); enlace de pago a quien pidió ver la guía (regla 10); precio sin explicar cómo se paga (regla 12); promesa de "dejarla guardada" (regla 15); otros países y otros productos pasan a una persona (reglas 13 y 14).
+- Resultado de la segunda vuelta (pasan): botón «Qué hacer cuando se enoja», hija de 14 años que grita, «muéstrame» (solo enlace #muestra, sin precio), «cuánto vale y cómo se paga» (precio, pasos de Wompi y garantía, sin enlace hasta que diga que sí), «está muy cara» (precio especial $17.900 una sola vez), «quiero comprar» (un enlace de pago), ya pagué y no puedo descargar (enlace gracias.html y número de transacción), desde México (pasa a una persona), velas artesanales (pasa a una persona), «¿sirve para mamás?» (honesto: enfoque papá-hija, ofrece una página de muestra).
+- Detalle menor sin corregir: ante «lo voy a pensar» termina con «¿Quieres que lo dejemos así para que lo revises con calma?». No promete guardar nada. Se revisa con conversaciones reales.

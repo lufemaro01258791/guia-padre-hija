@@ -2,7 +2,7 @@
 
 Reemplazan todas las instrucciones anteriores (MR Soluciones, velas, Hotmart).
 En WhatsApp Business: Herramientas para la empresa → Meta Business Agent → Instrucciones.
-Son 4 bloques; cada uno se pega como una instrucción aparte. Se dejan activas las reglas de fábrica
+Son 5 bloques; cada uno se pega como una instrucción aparte. El bloque 5 (`contenido/chatbot/bloque-5.txt`, reglas de oro y primeras respuestas) tiene prioridad sobre los demás y está guardado en WhatsApp desde el 24 dic 2026. Se dejan activas las reglas de fábrica
 ("Usar emojis cuando sea apropiado", "Compartir precios cuando sea apropiado", "No enviar mensajes de seguimiento").
 
 Última revisión: 23 dic 2026 (tienda con 4 guías a la venta, Calma Mental próximamente; guía de crianza con dos caminos: pagar directo en Wompi con pagar.html o ver la página de ventas; contactos que llegan desde el anuncio de WhatsApp). Si cambias un precio o un enlace, cambia también los bloques 1 y 2.
