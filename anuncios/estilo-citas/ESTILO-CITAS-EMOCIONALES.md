@@ -1,15 +1,38 @@
 # Estilo «cita emocional» (referencias de Luis, 24 dic 2026)
 
-Luis compartió 5 imágenes de Facebook que están funcionando muy bien y pidió usarlas como guía para todas las imágenes futuras (anuncios, orgánico, Flow o donde se generen).
-Las imágenes originales (las 5) **no se guardan en este repositorio**: son de otros creadores (una lleva crédito de fotógrafa) y el repositorio es público. Aquí queda la descripción y la receta.
+Luis compartió 10 imágenes (5 el 24 dic a las 6:25 p. m. y 5 más a las 8:28 p. m.) de Facebook que están funcionando muy bien y pidió usarlas como guía para todas las imágenes futuras (anuncios, orgánico, Flow o donde se generen).
+Las imágenes originales (las 10) **no se guardan en este repositorio**: son de otros creadores (una lleva crédito de fotógrafa) y el repositorio es público. Aquí queda la descripción y la receta.
 
-## Las 5 referencias
+## Las 10 referencias
 1. **«SANARSINCULPA»**: foto en blanco y negro de un anciano con bastón, de espalda. Texto blanco centrado en Poppins ligera con la frase clave en negrita. Marca pequeña arriba. Frase provocadora que contradice algo que se da por hecho.
 2. **«Pensamientos sin Filtro»**: puerta de metal naranja con luz de atardecer. Frase entre comillas en letra manuscrita crema, con palabras clave en MAYÚSCULAS. Firma pequeña abajo a la derecha y objetos que cuentan una historia (llave, ticket, manguera).
 3. **«Haría lo que fuera por mi hijo… Entonces ve a terapia»**: foto cálida de una madre abrazando a su hija mirando el atardecer. Titular blanco con contorno negro grueso, palabra clave en amarillo y remate emocional con corazones. Alto contraste, estilo meme emocional.
 4. **«No les falta nada…»**: foto dorada de atardecer con niños de espaldas, oso de peluche, balón y carro de madera. Título manuscrito sobre trazo de pincel crema, pregunta como subtítulo y una nota de cuaderno con lista de verificación («¿Qué necesita realmente un hijo?»).
 
 5. **«Mentalidad de Acero»** (24 dic, 5,5 mil reacciones y 1,2 mil compartidos): papel crema texturado con acuarela sepia. Un papá de espalda carga a un niño dormido hacia una casa con la luz encendida, con una camioneta al lado. Titular en serif negro grueso («Un día dejarás de cargarlo.») y la frase de apoyo en cursiva más clara («Disfrútalo mientras todavía pesa poco.»). Firma pequeña abajo. Emoción: el tiempo que pasa. Es la que más se comparte y la más cercana a nuestro público.
+
+6. **«Manos en la Tierra»**: foto de una casita al atardecer, texto marrón sobre cielo durazno en serif normal y una pregunta hipotética («Si te regalaran esto, pero tuvieras que vivir sin…, ¿aceptarías?»). Firma en cursiva abajo. Gana comentarios porque obliga a elegir.
+7. **Graffiti verde sobre pared descascarada**: frase corta que le da la vuelta a un consejo típico («Cuando te vaya bien, también échate la culpa») y una bicicleta recostada. Tipografía de aerosol con gotas. Es provocadora y se comparte.
+8. **«Domina tu mente»**: foto en blanco y negro de un joven de espaldas en una calle mojada. Titular en serif de mayúsculas, con una palabra en amarillo, una línea con cruz y un texto de apoyo en primera persona. Firma abajo.
+9. **«La niña Samudio»**: fondo negro, una mano mueve una pieza de ajedrez. Fuente delgada geométrica blanca y una línea roja fina. Fórmula «La mentira gana partidas… pero la verdad gana el juego».
+10. **«Estoicismo»** (66,2 mil reacciones): cita entre comillas en serif blanco sobre negro, con atribución («— Séneca») y un grabado antiguo en sepia. Las citas atribuidas solo se usan si son reales y verificadas.
+
+## Fórmulas de frase que se repiten
+- **Pregunta hipotética con elección** («Si pudieras darle una cosa…, ¿X o Y?»). Genera comentarios.
+- **«X gana el momento… pero Y gana la relación»**. Contraste de dos verbos.
+- **Consejo al revés** («Cuando te vaya bien, también…»). Da curiosidad.
+- **Voz en primera persona** de quien trabaja duro por alguien («No me asusta madrugar; me asusta…»).
+- **Cita atribuida** solo si es real.
+- Regla de oro: la frase se entiende sin la foto, tiene como máximo 20 palabras y deja una emoción o una pregunta.
+
+## Cómo se aplicaron a crianza (piezas Y01 a Y05, 25 a 29 dic, 9 p. m.)
+- **Y01** pregunta: «Si solo pudieras darle una cosa a una hija… ¿un juguete o diez minutos sin pantallas?» (capítulo 12).
+- **Y02** contraste: «Gritar gana el momento… pero escuchar gana la confianza.» (capítulo 3).
+- **Y04** primera persona en blanco y negro con amarillo: «No me asusta madrugar. Me asusta perderme su infancia.» (capítulo 14).
+- **Y05** cita sobre sepia: «De la infancia no se recuerda cada regalo. Se recuerda cómo la hicieron sentir.» (capítulos 4 y 6).
+- **Y03** mayúsculas con amarillo: «Cuando una hija se encierra, la puerta abierta vale más que tener la razón.» (capítulo 3).
+- Generador: `build_refs2.py` (HTML a Chrome a JPEG). Salida en `contenido/media/Y0N/` (post 1080x1350 y story 1080x1920).
+- Para otro producto (postres, kit Excel): mismas fórmulas con su propio dolor y su propia escena; la frase debe salir del contenido real del producto.
 
 ## La receta (lo que tienen en común)
 - Una frase gancho grande que cuestiona algo que la gente da por hecho, o una pregunta que hace pensar.
