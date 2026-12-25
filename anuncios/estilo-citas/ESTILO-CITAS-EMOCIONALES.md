@@ -49,8 +49,8 @@ Las imágenes originales (las 12) **no se guardan en este repositorio**: son de 
 ## Cómo usar las referencias
 Son para analizar y decidir cómo hacer un creativo cuando toque generarlo. No se genera una pieza por cada referencia nueva. Antes de generar: elegir producto del momento, dolor, fórmula de frase, composición y paleta, y que la frase salga del contenido real del producto.
 
-## Ideas guardadas (sin generar)
-- Primera persona de un papá con ilustración de acuarela de una leona y su cachorra: «Volvería a elegir ser su papá, una y otra vez.» Pendiente: ilustración (Flow) y revisar que no copie la composición de la referencia.
+## Ideas guardadas
+- **Y06 (hecha, 25 dic 6 a. m.)**: «Volvería a elegir ser su papá, una y otra vez. En cada vida.» con la escena de la trenza en efecto de pintura sobre papel crema (generador `build_acuarela.py`). La versión con leona y cachorra en acuarela real queda pendiente: necesita una ilustración de Flow, y debe ser una composición propia, no la de la referencia.
 - Grabado sepia con franja negra para una cita real y verificada sobre crianza (pendiente de encontrar la fuente).
 
 ## La receta (lo que tienen en común)
