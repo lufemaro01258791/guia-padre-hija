@@ -1,9 +1,9 @@
 # Estilo «cita emocional» (referencias de Luis, 24 dic 2026)
 
-Luis compartió 10 imágenes (5 el 24 dic a las 6:25 p. m. y 5 más a las 8:28 p. m.) de Facebook que están funcionando muy bien y pidió usarlas como guía para todas las imágenes futuras (anuncios, orgánico, Flow o donde se generen).
-Las imágenes originales (las 10) **no se guardan en este repositorio**: son de otros creadores (una lleva crédito de fotógrafa) y el repositorio es público. Aquí queda la descripción y la receta.
+Luis compartió 12 imágenes (5 el 24 dic a las 6:25 p. m., 5 más a las 8:28 p. m. y 2 a las 9:21 p. m.) de Facebook que están funcionando muy bien y pidió usarlas como guía para todas las imágenes futuras (anuncios, orgánico, Flow o donde se generen).
+Las imágenes originales (las 12) **no se guardan en este repositorio**: son de otros creadores (una lleva crédito de fotógrafa) y el repositorio es público. Aquí queda la descripción y la receta.
 
-## Las 10 referencias
+## Las 12 referencias
 1. **«SANARSINCULPA»**: foto en blanco y negro de un anciano con bastón, de espalda. Texto blanco centrado en Poppins ligera con la frase clave en negrita. Marca pequeña arriba. Frase provocadora que contradice algo que se da por hecho.
 2. **«Pensamientos sin Filtro»**: puerta de metal naranja con luz de atardecer. Frase entre comillas en letra manuscrita crema, con palabras clave en MAYÚSCULAS. Firma pequeña abajo a la derecha y objetos que cuentan una historia (llave, ticket, manguera).
 3. **«Haría lo que fuera por mi hijo… Entonces ve a terapia»**: foto cálida de una madre abrazando a su hija mirando el atardecer. Titular blanco con contorno negro grueso, palabra clave en amarillo y remate emocional con corazones. Alto contraste, estilo meme emocional.
@@ -33,6 +33,25 @@ Las imágenes originales (las 10) **no se guardan en este repositorio**: son de 
 - **Y03** mayúsculas con amarillo: «Cuando una hija se encierra, la puerta abierta vale más que tener la razón.» (capítulo 3).
 - Generador: `build_refs2.py` (HTML a Chrome a JPEG). Salida en `contenido/media/Y0N/` (post 1080x1350 y story 1080x1920).
 - Para otro producto (postres, kit Excel): mismas fórmulas con su propio dolor y su propia escena; la frase debe salir del contenido real del producto.
+
+11. **«Coach Gabo»** (león y cachorro): acuarela al atardecer en la sabana, el león padre y su cachorro tocándose la nariz. Ocupa unos dos tercios de la imagen y el texto va abajo, sobre papel crema que continúa la ilustración. Declaración en primera persona sobre el papá, en mayúsculas de serif grueso con las líneas alternando negro y ocre («Volvería a elegir a mi padre como mi padre, una y otra vez. En cada vida.»). Debajo, una línea fina, una frase corta a mano («Nunca te rindas») y la firma. Es la más cercana a nuestro tema: el vínculo padre e hijo contado con animales.
+12. **«Cultura con lectura»** (Aristóteles): franja negra arriba con la cita en serif blanco entre comillas y la atribución a la derecha, y abajo un grabado sepia del personaje leyendo. Usuario en vertical sobre el borde derecho como marca de agua. Es el mismo formato de la referencia 10 (franja negra y grabado). Nota: no pude confirmar que esa frase sea de Aristóteles. Muchas páginas de citas atribuyen frases sin fuente.
+
+## Lo que muestran las 12 juntas
+- **Tres composiciones**: (a) texto arriba sobre franja o cielo y foto abajo (refs 1, 5, 12), (b) ilustración arriba y texto abajo sobre papel (refs 4, 11), (c) texto sobre la foto con degradado oscuro (refs 3, 8, 9).
+- **Paletas**: hora dorada y papel crema, sepia o grabado, blanco y negro con un solo color de acento (amarillo, ocre o rojo fino).
+- **Tipografía**: serif grueso en mayúsculas para lo emocional, serif normal para preguntas y citas, sans delgada para lo moderno, letra manuscrita para una línea de cierre.
+- **Ritmo**: las líneas alternan dos colores (negro y ocre, blanco y amarillo) para marcar qué parte importa.
+- **Texto**: de 8 a 20 palabras en 3 o 5 líneas grandes, legibles en el celular. Una línea final corta y la firma pequeña.
+- **Animales como metáfora** (león y cachorro) permiten hablar de padre e hija sin mostrar personas reales.
+- **Cuidado**: muchas citas de estas páginas están mal atribuidas o no tienen fuente. Solo se usa una cita atribuida si la fuente se confirma.
+
+## Cómo usar las referencias
+Son para analizar y decidir cómo hacer un creativo cuando toque generarlo. No se genera una pieza por cada referencia nueva. Antes de generar: elegir producto del momento, dolor, fórmula de frase, composición y paleta, y que la frase salga del contenido real del producto.
+
+## Ideas guardadas (sin generar)
+- Primera persona de un papá con ilustración de acuarela de una leona y su cachorra: «Volvería a elegir ser su papá, una y otra vez.» Pendiente: ilustración (Flow) y revisar que no copie la composición de la referencia.
+- Grabado sepia con franja negra para una cita real y verificada sobre crianza (pendiente de encontrar la fuente).
 
 ## La receta (lo que tienen en común)
 - Una frase gancho grande que cuestiona algo que la gente da por hecho, o una pregunta que hace pensar.
