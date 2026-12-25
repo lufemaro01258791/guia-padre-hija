@@ -248,6 +248,13 @@ details ol li span{color:var(--suave)}
 
 /* cierre */
 .final .small{color:#A9C8C6;margin-top:14px}
+.final .paths{display:grid;gap:12px;margin:22px 0 22px;text-align:left}
+.final .path{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)}
+.final .path h3{font-family:var(--display);font-size:18px;line-height:1.25;color:#fff;margin:0 0 6px}
+.final .path p{margin:0;font-size:16.5px;color:#CFE3E1}
+.final .path.go{border-color:var(--ambar);background:rgba(255,181,46,.1)}
+.final .ps{margin-top:22px;font-size:16px;line-height:1.5;color:#CFE3E1;text-align:left}
+.final .ps b{color:var(--ambar)}
 footer{padding:28px 0 124px;background:#0A222B;color:#A9C8C6;border-top:1px solid rgba(255,255,255,.1)}
 footer .small{color:#A9C8C6}
 footer a{color:#CFE3E1;text-decoration:underline}
@@ -278,6 +285,7 @@ footer a{color:#CFE3E1;text-decoration:underline}
   .esc figure{flex:none}
   .pages{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:6px 0 0;margin:22px 0 0}
   .two{grid-template-columns:1fr 1fr;gap:36px}
+  .final .paths{grid-template-columns:1fr 1fr}
   .sticky{display:none}
   .btn{max-width:440px}
   footer{padding-bottom:40px}
@@ -584,11 +592,16 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <section class="s dark final" id="final">
   <div class="wrap">
     <img class="photo" src="img/crianza-bicicleta.jpg" alt="Un papá y su hija montando bicicleta en un parque" width="900" height="286" loading="lazy" decoding="async">
-    <h2>Lleva la guía en el celular y abre la página que necesites</h2>
+    <h2>Dos caminos para la próxima vez que se enoje</h2>
+    <div class="paths">
+      <div class="path"><h3>Seguir igual</h3><p>Responder con lo primero que sale en el momento. A veces funciona y a veces termina en un portazo.</p></div>
+      <div class="path go"><h3>Tener la guía a la mano</h3><p>Abrir en el celular la página de lo que está pasando y encontrar una frase para decirle, qué hacer según su edad y un plan de 30 días.</p></div>
+    </div>
     <p class="lead" style="color:#D5E6E4">68 páginas, 15 capítulos y 5 bonos para imprimir.</p>
     <button class="btn cta" id="btn4" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <p class="small">Garantía de 7 días. Pago seguro con Wompi.</p>
     <a class="wa" href="https://wa.me/573117082179?text=Hola%2C%20tengo%20una%20duda%20sobre%20la%20gu%C3%ADa%20%C2%ABCriar%20a%20mi%20hija%C2%BB.%20Ref%3A%20WEB" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 8.5h7M8.5 11.5h4.5"/></svg><span>¿Dudas antes de pagar? Escríbenos por WhatsApp</span></a>
+    <p class="ps"><b>P. D.</b> Una hija pide que la carguen, la peinen o le cuenten un cuento solo durante unos años. La guía no detiene el tiempo, pero su capítulo 12 propone 10 minutos al día sin pantallas para que ese rato cuente.</p>
   </div>
 </section>
 <footer>
