@@ -89,6 +89,14 @@ R_GENERICO = [
     'Gracias por leernos.',
 ]
 
+# Respuestas para publicaciones de comunidad: agradecen la interacción sin vender ni enviar a WhatsApp.
+R_COMUNIDAD = [
+    '¡Gracias por compartir este momento con Esencia de hoy! ❤️',
+    'Qué bueno tenerte aquí. Gracias por acompañarnos. ✨',
+    '¡Gracias por tu cariño! Si te gustan estas reflexiones, síguenos para encontrar más. 💛',
+    'Nos alegra que esta reflexión haya llegado hasta ti. ¡Un abrazo! ❤️',
+]
+
 
 def norm(t):
     t = unicodedata.normalize('NFKD', t.lower())
@@ -149,6 +157,10 @@ def main():
     st = json.load(open(COM, encoding='utf-8')) if os.path.exists(COM) else {}
     st.setdefault('atendidos', {})
     st.setdefault('revisar', [])
+    # Las publicaciones de comunidad se registran en estado.json y no necesitan una pieza comercial en el calendario.
+    for _pid, _meta in est.items():
+        if _meta.get('tipo') == 'comunidad':
+            cal[_pid] = {'campana': 'comunidad'}
     ahora = dt.datetime.now(dt.timezone.utc)
     avisos = []
     hechos = 0
@@ -175,6 +187,9 @@ def main():
         es_kit = cal[pid].get('campana') == 'kit'
         es_postres = cal[pid].get('campana') == 'postres'
         es_hablando = cal[pid].get('campana') == 'hablando'
+        es_comunidad = cal[pid].get('campana') == 'comunidad'
+        if es_comunidad and cat == 'interes':
+            cat, motivo = 'revisar', 'pregunta o posible solicitud; requiere respuesta humana'
         if (es_kit or es_postres or es_hablando) and cat == 'edad':
             cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
@@ -185,7 +200,9 @@ def main():
             return
         if hechos >= MAX_RESPUESTAS_POR_CORRIDA:
             return
-        if es_hablando and cat == 'interes':
+        if es_comunidad:
+            r = variante(R_COMUNIDAD, c_id)
+        elif es_hablando and cat == 'interes':
             if canal == 'facebook':
                 r = variante(R_FB_HABLANDO, c_id).format(url=cal[pid]['enlace_landing'])
             else:
