@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Banco de contenido: 30 piezas para 30 días. Todo sale de la guía y los bonos (sin testimonios inventados)."""
 
-PRICE = 24900
-PRICE_TXT = '$24.900'
+PRICE = 9000
+PRICE_TXT = '$9.000'
 LAND = 'https://lufemaro01258791.github.io/guia-padre-hija/'
 WA_NUM = '573117082179'
 WA_SHOW = '311 708 2179'

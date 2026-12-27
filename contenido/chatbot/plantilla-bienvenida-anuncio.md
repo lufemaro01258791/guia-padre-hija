@@ -20,7 +20,7 @@ Cuando la veas, cuéntame qué parte te interesó y te ayudo.
 4. «Quiero comprar la guía» (279 caracteres) → ¡Listo! 👇 Paga aquí con Nequi, Bancolombia, PSE o tarjeta:
 https://lufemaro01258791.github.io/guia-padre-hija/pagar.html?utm_source=whatsapp&utm_campaign=wa_anuncio
 
-$24.900 COP, pago único y garantía de 7 días. Al salir «Pago aprobado», toca «Volver al comercio» para descargar.
+$9.000 COP, pago único y garantía de 7 días. Al salir «Pago aprobado», toca «Volver al comercio» para descargar.
 
 ## Los 5 anuncios (imagen 9x16, botón «Enviar mensaje de WhatsApp»)
 | Anuncio | Título | Id |

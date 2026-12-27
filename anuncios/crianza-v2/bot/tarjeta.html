@@ -48,7 +48,7 @@ body{font-family:'Lora',serif;color:#fff;-webkit-font-smoothing:antialiased}
 (function(){
   var C={
   1:{t:'num',h:'Qué trae la guía «Criar a mi hija»',s:'Para papás que crían a una hija',pie:'Descarga al instante · Garantía de 7 días',
-     rows:[['68','páginas · 15 capítulos','Frases listas y qué hacer en cada etapa'],['5','bonos para imprimir','39 páginas para llenar a mano'],['30','días de plan','Un paso pequeño por día'],['107','páginas en total','Un solo pago de $24.900 COP']]},
+     rows:[['68','páginas · 15 capítulos','Frases listas y qué hacer en cada etapa'],['5','bonos para imprimir','39 páginas para llenar a mano'],['30','días de plan','Un paso pequeño por día'],['107','páginas en total','Un solo pago de $9.000 COP']]},
   2:{t:'steps',h:'Cómo pagas y recibes la guía',s:'Todo desde el celular, en pesos colombianos',pie:'Pago único · Sin suscripción · Descarga al instante',
      rows:[['Toca el botón de pago','Te lleva a Wompi, la pasarela de Bancolombia.'],['Paga en Wompi','Con los medios que veas disponibles. Dice «Pago a ESENCIA DE HOY»: es nuestra tienda.'],['Toca «Volver al comercio»','Cuando salga «Pago aprobado».'],['Descarga todo','La guía y los 5 bonos, con un botón.']]},
   3:{t:'steps',h:'Garantía de 7 días',s:'Si no es lo que esperabas, te devolvemos tu dinero.',pie:'Escribes por WhatsApp y una persona te ayuda',
@@ -72,7 +72,7 @@ body{font-family:'Lora',serif;color:#fff;-webkit-font-smoothing:antialiased}
   if(d.t==='bon') rows=d.rows.map(function(r){return '<div class="row"><i class="pill" style="font-style:normal">'+esc(r[0])+'</i><b>'+esc(r[1])+'</b><span class="pg">'+esc(r[2])+'</span></div>';}).join('');
   var chk='<svg class="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#c99a1b"/><path d="M6.5 12.5l4 4 7-8" fill="none" stroke="#12295b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var right;
-  if(d.t==='precio') right='<div class="panel t-chk"><span class="precio">$17.900<small>COP</small></span><div class="nota">Pago único · El precio normal es $24.900</div>'+d.rows.map(function(r){return '<div class="row">'+chk+'<b>'+esc(r)+'</b></div>';}).join('')+'</div>';
+  if(d.t==='precio') right='<div class="panel t-chk"><span class="precio">$17.900<small>COP</small></span><div class="nota">Pago único · El precio normal es $9.000</div>'+d.rows.map(function(r){return '<div class="row">'+chk+'<b>'+esc(r)+'</b></div>';}).join('')+'</div>';
   else if(d.t==='pagina') right='<div class="pagina"><div><img src="../../../img/crianza-pag-conexion.jpg" alt="Página 14 de la guía"></div></div>';
   else right='<div class="panel t-'+d.t+'">'+rows+'</div>';
   document.getElementById('card').innerHTML='<div class="l"><h1>'+esc(d.h)+'</h1><p class="sub">'+esc(d.s)+'</p><p class="pie">'+esc(d.pie)+'</p><p class="marca">Esencia de Hoy</p></div><div class="r">'+right+'</div>';

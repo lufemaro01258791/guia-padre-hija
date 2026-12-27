@@ -139,7 +139,7 @@ h1{{font-size:72px;margin-bottom:14px}}
 <div class="fila"><i>Bono 4</i>Guía de disciplina positiva</div>
 <div class="fila"><i>Bono 5</i>Cuaderno de bienestar del padre</div>
 </div>
-<div class="precio">$24.900 COP</div>
+<div class="precio">$9.000 COP</div>
 <div class="pie">Descarga al instante · Garantía de 7 días</div>"""
     return pagina(h, top, bottom, css, cuerpo)
 
@@ -177,7 +177,7 @@ li:after{{content:'';position:absolute;left:13px;top:23px;width:12px;height:22px
 <h1>Criar a mi hija</h1>
 <div class="sub">Guía práctica para papás que crían a una hija</div>
 <ul><li>68 páginas + 5 bonos</li><li>Descarga al instante</li><li>Garantía de 7 días</li></ul>
-<div class="precio">$24.900 COP</div>
+<div class="precio">$9.000 COP</div>
 <div class="pie">Escríbenos por WhatsApp</div>"""
     return pagina(h, top, bottom, css, cuerpo)
 

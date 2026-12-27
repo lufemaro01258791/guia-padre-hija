@@ -9,7 +9,7 @@ def wa(ref):
     t='Hola, quiero la guía «Criar a mi hija». Ref: '+ref
     return 'https://wa.me/573117082179?text='+urllib.parse.quote(t,safe='')
 BLOQUE=("━━━━━━━━━━━━━━\n📘 GUÍA PARA PAPÁS QUE CRÍAN A UNA HIJA\n✅ 68 páginas y 15 capítulos\n✅ 5 bonos para imprimir y llenar a mano\n"
-        "✅ Descarga digital al instante\n✅ Garantía de 7 días\n💰 $24.900 COP · pago único\n\nℹ️ Material educativo: no reemplaza a un profesional.\n\n")
+        "✅ Descarga digital al instante\n✅ Garantía de 7 días\n💰 $9.000 COP · pago único\n\nℹ️ Material educativo: no reemplaza a un profesional.\n\n")
 def textos(cuerpo,i):
     fb=cuerpo+"\n\n"+BLOQUE+"👉 Link en el primer comentario\n💬 O escribe GUÍA por WhatsApp: 311 708 2179\n\n#crianza #papayhija #paternidad #consejosparapadres"
     ig=cuerpo+"\n\n"+BLOQUE+"👉 Link en la bio del perfil\n💬 O escribe GUÍA por WhatsApp: 311 708 2179\n\n#crianza #papayhija #paternidad #disciplinapositiva #consejosparapadres #hijas"
