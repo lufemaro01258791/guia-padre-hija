@@ -2,7 +2,7 @@
 """Imágenes para el agente de WhatsApp (y para reusar en contenido orgánico, anuncios y la página).
 Cada tarjeta responde UNA duda frecuente. Todas las cifras salen de la guía y de la página de venta:
 68 páginas, 15 capítulos, 5 bonos (9+7+7+8+8 = 39 páginas), 107 páginas en total, plan de 30 días,
-$9.000 COP, precio especial por WhatsApp $9.000, garantía de 7 días.
+$9.000 COP, precio de lanzamiento, garantía de 7 días.
 No nombran el título completo del producto: la guía se llama «Criar a mi hija».
 
 Uso: python3 build_bot.py   (necesita google-chrome y Pillow)
@@ -160,7 +160,7 @@ h1{position:absolute;left:40px;right:40px;top:120px;text-align:center;font-size:
     chk = f'<svg width="46" height="46" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="{GOLD}"/><path d="M6.5 12.5l4 4 7-8" fill="none" stroke="{NAVY}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
     li = "".join(f"<li>{chk}<span>{t}</span></li>" for t in ["La misma guía: 68 páginas y 15 capítulos", "Los mismos 5 bonos para imprimir", "La misma garantía de 7 días", "Descarga al instante"])
     return pagina('<h1>Precio especial por WhatsApp</h1><p class="sub">Para quien el precio normal le queda difícil</p>'
-                  '<div class="precio">$9.000<small>COP</small></div><div class="nota">Pago único · El precio normal es $9.000</div>'
+                  '<div class="precio">$9.000<small>COP</small></div><div class="nota">Pago único · Precio de lanzamiento</div>'
                   f'<div class="panel"><ul>{li}</ul></div>', css)
 
 
