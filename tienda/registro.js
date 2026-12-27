@@ -2,6 +2,12 @@
    No guarda nombres, correos, teléfonos ni nada que la persona escriba. */
 (function(){
   'use strict';
+  /* Si la página se abre sin estar a la vista (TikTok la carga por adelantado), no cuenta como visita hasta que alguien la vea. */
+  if(document.visibilityState&&document.visibilityState!=='visible'){
+    var espera=function(){if(document.visibilityState==='visible'){document.removeEventListener('visibilitychange',espera);iniciar();}};
+    document.addEventListener('visibilitychange',espera);
+  }else iniciar();
+  function iniciar(){
   try{
     /* TikTok abre la página por adelantado en Android antes de que alguien toque el anuncio: eso no es una visita. */
     if(/crawler=tiktok_preloading/i.test(location.search))return;
@@ -125,4 +131,5 @@
     }
     if(document.readyState==='complete')setTimeout(arrancar,300);else{var ya=false,ir=function(){if(!ya){ya=true;setTimeout(arrancar,300);}};window.addEventListener('load',ir);setTimeout(ir,4000);}
   }catch(e){}
+  }
 })();
