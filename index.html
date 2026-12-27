@@ -15,10 +15,7 @@
 <style>
 @font-face{font-family:'Poppins';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Poppins';font-weight:800;font-style:normal;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Lora';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/lora-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Lora';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/lora-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Lora';font-weight:500;font-style:italic;font-display:swap;src:url(fonts/lora-latin-500-italic.woff2) format('woff2')}
-:root{--noche:#0D2B35;--noche2:#14424B;--mar:#1D6A6B;--bruma:#FBF6EE;--bruma2:#F4EAD9;--blanco:#fff;--ambar:#FFB02E;--ambar-d:#B45F00;--ambar-t:#8F4A00;--coral:#D43F28;--mantequilla:#FFE9A8;--tinta:#1B2F38;--suave:#4D5E63;--linea:#E3D6C1;--display:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--texto:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--cita:'Lora',Georgia,'Times New Roman',serif}
+:root{--noche:#0D2B35;--noche2:#14424B;--mar:#1D6A6B;--bruma:#FBF6EE;--bruma2:#F4EAD9;--blanco:#fff;--ambar:#FFB02E;--ambar-d:#B45F00;--ambar-t:#8F4A00;--coral:#D43F28;--mantequilla:#FFE9A8;--tinta:#1B2F38;--suave:#4D5E63;--linea:#E3D6C1;--display:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--texto:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--cita:var(--texto)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{font-family:var(--texto);font-size:17px;line-height:1.6;color:var(--tinta);background:var(--bruma)}
@@ -354,6 +351,25 @@ a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 .ver-pack{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;min-height:48px;padding:12px 16px;border:1px solid var(--mar);border-radius:12px;color:var(--noche);font-weight:700;text-decoration:none;background:#fff}
 .ver-pack:focus-visible,.digital-product a:focus-visible{outline:3px solid var(--ambar);outline-offset:4px}
 .pack.pack-digital{width:100%;max-width:580px;border-radius:16px}
+
+/* Menos ruido visual y lectura inmediata en celular. */
+.btn{border-radius:14px;background:linear-gradient(180deg,#FFBE3B,#FFAC22);box-shadow:0 4px 0 #AC5D00,0 8px 18px rgba(172,93,0,.16);transition:transform .15s ease,box-shadow .15s ease}
+.btn:after{display:none}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #AC5D00,0 3px 8px rgba(172,93,0,.12)}
+.btn:disabled{cursor:wait;opacity:.8}
+@media(hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #AC5D00,0 12px 22px rgba(172,93,0,.19)}}
+.scene-img,.her.on,.you{animation:none!important}
+.hcta .dn{animation:none}
+.you{margin-top:-64px}
+.rep,.fr .t{font-style:normal;font-family:var(--texto)}
+.rep{font-size:clamp(16px,4.4vw,19px);line-height:1.4}
+.her{box-shadow:0 5px 14px rgba(0,0,0,.17)}
+.rep,.dots{box-shadow:0 5px 14px rgba(13,43,53,.12)}
+.fr li{box-shadow:0 3px 10px rgba(13,43,53,.05)}
+#oferta .pcard{background:#fff;border:1px solid var(--linea);box-shadow:0 8px 24px rgba(13,43,53,.09)}
+.digital-product img,.s:not(.dark) .pack{box-shadow:0 6px 18px rgba(13,43,53,.08)}
+.p-rows li{font-size:16px;line-height:1.5}
+@media(prefers-reduced-motion:reduce){.btn,.btn:hover,.btn:active{transition:none}}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -388,7 +404,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     </div>
     <div class="hh">
       <h1 id="h1">Qué decirle cuando se enoja</h1>
-      <p class="sub" id="sub">Frases listas, palabra por palabra, para papás con una hija de 3 a 17 años.</p>
+      <p class="sub" id="sub">Frases para responder con calma y pasos para acompañarla, de los 3 a los 17 años.</p>
     </div>
     <div class="hcta" id="hcta">
       <a class="btn" id="ver" href="#prueba"><span class="bl"><b>Ver 3 frases gratis</b><i>Están aquí abajo, sin pagar nada</i></span><svg class="dn" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M6.8 9.8l5.2 5.2 5.2-5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -413,13 +429,15 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <section class="s alt" id="oferta">
   <div class="wrap">
     <h2>La guía completa, lista para descargar</h2>
+    <p class="lead">No solo explica la crianza: trae frases, pasos y hojas prácticas para los momentos de todos los días.</p>
     <figure class="digital-product"><a href="#muestra" aria-label="Ver páginas reales de la guía"><img src="img/guia-digital.webp" width="960" height="640" alt="Presentación digital de la guía en una tablet y un celular; la pantalla muestra una página sobre conexión y reparación" loading="lazy" decoding="async"></a><figcaption><b>Es un producto digital en PDF.</b> Lo lees en el celular o la tablet. No se envían libros ni dispositivos físicos.</figcaption></figure>
     <div class="pcard">
       <p class="p-kind">Guía en PDF para papás</p>
       <p class="p-name">«Criar a mi hija»</p>
       <ul class="p-rows">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M9 11h6M9 15h6"/></svg><span><b>Guía de 68 páginas, 15 capítulos</b>Qué decir y qué hacer, por situación y por edad. Se lee bien en el celular.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2"/><path d="M7 14h10v6H7z"/></svg><span><b>5 bonos para imprimir</b>Las 50 frases, rutinas, actividades y más: 39 páginas.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M9 11h6M9 15h6"/></svg><span><b>Encontrar palabras cuando no sabes qué decir</b>50 frases por situación: enojo, tristeza o miedo. La guía tiene 68 páginas y 15 capítulos para consultar en el celular.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2"/><path d="M7 14h10v6H7z"/></svg><span><b>Llevar las ideas a la vida diaria</b>5 bonos para imprimir: rutinas, frases, 45 actividades juntos, disciplina positiva y bienestar del papá. 39 páginas prácticas.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5h16v14M8 9h8M8 13h5"/></svg><span><b>Acompañar cada edad con más claridad</b>Qué necesita de los 3 a los 17 años: emociones, rutinas, cambios del cuerpo y adolescencia.</span></li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Garantía de 7 días</b>Si no es lo que esperabas, te devolvemos tu dinero.</span></li>
       </ul>
       <div class="p-price"><span class="p-big">$24.900<small>COP</small></span><p class="p-note"><b>Pago único.</b> Sin suscripción.</p></div>
@@ -465,9 +483,9 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       <p class="quote"><small>Lo primero que le dices</small>“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</p>
     </div>
     <div class="pages" aria-label="Páginas de la guía">
-      <figure><img src="img/crianza-pag-etapas.jpg" alt="Página de la guía con la tabla de lo que pasa en cada etapa de 3 a 12 años" width="583" height="825"><figcaption>Tu hija por etapas: qué pasa y qué necesita de ti.</figcaption></figure>
-      <figure><img src="img/crianza-pag-conexion.jpg" alt="Página de la guía con tres momentos de conexión al día y cómo reparar" width="583" height="825"><figcaption>Tres momentos de conexión al día.</figcaption></figure>
-      <figure><img src="img/crianza-pag-menstruacion.jpg" alt="Página de la guía con cómo explicar la menstruación en palabras sencillas" width="583" height="825"><figcaption>Cómo explicar la menstruación en palabras sencillas.</figcaption></figure>
+      <figure><img src="img/crianza-pag-etapas.jpg" alt="Página de la guía con la tabla de lo que pasa en cada etapa de 3 a 12 años" width="583" height="825" loading="lazy" decoding="async"><figcaption>Tu hija por etapas: qué pasa y qué necesita de ti.</figcaption></figure>
+      <figure><img src="img/crianza-pag-conexion.jpg" alt="Página de la guía con tres momentos de conexión al día y cómo reparar" width="583" height="825" loading="lazy" decoding="async"><figcaption>Tres momentos de conexión al día.</figcaption></figure>
+      <figure><img src="img/crianza-pag-menstruacion.jpg" alt="Página de la guía con cómo explicar la menstruación en palabras sencillas" width="583" height="825" loading="lazy" decoding="async"><figcaption>Cómo explicar la menstruación en palabras sencillas.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -578,7 +596,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 </section>
 <section class="s alt" id="parati">
   <div class="wrap">
-    <img class="photo" src="img/crianza-jardin.jpg" alt="Un papá conversando con su hija adolescente en un jardín" width="900" height="286">
+    <img class="photo" src="img/crianza-jardin.jpg" alt="Un papá conversando con su hija adolescente en un jardín" width="900" height="286" loading="lazy" decoding="async">
     <h2>¿Es para ti?</h2>
     <div class="two">
       <div class="yes"><h3>Sí, si…</h3><ul>
@@ -733,15 +751,8 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     if(chips[i]&&chipsEl){var x=Math.max(0,chips[i].offsetLeft-20);try{chipsEl.scrollTo({left:x,behavior:reduce?'auto':'smooth'});}catch(e){chipsEl.scrollLeft=x;}}
     if(modo==='usuario')sr.textContent='Ella dice: '+hers[i].textContent+' Tú puedes decir: '+full[i];
     if(modo!=='inicio')document.getElementById('hers').style.setProperty('--d','0s');
-    if(reduce){you.classList.remove('typing');return;}
-    var el=txs[i],t=full[i],n=0,primera=(modo==='inicio');
-    partial(el,t,0);
-    you.style.setProperty('--dd',primera?'1.3s':'0s');
-    you.classList.add('typing');
-    delay=setTimeout(function(){
-      you.classList.remove('typing');
-      timer=setInterval(function(){n+=1;partial(el,t,n);if(n>=t.length){clearInterval(timer);el.textContent=t;sigue();}},22);
-    },primera?2300:650);
+    you.classList.remove('typing');
+    txs[i].textContent=full[i];
   }
   if(vk!=='A'&&hers.length>1){var h9=hers.pop(),y9=yous.pop();txs.pop();full.pop();h9.parentNode.removeChild(h9);y9.parentNode.removeChild(y9);}
   if(hers.length&&you){
