@@ -3,6 +3,8 @@
 (function(){
   'use strict';
   try{
+    /* TikTok abre la página por adelantado en Android antes de que alguien toque el anuncio: eso no es una visita. */
+    if(/crawler=tiktok_preloading/i.test(location.search))return;
     var URL_REG='https://fobmhmmhtdxdprnvyqoh.supabase.co/rest/v1/rpc/registro?apikey=sb_publishable_Nx2JT_WxAziWfsfBX1eZXA_PpjVjfmX';
     var ruta=location.pathname;
     var prod=/\/concilia-tu-banco\//.test(ruta)?'kit':/\/tienda\//.test(ruta)?'tienda':/\/postres\//.test(ruta)?'postres':/\/hablando\//.test(ruta)?'hablando':/\/calma-mental\//.test(ruta)?'calma':'guia';
@@ -29,7 +31,7 @@
     function guardar(){ses.t=Date.now();poner(S,'eh_ses',JSON.stringify(ses));}
     guardar();
 
-    var ev=[],zonas={},act=0,sc=0,zonaAct='',ultimaAccion=Date.now(),actTotal=0,muertos=0,carga=null;
+    var ev=[],zonas={},act=0,sc=0,zonaAct='',ultimaAccion=Date.now()-22000,humano=false,actTotal=0,muertos=0,carga=null;
     function txt(el){return ((el&&el.textContent)||'').replace(/\s+/g,' ').trim();}
 
     /* Zonas de la página, en orden */
@@ -81,14 +83,16 @@
       }
     },paso);
     var hitos={};
-    function mover(){
-      ultimaAccion=Date.now();
+    /* Persona real: la primera vez que toca o mueve la pantalla queda anotado. Sin eso, la visita solo suma 8 s de lectura. */
+    function real(){ultimaAccion=Date.now();if(!humano){humano=true;if(!ses.h){ses.h=1;anotar('clic','','Tocó o movió la pantalla (persona real)');}}}
+    function mover(e){
+      if(e)real();
       var alto=document.documentElement.scrollHeight,p=Math.min(100,Math.round((window.pageYOffset+window.innerHeight)/alto*100));
       if(p>sc)sc=p;
       if(pag==='venta')[10,25,50,75,100].forEach(function(h){if(sc>=h-(h===100?3:0)&&!hitos[h]){hitos[h]=1;anotar('scroll','',h+' %');}});
     }
     window.addEventListener('scroll',mover,{passive:true});
-    ['pointerdown','keydown','touchstart'].forEach(function(n){window.addEventListener(n,function(){ultimaAccion=Date.now();},{passive:true});});
+    ['pointerdown','keydown','touchstart'].forEach(function(n){window.addEventListener(n,real,{passive:true});});
 
     document.addEventListener('click',function(e){
       var el=e.target&&e.target.closest?e.target:null;if(!el)return;
