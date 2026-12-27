@@ -120,9 +120,15 @@ def main():
     principal = next(p for p in datos['productos'] if p['id'] == foco)
     og = BASE_PUBLICA + principal['imagen'] if principal.get('imagen') else BASE_PUBLICA + 'img/postres.jpg'
 
+    # Portadas del inicio: las tres primeras de productos activos (la destacada va al frente).
+    portadas = '\n'.join(
+        f'        <img src="{esc(p["imagen"])}" width="{int(p.get("ancho", 640))}" height="{int(p.get("alto", 906))}" alt="" decoding="async">'
+        for p in [x for x in orden if x['estado'] == 'activo' and x.get('imagen')][:3])
+
     with open(RUTA_PLANTILLA, encoding='utf-8') as f:
         t = f.read()
     t = (t.replace('{{TARJETAS}}', tarjetas)
+          .replace('{{PORTADAS}}', portadas)
           .replace('{{OPCIONES}}', opciones)
           .replace('{{FOCO}}', esc(foco))
           .replace('{{VENTANAS}}', esc(json.dumps(ventanas, separators=(',', ':'))))
