@@ -96,12 +96,12 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
         <p>Guía práctica LATAM + 5 bonos para imprimir · archivos PDF</p>
       </div>
     </div>
-    <p class="precio">$24.900<small> COP · pago único</small></p>
+    <p class="precio">$9.000<small> COP · pago único</small></p>
   </div>
 </header>
 
 <main class="wrap">
-  <p class="pagar"><button class="btn" id="pagar" type="button"><span class="bl"><b>Pagar con Wompi</b><i>$24.900 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+  <p class="pagar"><button class="btn" id="pagar" type="button"><span class="bl"><b>Pagar con Wompi</b><i>$9.000 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
   <p class="small" id="estado" role="status" style="margin-top:0"></p>
   <p class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro en Wompi. Garantía de 7 días.</p>
   <p class="small" style="margin:2px 0 18px;text-align:center">Al terminar el pago, toca <strong>«Volver al comercio»</strong> para ver tu descarga.</p>
@@ -122,7 +122,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 try{fbq('track','PageView');}catch(e){}
 document.getElementById('pagar').addEventListener('click',function(){
   var b=this,e=document.getElementById('estado');
-  try{fbq('track','InitiateCheckout',{value:24900,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'});}catch(x){}
+  try{fbq('track','InitiateCheckout',{value:9000,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'});}catch(x){}
   b.disabled=true;e.textContent='Creando tu pedido…';
   fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})

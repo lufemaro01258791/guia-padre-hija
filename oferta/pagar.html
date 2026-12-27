@@ -47,9 +47,9 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <h1>Tu guía «Criar a mi hija» con precio especial</h1>
 
   <section class="card" aria-label="Precio">
-    <p class="p">$17.900<small> COP · pago único</small></p>
-    <p class="n">El precio normal es $24.900. Este precio es para quienes nos escriben por WhatsApp. <b>Recibes exactamente lo mismo.</b></p>
-    <button class="btn" id="ir" type="button">Pagar $17.900 con Wompi</button>
+    <p class="p">$9.000<small> COP · pago único</small></p>
+    <p class="n">Precio de lanzamiento (antes $24.900). <b>Recibes la guía completa y los 5 bonos.</b></p>
+    <button class="btn" id="ir" type="button">Pagar $9.000 con Wompi</button>
     <p class="err" id="err" role="alert" hidden></p>
   </section>
 
@@ -65,8 +65,8 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <section class="card" aria-label="Cómo pagas y recibes">
     <h2>Cómo pagas y cómo la recibes</h2>
     <ol>
-      <li>Toca <b>«Pagar $17.900 con Wompi»</b>. Wompi es la pasarela de pagos de Bancolombia.</li>
-      <li>Elige cómo pagar: Nequi, Bancolombia, PSE o tarjeta. En esa pantalla verás «Pago a ESENCIA DE HOY» por $17.900: es el nombre de nuestra tienda.</li>
+      <li>Toca <b>«Pagar $9.000 con Wompi»</b>. Wompi es la pasarela de pagos de Bancolombia.</li>
+      <li>Elige cómo pagar: Nequi, Bancolombia, PSE o tarjeta. En esa pantalla verás «Pago a ESENCIA DE HOY» por $9.000: es el nombre de nuestra tienda.</li>
       <li>Cuando salga <b>«Pago aprobado»</b>, toca <b>«Volver al comercio»</b>. Ahí descargas la guía y los 5 bonos al instante, con un paso a paso para abrirlos.</li>
     </ol>
   </section>
@@ -82,7 +82,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <script>
 (function(){
   var ENDPOINT='https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/oferta';
-  var prod={content_name:'Criar a mi hija siendo padre soltero',content_ids:['guia-padre-hija'],content_type:'product',value:17900,currency:'COP'};
+  var prod={content_name:'Criar a mi hija siendo padre soltero',content_ids:['guia-padre-hija'],content_type:'product',value:9000,currency:'COP'};
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
   function galleta(re){try{return (document.cookie.match(re)||[])[1]||'';}catch(e){return '';}}
   function marcaFbc(){
@@ -94,7 +94,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   document.getElementById('wa').href='https://wa.me/573117082179?text='+encodeURIComponent('Hola, vi el precio especial de la guía «Criar a mi hija» y tengo una duda.');
   fb('track','PageView');
   fb('track','ViewContent',prod);
-  function falla(msg){yendo=false;btn.disabled=false;btn.textContent='Pagar $17.900 con Wompi';err.hidden=false;err.textContent=msg;}
+  function falla(msg){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000 con Wompi';err.hidden=false;err.textContent=msg;}
   btn.addEventListener('click',function(){
     if(yendo)return;yendo=true;err.hidden=true;btn.disabled=true;btn.textContent='Abriendo Wompi…';
     fb('track','InitiateCheckout',prod);
@@ -109,7 +109,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       })
       .catch(function(){clearTimeout(plazo);falla('No pudimos conectar. Revisa tu internet y toca otra vez.');});
   });
-  window.addEventListener('pageshow',function(e){if(e.persisted){yendo=false;btn.disabled=false;btn.textContent='Pagar $17.900 con Wompi';}});
+  window.addEventListener('pageshow',function(e){if(e.persisted){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000 con Wompi';}});
 })();
 </script>
 <script src="/guia-padre-hija/tienda/registro.js" defer></script>
