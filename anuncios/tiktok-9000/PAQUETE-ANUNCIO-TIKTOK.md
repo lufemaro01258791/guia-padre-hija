@@ -16,7 +16,7 @@ Con ese enlace el registro de visitas separa lo que llega de este anuncio (colum
 
 ## Textos para publicar (TikTok: sin emojis)
 **Video P**
-Mi hija lleva días callada y la tuya también te grita que eres el peor papá. Nadie nos enseñó cómo. Guía práctica con frases y actividades listas para usar: 68 páginas + 5 bonos para imprimir. Precio de lanzamiento: $9.000 COP. Garantía de 7 días. Escena animada hecha con IA. Material educativo: no reemplaza a un profesional. #papás #crianza #hijas #paternidad #disciplinapositiva
+¿Quién les enseña a los papás? Una hija lleva días callada, otra grita que eres el peor papá, y nadie nos enseñó cómo. Guía práctica con frases y actividades listas para usar: 68 páginas + 5 bonos para imprimir. Precio de lanzamiento: $9.000 COP. Garantía de 7 días. Escena animada hecha con IA. Material educativo: no reemplaza a un profesional. #papás #crianza #hijas #paternidad #disciplinapositiva
 
 **Video A**
 Qué decirle cuando tu hija se enoja y te dice que eres el peor papá del mundo. La guía trae frases listas para usar y un plan de 30 días: 68 páginas + 5 bonos para imprimir. Precio de lanzamiento: $9.000 COP. Garantía de 7 días. Escena animada hecha con IA. Material educativo: no reemplaza a un profesional. #papás #crianza #hijas #paternidad #disciplinapositiva
