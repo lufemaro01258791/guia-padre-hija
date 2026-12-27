@@ -370,6 +370,36 @@ a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 .digital-product img,.s:not(.dark) .pack{box-shadow:0 6px 18px rgba(13,43,53,.08)}
 .p-rows li{font-size:16px;line-height:1.5}
 @media(prefers-reduced-motion:reduce){.btn,.btn:hover,.btn:active{transition:none}}
+
+/* inicio interactivo: una pregunta y un toque */
+.foto{position:relative;margin:0 -20px;height:clamp(132px,38vw,250px);overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.foto:after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(255,243,220,0),#FDF4E3)}
+.chat{margin-top:0}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:13px;line-height:1.3;color:var(--ambar-t);margin-top:2px}
+.hero h1{margin:4px 0 4px;font-size:clamp(25px,7vw,40px)}
+.hero .sub{font-size:16px;line-height:1.4}
+.quiz{grid-area:cta;margin-top:12px}
+.hcta{grid-area:art;margin-top:0}
+.quiz [hidden]{display:none!important}
+.q-p{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:800;font-size:15px;color:var(--noche);margin-bottom:8px}
+.q-dedo{width:10px;height:10px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(212,63,40,.5);animation:late 1.6s ease-out infinite}
+@keyframes late{to{box-shadow:0 0 0 10px rgba(212,63,40,0)}}
+.q-ops{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.q-ops button{min-height:54px;padding:8px 10px;border:1.5px solid #E7C98F;border-radius:14px;background:#fff;color:var(--noche);font-family:var(--display);font-weight:800;font-size:clamp(14px,4vw,16px);line-height:1.15;text-align:center;cursor:pointer;box-shadow:0 3px 0 #E7C98F,0 8px 16px rgba(13,43,53,.07);transition:transform .12s ease,box-shadow .12s ease;-webkit-tap-highlight-color:transparent}
+.q-ops button:active{transform:translateY(3px);box-shadow:0 0 0 #E7C98F}
+.q-ops button:focus-visible,.q-otra:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+.q-res{animation:sube .3s ease-out both}
+.q-res small{display:block;font-family:var(--display);font-style:normal;font-weight:700;font-size:13px;line-height:1.3;margin-bottom:2px}
+.q-e{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.2;color:var(--noche)}
+.q-e small{color:var(--suave)}
+.q-t{margin-top:10px;padding:12px 16px 14px;border-radius:18px 18px 6px 18px;background:var(--mantequilla);font-weight:600;font-size:19px;line-height:1.35;color:var(--noche);box-shadow:0 8px 18px rgba(13,43,53,.1)}
+.q-t small{color:#7A4A00}
+.q-mas{margin:14px 0 12px;font-size:15.5px;line-height:1.45;color:var(--tinta)}
+.q-res .btn{min-height:64px;text-decoration:none}
+.q-otra{display:block;width:100%;margin-top:10px;padding:12px;border:0;background:transparent;color:var(--mar);font-family:var(--display);font-weight:700;font-size:15px;text-decoration:underline;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.q-dedo,.q-res{animation:none}}
+@media (min-width:760px){.q-ops{grid-template-columns:repeat(3,1fr)}}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -387,45 +417,29 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <div class="bar"><div class="wrap"><span class="brand">Esencia de Hoy · Guía «Criar a mi hija»</span></div></div>
   <div class="hero-in">
     <figure class="hv" id="hv" hidden><video id="hvv" muted playsinline loop preload="none" width="640" height="640" aria-label="Escena animada de un papá y su hija en casa"></video><figcaption>Escena animada hecha con IA</figcaption></figure>
-    <div class="hchat">
-      <div class="chat" id="chat" role="group" aria-label="Ejemplo de frases de la guía">
-        <div class="scene" id="scene">
-          <div class="scene-art"><img class="scene-img" src="img/hero-papa-hija.webp" width="960" height="720" alt="Una niña con los brazos cruzados y gesto de enojo, y su papá sentado a su altura, hablándole con calma" fetchpriority="high" decoding="async"><div class="scene-sh" aria-hidden="true"></div></div>
-          <span class="ia" aria-hidden="true">Imagen hecha con IA</span>
-          <div class="hers" id="hers" aria-hidden="true"><p class="her on" data-c="Eres el peor papá">“¡Eres el peor papá del mundo!”</p><p class="her" data-c="No quiero hablar">“No quiero hablar.”</p><p class="her" data-c="Extraño a mamá">“Extraño a mamá.”</p><p class="her" data-c="Me siento fea">“Me siento fea.”</p><p class="her" data-c="Nadie me entiende">“Nadie me entiende.”</p><p class="her" data-c="No es justo">“No es justo.”</p><p class="her" data-c="Déjame en paz">“Déjame en paz.”</p><p class="her" data-c="Todo me sale mal">“Todo me sale mal.”</p><p class="her sit" data-c="Primera menstruación">Te cuenta que le llegó la menstruación.</p></div>
-          <button class="scene-tap" id="sceneTap" type="button" aria-label="Ver otra frase" aria-hidden="true" tabindex="-1"></button>
-        </div>
-        <div class="you" id="you">
-          <div class="stack" id="yous" aria-hidden="true"><p class="rep on"><span class="you-l">Tú puedes decir</span><span class="tx">“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Está bien. Estoy aquí cuando quieras.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Es normal extrañarla. Puedes decírmelo cuando quieras; aquí hay espacio para eso.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</span></p></div>
-          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-        </div>
-        <p class="sr" id="srmsg" aria-live="polite"></p>
+    <div class="hchat"><div class="chat" id="chat"><div class="foto"><img src="img/hero-papa-hija.webp" width="960" height="720" alt="Una niña con los brazos cruzados y gesto de enojo, y su papá sentado a su altura, hablándole con calma" fetchpriority="high" decoding="async"><span class="ia" aria-hidden="true">Imagen hecha con IA</span></div></div></div>
+    <div class="hh">
+      <p class="eyebrow">Para papás con una hija de 3 a 17 años</p>
+      <h1 id="h1">¿Qué te dice tu hija cuando se enoja?</h1>
+      <p class="sub" id="sub">Elige una frase y mira qué puedes responderle con calma.</p>
+    </div>
+    <div class="quiz" id="quiz">
+      <div id="qOps">
+        <p class="q-p"><span class="q-dedo" aria-hidden="true"></span>Toca la que más escuchas</p>
+        <div class="q-ops" role="group" aria-label="Frases que dice ella"><button type="button" data-e="“¡Eres el peor papá del mundo!”" data-t="“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”">“¡Eres el peor papá!”</button><button type="button" data-e="“No quiero hablar.”" data-t="“Está bien. Estoy aquí cuando quieras.”">“No quiero hablar”</button><button type="button" data-e="“Déjame en paz.”" data-t="“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”">“Déjame en paz”</button><button type="button" data-e="“No es justo.”" data-t="“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”">“No es justo”</button><button type="button" data-e="“Nadie me entiende.”" data-t="“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”">“Nadie me entiende”</button><button type="button" data-e="“Me siento fea.”" data-t="“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”">“Me siento fea”</button></div>
+      </div>
+      <div class="q-res" id="qRes" hidden aria-live="polite">
+        <p class="q-e"><small>Ella dice</small><span id="qE"></span></p>
+        <p class="q-t"><small>Tú puedes decir</small><span id="qT"></span></p>
+        <p class="q-mas">Esta es <b>1 de las 50 frases</b> de la guía «Criar a mi hija». Trae también qué hacer en cada edad, rutinas y 5 bonos para imprimir.</p>
+        <a class="btn" id="ver" href="#oferta"><span class="bl"><b>Ver la guía completa</b><i>$24.900 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M6.8 9.8l5.2 5.2 5.2-5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="q-otra" id="qOtra" type="button">Probar con otra frase</button>
       </div>
     </div>
-    <div class="hh">
-      <h1 id="h1">Qué decirle cuando se enoja</h1>
-      <p class="sub" id="sub">Frases para responder con calma y pasos para acompañarla, de los 3 a los 17 años.</p>
-    </div>
-    <div class="hcta" id="hcta">
-      <a class="btn" id="ver" href="#prueba"><span class="bl"><b>Ver 3 frases gratis</b><i>Están aquí abajo, sin pagar nada</i></span><svg class="dn" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M6.8 9.8l5.2 5.2 5.2-5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <p class="hnote"><b>Guía PDF + 5 bonos para imprimir</b><br>$24.900 COP · pago único · para leer en el celular</p>
-    </div>
-    </div>
+    <div class="hcta" id="hcta"><p class="hnote"><b>Guía PDF + 5 bonos para imprimir</b><br>$24.900 COP · pago único · para leer en el celular</p></div>
+  </div>
 </header>
 
-<section class="s prueba" id="prueba">
-  <div class="wrap">
-    <h2>3 frases de la guía, para usar hoy</h2>
-    <p class="lead">A ningún papá le enseñaron qué decir en ese momento. Aquí van tres, gratis.</p>
-    <ul class="fr">
-      <li><p class="e"><small>Ella dice</small>“No quiero hablar.”</p><p class="t"><small>Tú puedes decir</small>“Está bien. Estoy aquí cuando quieras.”</p></li>
-      <li><p class="e"><small>Ella dice</small>“No es justo.”</p><p class="t"><small>Tú puedes decir</small>“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</p></li>
-      <li><p class="e"><small>Ella dice</small>“Déjame en paz.”</p><p class="t"><small>Tú puedes decir</small>“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</p></li>
-    </ul>
-    <p class="mas">La guía trae <b>50 frases como estas</b>, ordenadas por situación, y qué hacer en cada edad, de los 3 a los 17 años.</p>
-    <a class="ver-pack" href="#oferta">Ver qué incluye la guía completa <span aria-hidden="true">↓</span></a>
-  </div>
-</section>
 <section class="s alt" id="oferta">
   <div class="wrap">
     <h2>La guía completa, lista para descargar</h2>
@@ -729,42 +743,17 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   var escV=document.getElementById('escV');
   if(escV){escV.addEventListener('play',once('VioVideo'));}
 
-  /* Frases de ejemplo: la escena abre sola (globo, puntos, respuesta que se escribe). El visitante toca una frase o la escena para ver otra */
-  var hers=[].slice.call(document.querySelectorAll('#hers .her')),
-      yous=[].slice.call(document.querySelectorAll('#yous .rep')),
-      you=document.getElementById('you'), chipsEl=document.getElementById('chips'),
-      tap=document.getElementById('sceneTap'), sr=document.getElementById('srmsg');
-  var txs=yous.map(function(e){return e.querySelector('.tx');}), full=txs.map(function(e){return e.textContent;}), cur=0, timer=null, delay=null, auto=null, autos=0, usuario=false, chips=[];
-  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
-  function partial(el,t,n){el.innerHTML='<span>'+esc(t.slice(0,n))+'</span><span class="rest">'+esc(t.slice(n))+'</span>';}
-  function parar(){clearInterval(timer);clearTimeout(delay);clearTimeout(auto);}
-  function sigue(){
-    clearTimeout(auto);
-    if(usuario||reduce||autos>=3)return;
-    auto=setTimeout(function(){if(usuario||document.hidden)return;autos++;show((cur+1)%hers.length,'auto');},5200);
-  }
-  function show(i,modo){
-    parar();cur=i;
-    hers.forEach(function(e,k){e.classList.toggle('on',k===i);});
-    yous.forEach(function(e,k){e.classList.toggle('on',k===i);txs[k].textContent=full[k];});
-    chips.forEach(function(c,k){c.setAttribute('aria-pressed',k===i?'true':'false');});
-    if(chips[i]&&chipsEl){var x=Math.max(0,chips[i].offsetLeft-20);try{chipsEl.scrollTo({left:x,behavior:reduce?'auto':'smooth'});}catch(e){chipsEl.scrollLeft=x;}}
-    if(modo==='usuario')sr.textContent='Ella dice: '+hers[i].textContent+' Tú puedes decir: '+full[i];
-    if(modo!=='inicio')document.getElementById('hers').style.setProperty('--d','0s');
-    you.classList.remove('typing');
-    txs[i].textContent=full[i];
-  }
-  if(vk!=='A'&&hers.length>1){var h9=hers.pop(),y9=yous.pop();txs.pop();full.pop();h9.parentNode.removeChild(h9);y9.parentNode.removeChild(y9);}
-  if(hers.length&&you){
-    if(chipsEl){
-      hers.forEach(function(h,k){
-        var c=document.createElement('button');c.type='button';c.className='chip';c.textContent=h.getAttribute('data-c')||h.textContent;c.setAttribute('aria-pressed','false');
-        c.addEventListener('click',function(){usuario=true;fb('trackCustom','OtraFrase',{variant:vk,frase:c.textContent});show(k,'usuario');});
-        chipsEl.appendChild(c);chips.push(c);
-      });
-    }
-    if(tap)tap.addEventListener('click',function(){usuario=true;fb('trackCustom','OtraFrase',{variant:vk,frase:'escena'});show((cur+1)%hers.length,'usuario');});
-    show((vk==='A')?hers.length-1:0,'inicio');
+  /* Inicio interactivo: el visitante toca una frase y ve la respuesta de la guía */
+  var qOps=document.getElementById('qOps'),qRes=document.getElementById('qRes'),qOtra=document.getElementById('qOtra');
+  if(qOps&&qRes){
+    [].slice.call(qOps.querySelectorAll('button')).forEach(function(b){b.addEventListener('click',function(){
+      document.getElementById('qE').textContent=b.getAttribute('data-e');
+      document.getElementById('qT').textContent=b.getAttribute('data-t');
+      qOps.hidden=true;qRes.hidden=false;
+      fb('trackCustom','OtraFrase',{variant:vk,frase:b.textContent});
+      try{qRes.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});}catch(e){}
+    });});
+    if(qOtra)qOtra.addEventListener('click',function(){qRes.hidden=true;qOps.hidden=false;});
   }
 
   /* Botón de compra: crea el pedido y lleva directo a Wompi (sin página intermedia).
