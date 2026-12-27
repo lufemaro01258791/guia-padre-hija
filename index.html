@@ -334,7 +334,7 @@ a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 .fr .t small{color:#7A4A00}
 .mas{margin-top:20px;font-size:18px;line-height:1.45;color:var(--noche)}
 #oferta{padding-top:44px}
-#oferta .art{margin:26px auto 0;width:92%}
+#oferta .art{margin:20px auto 0;width:100%}
 #oferta .pcard{margin-top:18px;box-shadow:0 16px 34px rgba(13,43,53,.16)}
 #oferta .p-rows{margin-top:10px}
 #oferta .p-rows li:last-child{border-bottom:0}
@@ -345,6 +345,15 @@ a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 .p-steps li:before{content:counter(ps);position:absolute;left:0;top:6px;width:26px;height:26px;border-radius:50%;background:var(--noche);color:#fff;font-family:var(--display);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
 .p-steps b{font-family:var(--display);color:var(--noche)}
 @media (prefers-reduced-motion:reduce){.hcta .dn{animation:none}}
+
+/* Presentación digital: formato y contenido claros antes del pago. */
+.digital-product{margin:20px auto 0;max-width:580px}
+.digital-product img{width:100%;border-radius:16px;border:1px solid var(--linea);box-shadow:0 10px 24px rgba(13,43,53,.09)}
+.digital-product figcaption{font-size:14px;line-height:1.45;text-align:center;margin:12px auto 0;max-width:420px;color:var(--suave)}
+.digital-product figcaption b{display:block;color:var(--noche)}
+.ver-pack{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;min-height:48px;padding:12px 16px;border:1px solid var(--mar);border-radius:12px;color:var(--noche);font-weight:700;text-decoration:none;background:#fff}
+.ver-pack:focus-visible,.digital-product a:focus-visible{outline:3px solid var(--ambar);outline-offset:4px}
+.pack.pack-digital{width:100%;max-width:580px;border-radius:16px}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -383,7 +392,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     </div>
     <div class="hcta" id="hcta">
       <a class="btn" id="ver" href="#prueba"><span class="bl"><b>Ver 3 frases gratis</b><i>Están aquí abajo, sin pagar nada</i></span><svg class="dn" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M6.8 9.8l5.2 5.2 5.2-5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      <p class="hnote">La guía completa cuesta <b>$24.900 COP</b>, pago único.</p>
+      <p class="hnote"><b>Guía PDF + 5 bonos para imprimir</b><br>$24.900 COP · pago único · para leer en el celular</p>
     </div>
     </div>
 </header>
@@ -398,12 +407,13 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       <li><p class="e"><small>Ella dice</small>“Déjame en paz.”</p><p class="t"><small>Tú puedes decir</small>“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</p></li>
     </ul>
     <p class="mas">La guía trae <b>50 frases como estas</b>, ordenadas por situación, y qué hacer en cada edad, de los 3 a los 17 años.</p>
+    <a class="ver-pack" href="#oferta">Ver qué incluye la guía completa <span aria-hidden="true">↓</span></a>
   </div>
 </section>
 <section class="s alt" id="oferta">
   <div class="wrap">
     <h2>La guía completa, lista para descargar</h2>
-    <div class="art"><a class="mk" href="#muestra" aria-label="Ver páginas de la guía por dentro"><img src="img/crianza-mockup.webp" width="780" height="659" alt="La guía «Criar a mi hija»: portada, páginas por dentro y la guía abierta en un celular" loading="lazy" decoding="async"><span class="mkseal" aria-hidden="true"><b>107</b><i>páginas en total</i></span></a></div>
+    <figure class="digital-product"><a href="#muestra" aria-label="Ver páginas reales de la guía"><img src="img/guia-digital.webp" width="960" height="640" alt="Presentación digital de la guía en una tablet y un celular; la pantalla muestra una página sobre conexión y reparación" loading="lazy" decoding="async"></a><figcaption><b>Es un producto digital en PDF.</b> Lo lees en el celular o la tablet. No se envían libros ni dispositivos físicos.</figcaption></figure>
     <div class="pcard">
       <p class="p-kind">Guía en PDF para papás</p>
       <p class="p-name">«Criar a mi hija»</p>
@@ -523,7 +533,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <section class="s alt" id="recibes">
   <div class="wrap">
     <h2>Esto es lo que recibes: la guía y 5 bonos para imprimir</h2>
-    <img class="pack" src="img/crianza-paquete.jpg" alt="La guía «Criar a mi hija» con sus 5 bonos" width="460" height="460" loading="lazy" decoding="async">
+    <img class="pack pack-digital" src="img/guia-digital.webp" alt="Guía en PDF presentada en tablet y celular; dispositivos no incluidos" width="960" height="640" loading="lazy" decoding="async">
     <ul class="list">
       <li><b>Guía de 68 páginas en 15 capítulos.</b> Páginas tamaño A5, que se leen bien en el celular.</li>
       <li><b>5 bonos de 39 páginas en total.</b> Hojas A4 para imprimir y llenar a mano.</li>
