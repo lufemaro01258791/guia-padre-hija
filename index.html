@@ -314,6 +314,37 @@ a.wa:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 .final a.wa{background:transparent;border-color:#CFE2F6;color:#fff;max-width:440px;margin-left:auto;margin-right:auto}
 .final a.wa svg{stroke:#CFE2F6}
 .fq-wa{margin-top:18px;max-width:440px}
+
+/* embudo: primera pantalla corta, muestra gratis y oferta */
+.hero{padding-bottom:16px}
+.bar{padding:6px 0}
+.hcta .btn{min-height:64px;text-decoration:none}
+.hcta .dn{animation:baja 1.6s ease-in-out infinite}
+@keyframes baja{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+.hnote{margin-top:14px;text-align:center;font-size:14px;line-height:1.35;color:var(--suave)}
+.hnote b{font-family:var(--display);color:var(--noche)}
+.s.prueba{padding:22px 0 44px;background:var(--bruma)}
+.prueba h2{font-size:clamp(23px,6.2vw,32px);margin-bottom:8px}
+.fr{list-style:none;margin-top:18px;display:grid;gap:14px}
+.fr li{background:#fff;border-radius:18px;padding:14px 16px 16px;box-shadow:0 10px 22px rgba(13,43,53,.1);border:1px solid var(--linea)}
+.fr small{display:block;font-family:var(--display);font-style:normal;font-weight:700;font-size:13px;line-height:1.3;margin-bottom:2px}
+.fr .e{font-family:var(--display);font-weight:800;font-size:19px;line-height:1.25;color:var(--noche)}
+.fr .e small{color:var(--suave)}
+.fr .t{margin-top:10px;padding:10px 14px 12px;border-radius:16px 16px 6px 16px;background:var(--mantequilla);font-family:var(--cita);font-style:italic;font-weight:500;font-size:18px;line-height:1.4;color:var(--noche)}
+.fr .t small{color:#7A4A00}
+.mas{margin-top:20px;font-size:18px;line-height:1.45;color:var(--noche)}
+#oferta{padding-top:44px}
+#oferta .art{margin:26px auto 0;width:92%}
+#oferta .pcard{margin-top:18px;box-shadow:0 16px 34px rgba(13,43,53,.16)}
+#oferta .p-rows{margin-top:10px}
+#oferta .p-rows li:last-child{border-bottom:0}
+#oferta .p-price{margin-top:6px;padding-top:14px;border-top:2px solid var(--ambar)}
+#oferta .pcard .btn{margin-top:14px}
+.p-steps{margin:18px 0 0;padding:0;list-style:none;counter-reset:ps}
+.p-steps li{counter-increment:ps;position:relative;padding:7px 0 7px 38px;font-size:15px;line-height:1.42;color:var(--suave)}
+.p-steps li:before{content:counter(ps);position:absolute;left:0;top:6px;width:26px;height:26px;border-radius:50%;background:var(--noche);color:#fff;font-family:var(--display);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.p-steps b{font-family:var(--display);color:var(--noche)}
+@media (prefers-reduced-motion:reduce){.hcta .dn{animation:none}}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
@@ -343,34 +374,91 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
           <div class="stack" id="yous" aria-hidden="true"><p class="rep on"><span class="you-l">Tú puedes decir</span><span class="tx">“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Está bien. Estoy aquí cuando quieras.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Es normal extrañarla. Puedes decírmelo cuando quieras; aquí hay espacio para eso.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Hoy fue un día pesado. ¿Qué fue lo más difícil? ¿Qué salió bien, aunque sea pequeño?”</span></p><p class="rep"><span class="you-l">Tú puedes decir</span><span class="tx">“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</span></p></div>
           <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
         </div>
-        <p class="chat-t">Toca otra frase de ella:</p>
-        <div class="chips" id="chips" role="group" aria-label="Elige una frase para ver qué responder"></div>
         <p class="sr" id="srmsg" aria-live="polite"></p>
       </div>
     </div>
     <div class="hh">
       <h1 id="h1">Qué decirle cuando se enoja</h1>
-      <p class="sub" id="sub">Frases listas, palabra por palabra, y qué hacer en cada edad. Guía para papás con una hija de 3 a 17 años.</p>
+      <p class="sub" id="sub">Frases listas, palabra por palabra, para papás con una hija de 3 a 17 años.</p>
     </div>
     <div class="hcta" id="hcta">
-      <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <p class="fine"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Descarga al instante</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nequi, PSE o tarjeta</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantía de 7 días</span></p>
+      <a class="btn" id="ver" href="#prueba"><span class="bl"><b>Ver 3 frases gratis</b><i>Están aquí abajo, sin pagar nada</i></span><svg class="dn" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M6.8 9.8l5.2 5.2 5.2-5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <p class="hnote">La guía completa cuesta <b>$24.900 COP</b>, pago único.</p>
     </div>
-    <div class="art" id="art">
-      <a class="mk" href="#muestra" aria-label="Ver páginas de la guía por dentro">
-        <img src="img/crianza-mockup.webp" width="780" height="659" alt="La guía «Criar a mi hija»: portada, páginas por dentro y la guía abierta en un celular" fetchpriority="high" decoding="async">
-        <span class="mkseal" aria-hidden="true"><b>107</b><i>páginas en total</i></span>
-      </a>
     </div>
-  </div>
 </header>
 
-<section class="s prob" id="problema">
+<section class="s prueba" id="prueba">
   <div class="wrap">
-    <h2>A ningún papá le enseñaron qué decir en ese momento</h2>
-    <p>Un portazo. Un «déjame en paz». Un silencio largo en la mesa. Ahí lo primero que sale suele ser un regaño o un «no es para tanto», y la conversación se cierra.</p>
-    <p>No es falta de cariño: es que nadie nos dio las palabras. Esta guía las trae escritas, por situación y por edad, para abrirla en el celular justo cuando hace falta.</p>
-    <p class="quote"><small>Ella dice «No quiero hablar». Tú puedes decir</small>“Está bien. Estoy aquí cuando quieras.”</p>
+    <h2>3 frases de la guía, para usar hoy</h2>
+    <p class="lead">A ningún papá le enseñaron qué decir en ese momento. Aquí van tres, gratis.</p>
+    <ul class="fr">
+      <li><p class="e"><small>Ella dice</small>“No quiero hablar.”</p><p class="t"><small>Tú puedes decir</small>“Está bien. Estoy aquí cuando quieras.”</p></li>
+      <li><p class="e"><small>Ella dice</small>“No es justo.”</p><p class="t"><small>Tú puedes decir</small>“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”</p></li>
+      <li><p class="e"><small>Ella dice</small>“Déjame en paz.”</p><p class="t"><small>Tú puedes decir</small>“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”</p></li>
+    </ul>
+    <p class="mas">La guía trae <b>50 frases como estas</b>, ordenadas por situación, y qué hacer en cada edad, de los 3 a los 17 años.</p>
+  </div>
+</section>
+<section class="s alt" id="oferta">
+  <div class="wrap">
+    <h2>La guía completa, lista para descargar</h2>
+    <div class="art"><a class="mk" href="#muestra" aria-label="Ver páginas de la guía por dentro"><img src="img/crianza-mockup.webp" width="780" height="659" alt="La guía «Criar a mi hija»: portada, páginas por dentro y la guía abierta en un celular" loading="lazy" decoding="async"><span class="mkseal" aria-hidden="true"><b>107</b><i>páginas en total</i></span></a></div>
+    <div class="pcard">
+      <p class="p-kind">Guía en PDF para papás</p>
+      <p class="p-name">«Criar a mi hija»</p>
+      <ul class="p-rows">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l3 3v13H6z"/><path d="M9 11h6M9 15h6"/></svg><span><b>Guía de 68 páginas, 15 capítulos</b>Qué decir y qué hacer, por situación y por edad. Se lee bien en el celular.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2"/><path d="M7 14h10v6H7z"/></svg><span><b>5 bonos para imprimir</b>Las 50 frases, rutinas, actividades y más: 39 páginas.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Garantía de 7 días</b>Si no es lo que esperabas, te devolvemos tu dinero.</span></li>
+      </ul>
+      <div class="p-price"><span class="p-big">$24.900<small>COP</small></span><p class="p-note"><b>Pago único.</b> Sin suscripción.</p></div>
+      <button class="btn" id="btn1" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <ol class="p-steps">
+        <li><b>Tocas el botón</b> y se abre Wompi, la pasarela de pagos de Bancolombia.</li>
+        <li><b>Pagas</b> con Nequi, Bancolombia, PSE o tarjeta.</li>
+        <li><b>La descargas al instante</b> en tu celular. También llega a tu correo.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="s" id="muestra">
+  <div class="wrap">
+    <h2>Mírala por dentro antes de decidir</h2>
+    <p class="lead">Esto es parte del capítulo 7. Cada tema trae listas, pasos y frases que puedes usar tal cual.</p>
+    <div class="sheet">
+      <h3>El kit de la primera menstruación</h3>
+      <p class="src">Capítulo 7, página 29</p>
+      <p>Prepara dos: uno para la mochila y otro para el baño de la casa. Que lo vea con tiempo, que sepa dónde está y que lo sienta como algo suyo.</p>
+      <svg class="kit" viewBox="0 0 600 300" role="img" aria-label="Dibujo del kit: neceser, toallas higiénicas, ropa interior de repuesto, bolsa de agua tibia y una nota">
+        <rect width="600" height="300" fill="#FDE9E3"/>
+        <g stroke="#12295B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M36 104h190l16 160a14 14 0 0 1-14 16H34a14 14 0 0 1-14-16z" fill="#2F8F83"/>
+          <path d="M32 104q99-52 198 0" fill="none"/><path d="M36 134h190" stroke="#fff" stroke-dasharray="10 12"/>
+          <circle cx="131" cy="200" r="34" fill="#FCE79A"/>
+          <path d="M131 217c-20-13-18-31-8-31 5 0 8 4 8 7 0-3 3-7 8-7 10 0 12 18-8 31z" fill="#E4674C" stroke="none"/>
+          <g transform="rotate(-9 300 90)"><rect x="268" y="28" width="64" height="128" rx="32" fill="#fff"/><path d="M268 72l-22 12v18l22 12M332 72l22 12v18l-22 12" fill="#fff"/><path d="M286 54v76M314 54v76" stroke="#E4674C" stroke-dasharray="4 10"/></g>
+          <g transform="rotate(7 312 226)"><path d="M250 190h124l-6 30q-36 6-44 52h-24q-8-46-44-52z" fill="#C9B8EE"/><path d="M252 204h120" stroke="#fff"/></g>
+          <g transform="rotate(5 450 92)"><path d="M424 30h52v20l24 18v92a16 16 0 0 1-16 16h-68a16 16 0 0 1-16-16V68l24-18z" fill="#E4674C"/><rect x="420" y="18" width="60" height="16" rx="6" fill="#12295B"/><path d="M420 96h60M420 118h60M420 140h60" stroke="#fff" stroke-opacity=".7"/></g>
+          <g transform="rotate(-6 492 236)"><rect x="420" y="196" width="150" height="86" rx="4" fill="#FCE79A"/><path d="M438 222h112M438 240h94M438 258h66" stroke="#12295B" stroke-width="4"/></g>
+        </g>
+      </svg>
+      <ul class="check">
+        <li>Toallas higiénicas, con alas, de tamaño regular y una más larga para la noche.</li>
+        <li>Dos mudas de ropa interior de repuesto, de color oscuro.</li>
+        <li>Una bolsa pequeña resellable para la ropa manchada.</li>
+        <li>Bolsitas o papel para desechar la toalla usada.</li>
+        <li>Un neceser o bolsita opaca que quepa en la mochila.</li>
+        <li>Bolsa de agua tibia o compresa térmica para los cólicos (para la casa).</li>
+        <li>Una nota tuya adentro: “Estoy orgulloso de ti. Si necesitas algo, solo dímelo.”</li>
+      </ul>
+      <p class="quote"><small>Lo primero que le dices</small>“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</p>
+    </div>
+    <div class="pages" aria-label="Páginas de la guía">
+      <figure><img src="img/crianza-pag-etapas.jpg" alt="Página de la guía con la tabla de lo que pasa en cada etapa de 3 a 12 años" width="583" height="825"><figcaption>Tu hija por etapas: qué pasa y qué necesita de ti.</figcaption></figure>
+      <figure><img src="img/crianza-pag-conexion.jpg" alt="Página de la guía con tres momentos de conexión al día y cómo reparar" width="583" height="825"><figcaption>Tres momentos de conexión al día.</figcaption></figure>
+      <figure><img src="img/crianza-pag-menstruacion.jpg" alt="Página de la guía con cómo explicar la menstruación en palabras sencillas" width="583" height="825"><figcaption>Cómo explicar la menstruación en palabras sencillas.</figcaption></figure>
+    </div>
   </div>
 </section>
 <section class="s alt" id="situacion">
@@ -420,45 +508,6 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <p class="small escv-c">Escena creada con IA. Toca para verla con sonido.</p>
   </div>
 </section>
-<section class="s alt" id="muestra">
-  <div class="wrap">
-    <h2>Mírala por dentro antes de decidir</h2>
-    <p class="lead">Esto es parte del capítulo 7. Cada tema trae listas, pasos y frases que puedes usar tal cual.</p>
-    <div class="sheet">
-      <h3>El kit de la primera menstruación</h3>
-      <p class="src">Capítulo 7, página 29</p>
-      <p>Prepara dos: uno para la mochila y otro para el baño de la casa. Que lo vea con tiempo, que sepa dónde está y que lo sienta como algo suyo.</p>
-      <svg class="kit" viewBox="0 0 600 300" role="img" aria-label="Dibujo del kit: neceser, toallas higiénicas, ropa interior de repuesto, bolsa de agua tibia y una nota">
-        <rect width="600" height="300" fill="#FDE9E3"/>
-        <g stroke="#12295B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-          <path d="M36 104h190l16 160a14 14 0 0 1-14 16H34a14 14 0 0 1-14-16z" fill="#2F8F83"/>
-          <path d="M32 104q99-52 198 0" fill="none"/><path d="M36 134h190" stroke="#fff" stroke-dasharray="10 12"/>
-          <circle cx="131" cy="200" r="34" fill="#FCE79A"/>
-          <path d="M131 217c-20-13-18-31-8-31 5 0 8 4 8 7 0-3 3-7 8-7 10 0 12 18-8 31z" fill="#E4674C" stroke="none"/>
-          <g transform="rotate(-9 300 90)"><rect x="268" y="28" width="64" height="128" rx="32" fill="#fff"/><path d="M268 72l-22 12v18l22 12M332 72l22 12v18l-22 12" fill="#fff"/><path d="M286 54v76M314 54v76" stroke="#E4674C" stroke-dasharray="4 10"/></g>
-          <g transform="rotate(7 312 226)"><path d="M250 190h124l-6 30q-36 6-44 52h-24q-8-46-44-52z" fill="#C9B8EE"/><path d="M252 204h120" stroke="#fff"/></g>
-          <g transform="rotate(5 450 92)"><path d="M424 30h52v20l24 18v92a16 16 0 0 1-16 16h-68a16 16 0 0 1-16-16V68l24-18z" fill="#E4674C"/><rect x="420" y="18" width="60" height="16" rx="6" fill="#12295B"/><path d="M420 96h60M420 118h60M420 140h60" stroke="#fff" stroke-opacity=".7"/></g>
-          <g transform="rotate(-6 492 236)"><rect x="420" y="196" width="150" height="86" rx="4" fill="#FCE79A"/><path d="M438 222h112M438 240h94M438 258h66" stroke="#12295B" stroke-width="4"/></g>
-        </g>
-      </svg>
-      <ul class="check">
-        <li>Toallas higiénicas, con alas, de tamaño regular y una más larga para la noche.</li>
-        <li>Dos mudas de ropa interior de repuesto, de color oscuro.</li>
-        <li>Una bolsa pequeña resellable para la ropa manchada.</li>
-        <li>Bolsitas o papel para desechar la toalla usada.</li>
-        <li>Un neceser o bolsita opaca que quepa en la mochila.</li>
-        <li>Bolsa de agua tibia o compresa térmica para los cólicos (para la casa).</li>
-        <li>Una nota tuya adentro: “Estoy orgulloso de ti. Si necesitas algo, solo dímelo.”</li>
-      </ul>
-      <p class="quote"><small>Lo primero que le dices</small>“Gracias por contármelo. Es normal, estás bien, y vamos a ver qué necesitas.”</p>
-    </div>
-    <div class="pages" aria-label="Páginas de la guía">
-      <figure><img src="img/crianza-pag-etapas.jpg" alt="Página de la guía con la tabla de lo que pasa en cada etapa de 3 a 12 años" width="583" height="825"><figcaption>Tu hija por etapas: qué pasa y qué necesita de ti.</figcaption></figure>
-      <figure><img src="img/crianza-pag-conexion.jpg" alt="Página de la guía con tres momentos de conexión al día y cómo reparar" width="583" height="825"><figcaption>Tres momentos de conexión al día.</figcaption></figure>
-      <figure><img src="img/crianza-pag-menstruacion.jpg" alt="Página de la guía con cómo explicar la menstruación en palabras sencillas" width="583" height="825"><figcaption>Cómo explicar la menstruación en palabras sencillas.</figcaption></figure>
-    </div>
-  </div>
-</section>
 <section class="s" id="edades">
   <div class="wrap">
     <h2>Lo que necesita a los 5 no es lo que necesita a los 13</h2>
@@ -502,15 +551,6 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <p class="total">68 páginas de guía + 39 de bonos = 107 páginas</p>
   <button class="btn cta" id="btn3" type="button"><span class="bl"><b>Quiero la guía</b><i>$24.900 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <p class="small" style="margin-top:12px">Pagas en Wompi con Nequi, Bancolombia, PSE o tarjeta.</p>
-  </div>
-</section>
-<section class="s guar-s">
-  <div class="wrap guar">
-    <div class="seal"><b>7</b><span>días</span></div>
-    <div>
-      <h2>Garantía de 7 días</h2>
-      <p>Si no es lo que esperabas, escríbenos por WhatsApp dentro de los primeros 7 días y te devolvemos tu dinero.</p>
-    </div>
   </div>
 </section>
 <section class="s alt" id="como">
@@ -756,10 +796,11 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 
   /* Botón fijo en el celular: aparece cuando el primer botón sale de pantalla y se oculta en el cierre */
   var st=document.getElementById('sticky'),b1=document.getElementById('btn1'),fin=document.getElementById('final');
-  var state={hero:true,fin:false};
-  function upd(){st.classList.toggle('show',!state.hero&&!state.fin);}
+  var state={hero:true,of:false,fin:false};
+  function upd(){st.classList.toggle('show',!state.hero&&!state.of&&!state.fin);}
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){state.hero=es[0].isIntersecting;upd();},{threshold:.5}).observe(b1);
+    new IntersectionObserver(function(es){state.hero=es[0].isIntersecting;upd();},{threshold:0}).observe(document.querySelector('header.hero'));
+    new IntersectionObserver(function(es){state.of=es[0].isIntersecting;upd();},{threshold:.5}).observe(b1);
     new IntersectionObserver(function(es){state.fin=es[0].isIntersecting;upd();},{threshold:.15}).observe(fin);
   }else{st.classList.add('show');}
 })();
