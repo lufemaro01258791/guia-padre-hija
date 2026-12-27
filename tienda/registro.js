@@ -85,7 +85,7 @@
       ultimaAccion=Date.now();
       var alto=document.documentElement.scrollHeight,p=Math.min(100,Math.round((window.pageYOffset+window.innerHeight)/alto*100));
       if(p>sc)sc=p;
-      if(pag==='venta')[50,75,100].forEach(function(h){if(sc>=h-(h===100?3:0)&&!hitos[h]){hitos[h]=1;anotar('scroll','',h+' %');}});
+      if(pag==='venta')[10,25,50,75,100].forEach(function(h){if(sc>=h-(h===100?3:0)&&!hitos[h]){hitos[h]=1;anotar('scroll','',h+' %');}});
     }
     window.addEventListener('scroll',mover,{passive:true});
     ['pointerdown','keydown','touchstart'].forEach(function(n){window.addEventListener(n,function(){ultimaAccion=Date.now();},{passive:true});});
