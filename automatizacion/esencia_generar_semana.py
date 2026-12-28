@@ -143,9 +143,10 @@ non-stereotyped human representation. Output image only."""
     raw = base64.b64decode(image_data)
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_bytes(raw)
-    # Mantener imagen limpia: el texto visual se conserva como metadato para diseño posterior.
-    with Image.open(destination) as im:
-        im = im.convert("RGB")
+    # La frase visual SIEMPRE queda integrada en la imagen final (no solo en el caption).
+    # Se compone en una zona segura inferior, con ajuste automático para evitar recortes.
+    with Image.open(destination) as source:
+        im = source.convert("RGB")
         target_ratio = 4 / 5
         ratio = im.width / im.height
         if ratio > target_ratio:
@@ -156,43 +157,73 @@ non-stereotyped human representation. Output image only."""
             nh = int(im.width / target_ratio)
             top = (im.height - nh) // 2
             im = im.crop((0, top, im.width, top + nh))
-        im = im.resize((1080, 1350))
+        im = im.resize((1080, 1350), Image.Resampling.LANCZOS)
         draw = ImageDraw.Draw(im, "RGBA")
-        words = visual_text.split()
-        lines, line = [], []
-        for word in words:
-            test = " ".join(line + [word])
-            if len(test) > 29 and line:
-                lines.append(" ".join(line)); line = [word]
-            else:
-                line.append(word)
-        if line: lines.append(" ".join(line))
+        phrase = " ".join(str(visual_text).split()).strip()
+        if not phrase:
+            raise RuntimeError("La publicación no tiene frase visual; se cancela para no publicar una imagen sin texto.")
         font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
         bold_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
-        try:
-            font = ImageFont.truetype(bold_path if visual_format == "infografia_bn" else font_path, 66)
-        except OSError:
-            font = ImageFont.load_default()
-        heights = [draw.textbbox((0,0), s, font=font)[3] for s in lines]
-        block_h = sum(heights) + max(0, len(lines)-1)*18
-        y = int(1350 * 0.70 - block_h/2)
-        pad = 30
-        max_w = max(draw.textbbox((0,0), s, font=font)[2] for s in lines)
-        x0, y0 = max(45, (1080-max_w)//2-pad), y-pad
-        x1, y1 = min(1035, (1080+max_w)//2+pad), y+block_h+pad
+        font_file = bold_path if visual_format == "infografia_bn" else font_path
+        max_text_width = 900
+        max_block_height = 410
+        chosen = None
+        for size in range(68, 39, -2):
+            try:
+                font = ImageFont.truetype(font_file, size)
+            except OSError:
+                font = ImageFont.load_default()
+            lines, current = [], ""
+            for word in phrase.split():
+                candidate = f"{current} {word}".strip()
+                if current and draw.textbbox((0, 0), candidate, font=font)[2] > max_text_width:
+                    lines.append(current)
+                    current = word
+                else:
+                    current = candidate
+            if current:
+                lines.append(current)
+            boxes = [draw.textbbox((0, 0), line, font=font) for line in lines]
+            heights = [box[3] - box[1] for box in boxes]
+            line_gap = max(10, int(size * 0.22))
+            block_h = sum(heights) + line_gap * max(0, len(lines) - 1)
+            widest = max((box[2] - box[0] for box in boxes), default=0)
+            if widest <= max_text_width and block_h <= max_block_height:
+                chosen = (font, lines, heights, line_gap, block_h, widest)
+                break
+        if chosen is None:
+            raise RuntimeError("La frase visual no cabe en el área segura; se cancela la creatividad.")
+        font, lines, heights, line_gap, block_h, widest = chosen
+        pad_x, pad_y = 42, 34
+        panel_w = min(1000, widest + 2 * pad_x)
+        panel_h = block_h + 2 * pad_y
+        panel_x = (1080 - panel_w) // 2
+        panel_y = 1350 - 105 - panel_h
+        panel_y = max(560, panel_y)
+        panel_box = (panel_x, panel_y, panel_x + panel_w, panel_y + panel_h)
         if visual_format == "infografia_bn":
-            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(255,255,255,220))
-            fill, shadow = (20,20,20,255), None
+            draw.rounded_rectangle(panel_box, radius=26, fill=(255, 255, 255, 238), outline=(25, 25, 25, 220), width=3)
+            fill, shadow = (18, 18, 18, 255), None
         else:
-            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(0,0,0,115))
-            fill, shadow = (255,255,255,255), (0,0,0,150)
-        for s, h in zip(lines, heights):
-            w = draw.textbbox((0,0), s, font=font)[2]
-            x = (1080-w)//2
-            if shadow: draw.text((x+2,y+3), s, font=font, fill=shadow)
-            draw.text((x,y), s, font=font, fill=fill)
-            y += h+18
-        im.save(destination, "JPEG", quality=92, optimize=True)
+            draw.rounded_rectangle(panel_box, radius=26, fill=(0, 0, 0, 178), outline=(255, 255, 255, 90), width=2)
+            fill, shadow = (255, 255, 255, 255), (0, 0, 0, 190)
+        y = panel_y + pad_y
+        for line, height in zip(lines, heights):
+            box = draw.textbbox((0, 0), line, font=font)
+            x = (1080 - (box[2] - box[0])) // 2
+            if shadow:
+                draw.text((x + 2, y + 3 - box[1]), line, font=font, fill=shadow)
+            draw.text((x, y - box[1]), line, font=font, fill=fill)
+            y += height + line_gap
+        # Firma editorial discreta para dar consistencia de marca.
+        signature = "ESENCIA DE HOY"
+        try:
+            small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 19)
+        except OSError:
+            small = ImageFont.load_default()
+        sw = draw.textbbox((0, 0), signature, font=small)[2]
+        draw.text(((1080 - sw) // 2, 1298), signature, font=small, fill=(255, 255, 255, 220) if visual_format != "infografia_bn" else (25, 25, 25, 220))
+        im.save(destination, "JPEG", quality=94, optimize=True)
 
 def main():
     start = next_monday()
