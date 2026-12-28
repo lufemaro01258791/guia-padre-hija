@@ -26,8 +26,25 @@ def next_monday():
     today = dt.datetime.now(TZ).date()
     return today + dt.timedelta(days=(7 - today.weekday()) % 7 or 7)
 
+def metrics_context():
+    folder = OUT / "metricas"
+    if not folder.exists():
+        return "Todavía no hay informes históricos."
+    reports = sorted(folder.glob("*.json"))[-3:]
+    if not reports:
+        return "Todavía no hay informes históricos."
+    chunks = []
+    for path in reports:
+        try:
+            data = json.loads(path.read_text("utf-8"))
+            chunks.append({"file": path.name, "posts": data.get("posts", {}), "warnings": data.get("warnings", [])})
+        except Exception:
+            continue
+    return json.dumps(chunks, ensure_ascii=False)[:12000] or "No hay métricas legibles."
+
 def ask_openai(start):
     client = OpenAI()
+    learning = metrics_context()
     prompt = f"""Planifica siete publicaciones originales, una diaria a las 08:00 America/Bogota,
 desde {start.isoformat()}, en orden de lunes a domingo. Reparte los formatos visuales {VISUALS}
 y evita repetir el tema principal de la semana anterior si está en el archivo de historial.
@@ -38,7 +55,7 @@ conversation_question, alt_text, hashtags (lista de 3 a 6).
 No inventes estadísticas ni afirmaciones médicas/psicológicas. La imagen debe ser vertical 4:5,
 legible en móvil y coherente con la frase. La pregunta debe invitar conversación genuina.
 Devuelve exclusivamente JSON con clave posts que contenga exactamente siete elementos.
-ESTILO Y REGLAS: {STYLE}"""
+MÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusiones): {learning}\nESTILO Y REGLAS: {STYLE}\nUsa métricas solo para formular hipótesis prudentes; alterna formatos y no repitas el tema ganador automáticamente."""
     resp = client.responses.create(
         model=OPENAI_MODEL,
         instructions="Eres el director editorial y copywriter principal de Esencia de hoy. Devuelve JSON válido, sin Markdown.",
