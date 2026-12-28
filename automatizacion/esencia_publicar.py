@@ -59,9 +59,9 @@ def main():
     state=json.loads(STATE.read_text("utf-8")) if STATE.exists() else {}
     for p in cal:
         due=dt.datetime.fromisoformat(p["date"]+"T"+p["time"]).replace(tzinfo=TZ)
-        if due>now or p.get("status") not in ("ready","published"): continue
-        if now-due>dt.timedelta(hours=36) and p["id"] not in state:
-            print(f"SKIP {p['id']}: vencida más de 36 horas"); continue
+        if due.date()!=now.date() or due>now or p.get("status") not in ("ready","published"): continue
+        if now-due>dt.timedelta(hours=12) and p["id"] not in state:
+            print(f"SKIP {p['id']}: fuera de la ventana diaria de publicación"); continue
         url=image_url(p["image"])
         s=state.setdefault(p["id"],{})
         if not s.get("facebook"):
