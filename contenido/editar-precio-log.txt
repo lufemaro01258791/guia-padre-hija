@@ -1,44 +1,44 @@
-Modo: listar
-[R01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AJWli4HI73tEHfx5w7xrdLu"}}
-[V02] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"A0odSGeBKNMnJV1QIV1mTTu"}}
-[P01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AsQ2GDXWyhefAbzFIW9PEWK"}}
-[A01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AlqWwcAe_s1Vo9N7PcHsArY"}}
+Modo: aplicar
+[R01] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"A9DI16-KXJ2YEKE87Rm8iix"}}
+[V02] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"AUA1GZIQ_KUDcNJvSXD5anq"}}
+[P01] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"A3k4y9H7mXw5UtO8W_4kgoE"}}
+[A01] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"AIQC6WZKvCGACLhqkT53xkG"}}
 [A01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18083641571766716)
-[N01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AihFCmJPgORCNa5_xm50Jx9"}}
+[N01] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"Aq7MRt86iKs3nlwweebaRx7"}}
 [N01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17918011362398492)
-[C21] FB tiene el precio viejo (se editaría)
-[C21] FB comentario con precio viejo (se editaría)
+[C21] FB editado y verificado
+[C21] FB comentario editado
 [C21] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113079884339499)
-[N02] FB tiene el precio viejo (se editaría)
+[N02] FB editado y verificado
 [N02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18103278368106758)
-[N15] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"A2lu6l2H4mi1jas-RtfZ9_P"}}
+[N15] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"AZ7dUxKZhHCj7wi21ckZvI6"}}
 [N15] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17887183110534912)
-[X01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AxjR-NEL12CTC333QNosZ6E"}}
+[X01] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"ASEoYT6lqdEK5U9SfGdEtt-"}}
 [X01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18130319572935093)
-[X09] FB tiene el precio viejo (se editaría)
+[X09] FB editado y verificado
 [X09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18139992706673363)
-[Y06] FB tiene el precio viejo (se editaría)
+[Y06] FB editado y verificado
 [Y06] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18125234557954160)
-[N03] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AB6Nq12eTzL-uxyITCh_fcD"}}
+[N03] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"AHcBVmuSQHEG2kLe6aAnJqW"}}
 [N03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18124570427106190)
-[X02] FB tiene el precio viejo (se editaría)
+[X02] FB editado y verificado
 [X02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113054861202417)
-[Y01] FB tiene el precio viejo (se editaría)
+[Y01] FB editado y verificado
 [Y01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17964033414017214)
-[N04] FB tiene el precio viejo (se editaría)
+[N04] FB editado y verificado
 [N04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18168015445500643)
-[X03] FB tiene el precio viejo (se editaría)
-[X03] FB comentario con precio viejo (se editaría)
+[X03] FB editado y verificado
+[X03] FB comentario editado
 [X03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18400106689163317)
-[C09] FB tiene el precio viejo (se editaría)
-[C09] FB comentario con precio viejo (se editaría)
+[C09] FB editado y verificado
+[C09] FB comentario editado
 [C09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18123583781009297)
-[Y02] FB tiene el precio viejo (se editaría)
+[Y02] FB editado y verificado
 [Y02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113820491264658)
-[N05] FB tiene el precio viejo (se editaría)
+[N05] FB editado y verificado
 [N05] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18591114304077307)
-[R10] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AVPqfalN3gtIKhjrXW3iEmA"}}
-[X04] FB tiene el precio viejo (se editaría)
-[X04] FB comentario con precio viejo (se editaría)
+[R10] FB error al leer: HTTP 400: {"error":{"message":"(#12) name is deprecated for versions v2.5 and higher","type":"OAuthException","code":12,"fbtrace_id":"AtA802DypPFFA_e5un1N1Nc"}}
+[X04] FB editado y verificado
+[X04] FB comentario editado
 [X04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18119774072336959)
-RESUMEN {"fb_con_precio": 12, "fb_editados": 0, "fb_fallos": 9, "fbc_editados": 0, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
+RESUMEN {"fb_con_precio": 12, "fb_editados": 12, "fb_fallos": 9, "fbc_editados": 4, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
