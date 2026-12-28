@@ -1,0 +1,16 @@
+{
+  "id": "calma-mental",
+  "marca": "Esencia de Hoy · Guía digital en PDF",
+  "titulo_html": "¿Tu cabeza no <mark>se apaga</mark><br>de noche?",
+  "subtitulo": "10 ejercicios de 1 a 15 minutos para hacer una pausa",
+  "imagen": "calma-mental/img/portada.jpg",
+  "encuadre": "50% 50%",
+  "incluye": ["24 tarjetas de calma de 1 minuto", "Ritual de la noche y registro de sueño", "Plan de 21 días", "5 bonos para imprimir"],
+  "etiqueta_precio": "Precio de lanzamiento",
+  "precio": "$9.000",
+  "antes": "$19.900",
+  "condiciones": ["Pago único", "Descarga al instante", "Garantía de 7 días"],
+  "cta": "Compra en el link del perfil",
+  "whatsapp": "311 708 2179",
+  "aviso": "Material educativo. No reemplaza a un profesional de la salud."
+}
