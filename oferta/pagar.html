@@ -50,7 +50,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <section class="card" aria-label="Precio">
     <p class="p">$9.000<small> COP · pago único</small></p>
     <p class="n">Precio de lanzamiento (antes $24.900). <b>Recibes la guía completa y los 5 bonos.</b></p>
-    <button class="btn" id="ir" type="button">Pagar $9.000 con Wompi</button>
+    <button class="btn" id="ir" type="button">Pagar $9.000</button>
     <p class="err" id="err" role="alert" hidden></p>
   </section>
 
@@ -66,7 +66,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <section class="card" aria-label="Cómo pagas y recibes">
     <h2>Cómo pagas y cómo la recibes</h2>
     <ol>
-      <li>Toca <b>«Pagar $9.000 con Wompi»</b>. Wompi es la pasarela de pagos de Bancolombia.</li>
+      <li>Toca <b>«Pagar $9.000»</b>. Se abre Wompi, la pasarela de pagos de Bancolombia.</li>
       <li>Elige cómo pagar: Nequi, Bancolombia, PSE o tarjeta. En esa pantalla verás «Pago a ESENCIA DE HOY» por $9.000: es el nombre de nuestra tienda.</li>
       <li>Cuando salga <b>«Pago aprobado»</b>, toca <b>«Volver al comercio»</b>. Ahí descargas la guía y los 5 bonos al instante, con un paso a paso para abrirlos.</li>
     </ol>
@@ -96,9 +96,9 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   fb('track','PageView');
   fb('track','ViewContent',prod);
   try{tt('ViewContent');}catch(e){}
-  function falla(msg){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000 con Wompi';err.hidden=false;err.textContent=msg;}
+  function falla(msg){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000';err.hidden=false;err.textContent=msg;}
   btn.addEventListener('click',function(){
-    if(yendo)return;yendo=true;err.hidden=true;btn.disabled=true;btn.textContent='Abriendo Wompi…';
+    if(yendo)return;yendo=true;err.hidden=true;btn.disabled=true;btn.textContent='Abriendo el pago…';
     fb('track','InitiateCheckout',prod);
     try{tt('ClickButton');tt('AddToCart');tt('InitiateCheckout');}catch(e){}
     var plazo=setTimeout(function(){falla('Está tardando más de lo normal. Toca otra vez o escríbenos por WhatsApp.');},12000);
@@ -112,7 +112,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       })
       .catch(function(){clearTimeout(plazo);falla('No pudimos conectar. Revisa tu internet y toca otra vez.');});
   });
-  window.addEventListener('pageshow',function(e){if(e.persisted){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000 con Wompi';}});
+  window.addEventListener('pageshow',function(e){if(e.persisted){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000';}});
 })();
 </script>
 <script src="/guia-padre-hija/tienda/registro.js" defer></script>

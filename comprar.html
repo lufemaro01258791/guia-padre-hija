@@ -102,14 +102,14 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 </header>
 
 <main class="wrap">
-  <p class="pagar"><button class="btn" id="pagar" type="button"><span class="bl"><b>Pagar con Wompi</b><i>$9.000 COP · pago único</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
+  <p class="pagar"><button class="btn" id="pagar" type="button"><span class="bl"><b>Pagar $9.000</b><i>Nequi, Bancolombia, Davivienda o tarjeta</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>
   <p class="small" id="estado" role="status" style="margin-top:0"></p>
-  <p class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro en Wompi. Garantía de 7 días.</p>
+  <p class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pago seguro. Garantía de 7 días.</p>
   <p class="small" style="margin:2px 0 18px;text-align:center">Al terminar el pago, toca <strong>«Volver al comercio»</strong> para ver tu descarga.</p>
   <section class="box">
     <h2>Así recibes tu guía</h2>
     <ol class="steps">
-      <li>Pagas de forma segura en Wompi con Nequi, Bancolombia, PSE o tarjeta.</li>
+      <li>Pagas de forma segura con Nequi, Bancolombia, Daviplata, PSE (Davivienda y otros bancos) o tarjeta débito o crédito.</li>
       <li>Cuando veas <strong>«¡Pago aprobado!»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de Wompi.</li>
       <li>Ahí aparece la descarga de tu guía y de los 5 bonos. <strong>Guarda esa página en favoritos</strong> o cópiate el enlace que te mostramos.</li>
     </ol>
@@ -131,7 +131,7 @@ document.getElementById('pagar').addEventListener('click',function(){
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})
   }).then(function(r){return r.json();}).then(function(j){
     if(j.checkout_url){
-      e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';
+      e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a pagar… Recuerda tocar «Volver al comercio» al terminar.';
       try{tt('PlaceAnOrder');}catch(x){}
       setTimeout(function(){location.href=j.checkout_url;},400);
     }else{e.textContent=j.error||'No se pudo crear el pedido.';b.disabled=false;}

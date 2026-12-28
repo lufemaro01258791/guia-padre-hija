@@ -36,10 +36,10 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <body>
 <main class="c">
   <div class="sp" id="sp" aria-hidden="true"></div>
-  <h1 id="t">Te llevamos a pagar en Wompi</h1>
+  <h1 id="t">Te llevamos a pagar</h1>
   <p class="p">$9.000<small> COP · pago único</small></p>
   <p id="estado" role="status">Preparando tu pedido…</p>
-  <button class="btn" id="ir" type="button">Ir a pagar con Wompi</button>
+  <button class="btn" id="ir" type="button">Ir a pagar</button>
   <p class="err" id="err" hidden></p>
   <p class="n">Paga con Nequi, Bancolombia, PSE o tarjeta. Cuando salga <b>«Pago aprobado»</b>, toca <b>«Volver al comercio»</b> para descargar tu guía y los 5 bonos.</p>
   <p class="n">Garantía de 7 días · <a href="./">Ver la página de la guía</a></p>
@@ -58,7 +58,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   function respaldo(){location.replace('comprar.html'+location.search);}
   var estado=document.getElementById('estado'),btn=document.getElementById('ir'),sp=document.getElementById('sp'),err=document.getElementById('err');
   var url='',yendo=false,fin=false;
-  function ir(u){if(yendo)return;yendo=true;estado.textContent='Abriendo Wompi…';try{tt('PlaceAnOrder');}catch(e){}setTimeout(function(){location.href=u;},400);}
+  function ir(u){if(yendo)return;yendo=true;estado.textContent='Abriendo el pago…';try{tt('PlaceAnOrder');}catch(e){}setTimeout(function(){location.href=u;},400);}
   function falla(msg){
     if(fin)return;fin=true;sp.style.display='none';
     estado.textContent='';err.hidden=false;err.textContent=msg;
