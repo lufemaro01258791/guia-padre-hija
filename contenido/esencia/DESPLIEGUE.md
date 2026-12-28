@@ -11,7 +11,7 @@
 ## Horarios
 Todos los horarios se interpretan en America/Bogota:
 - Domingo 18:00: preparar siete publicaciones de la semana siguiente.
-- Diario 08:05: publicar el contenido que vence a las 08:00.
+- Diario 08:05–13:05: publicar el contenido que vence a las 08:00 y reintentar solo la red pendiente si hubo un fallo.
 - Cada cinco días: recoger métricas disponibles.
 GitHub Actions puede retrasar cron; 08:05 es objetivo aproximado, no garantía al minuto.
 
@@ -42,7 +42,7 @@ Los secretos de Meta pueden ya existir por el publicador actual; comprobarlos an
 ## Seguridad y límites
 - La generación semanal reemplaza únicamente la semana coincidente; no toca el calendario comercial `contenido/calendario.json`.
 - El publicador mantiene `estado_publicacion.json` e identifica publicaciones por ID; si una red falla, conserva el éxito de la otra y reintenta solo la pendiente.
-- No publica piezas vencidas más de 36 horas sin intervención.
+- Solo publica la pieza del día y deja una ventana de reintento de hasta 12 horas; nunca acumula publicaciones atrasadas.
 - No se publican piezas si no hay imagen, caption o permisos válidos.
 - La medición es de solo lectura. Algunas métricas pueden no estar disponibles por permisos o cambios de Meta; esos errores se guardan como avisos.
 - La línea de Esencia está separada de los calendarios de otras campañas.
