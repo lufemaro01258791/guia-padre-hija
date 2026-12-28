@@ -26,6 +26,17 @@ def next_monday():
     today = dt.datetime.now(TZ).date()
     return today + dt.timedelta(days=(7 - today.weekday()) % 7 or 7)
 
+def recent_themes():
+    path = OUT / "calendario.json"
+    if not path.exists():
+        return "No hay historial editorial anterior."
+    try:
+        old = json.loads(path.read_text("utf-8"))
+        old = sorted(old, key=lambda x:(x.get("date",""),x.get("time","")))[-14:]
+        return json.dumps([{"date":p.get("date"),"theme":p.get("theme"),"format":p.get("format"),"visual_text":p.get("visual_text")} for p in old], ensure_ascii=False)[:5000]
+    except Exception:
+        return "No fue posible leer el historial anterior."
+
 def metrics_context():
     folder = OUT / "metricas"
     if not folder.exists():
@@ -45,6 +56,7 @@ def metrics_context():
 def ask_openai(start):
     client = OpenAI()
     learning = metrics_context()
+    history = recent_themes()
     prompt = f"""Planifica siete publicaciones originales, una diaria a las 08:00 America/Bogota,
 desde {start.isoformat()}, en orden de lunes a domingo. Reparte los formatos visuales {VISUALS}
 y evita repetir el tema principal de la semana anterior si está en el archivo de historial.
@@ -55,7 +67,7 @@ conversation_question, alt_text, hashtags (lista de 3 a 6).
 No inventes estadísticas ni afirmaciones médicas/psicológicas. La imagen debe ser vertical 4:5,
 legible en móvil y coherente con la frase. La pregunta debe invitar conversación genuina.
 Devuelve exclusivamente JSON con clave posts que contenga exactamente siete elementos.
-MÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusiones): {learning}\nESTILO Y REGLAS: {STYLE}\nUsa métricas solo para formular hipótesis prudentes; alterna formatos y no repitas el tema ganador automáticamente."""
+HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusiones): {learning}\nESTILO Y REGLAS: {STYLE}\nUsa métricas solo para formular hipótesis prudentes; alterna formatos y no repitas el tema ganador automáticamente."""
     resp = client.responses.create(
         model=OPENAI_MODEL,
         instructions="Eres el director editorial y copywriter principal de Esencia de hoy. Devuelve JSON válido, sin Markdown.",
@@ -89,6 +101,9 @@ MÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusione
         expected = (start + dt.timedelta(days=i)).isoformat()
         if p.get("date") != expected or p.get("time") != "08:00" or p.get("format") not in VISUALS:
             raise RuntimeError("La revisión editorial alteró fecha, hora o formato.")
+        for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text","conversation_question"):
+            if not str(p.get(key,"")).strip():
+                raise RuntimeError(f"La revisión editorial eliminó el campo obligatorio {key}.")
         question = str(p.get("conversation_question", "")).strip()
         tags = p.get("hashtags", [])
         tag_text = " ".join(t if str(t).startswith("#") else "#" + str(t).replace(" ", "") for t in tags[:6])
