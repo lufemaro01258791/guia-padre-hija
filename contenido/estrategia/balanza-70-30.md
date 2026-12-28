@@ -29,3 +29,9 @@ Decisión de Luis (lunes 28 dic 2026, 3:36 p. m.): no llenar el calendario solo 
 | 8 feb | 9 | 0 | 3 (33 %) | mucho precio |
 
 Si la línea editorial publica sus 7 piezas semanales (sin precio) desde el 4 de enero, la semana del 4 baja a 21 % con precio y la del 11 queda en 38 %. Esa línea todavía no tiene calendario generado: se genera el domingo 3 de enero a las 6 p. m. y necesita las claves de Gemini y OpenAI en GitHub (no se pueden ver desde aquí). Se dejó lo programado como estaba.
+
+## Citas en video con letra y sonido (Z01–Z10) · 28 dic 2026
+- 10 videos 9:16 con frase, carta a mano o nota de cuaderno, y música original hecha desde cero (sin canciones de terceros, sin riesgo de derechos). Código: `anuncios/citas-sonido/` (`build_citas.py`, `audio_citas.py`, `agregar_calendario.py`).
+- Orden y balanza: 7 de valor e identidad + 3 de venta (Z08, Z09, Z10), una por día a las 14:30 del 29 dic al 7 ene. Las de valor llevan una sola línea suave de WhatsApp, sin bloque de precio.
+- Facebook e Instagram: ya en `contenido/calendario.json` (campana `citas`).
+- TikTok: la cola está en `contenido/tiktok-cola.json`. Buffer deja máximo 10 programadas y el canal estaba lleno; cada vez que se publique una se sube la siguiente pieza de la cola (si su texto no aparece ya en Buffer). Pendiente al 28 dic: las 10.
