@@ -19,3 +19,5 @@
 ## Calma Mental a la venta (27 dic, 10 p. m.)
 - Bloque 1: «PRÓXIMAMENTE: CALMA MENTAL» se reemplazó por la entrada 5) CALMA MENTAL a $9.000 (antes $19.900), con lo que trae, los cuidados, el enlace de compra con UTM y la regla de no dar consejos médicos. «Las cuatro a la venta» pasó a «Las cinco a la venta».
 - El foco de los anuncios sigue siendo «Criar a mi hija»; Calma Mental se ofrece si la piden o si el tema lo pide.
+- Ya puesto en WhatsApp (todo con «Se actualizó.»): Bloque 1 completo con la entrada de Calma Mental y «las 5 a la venta», y Conocimientos > Información de la empresa > Descripción reescrita (878 caracteres). La descripción vieja todavía decía $24.900 para «Criar a mi hija»; ahora dice $9.000 y lista las 5 guías con su precio.
+- Hotmart (producto 6861246): precio base cambiado de 19.900 a 9000 COP; reembolso a 7 días sin cambio.
