@@ -1,0 +1,29 @@
+name: Medir Esencia de hoy
+on:
+  schedule:
+    - cron: '0 13 */5 * *' # cada cinco días, aproximadamente 08:00 Colombia
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recopilar métricas disponibles
+        env:
+          META_PAGE_TOKEN: \${{ secrets.META_PAGE_TOKEN }}
+          META_GRAPH_VERSION: v26.0
+        run: python automatizacion/esencia_medicion.py
+      - name: Guardar informe
+        if: always()
+        run: |
+          git config user.name "esencia-analytics-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contenido/esencia/metricas/
+          git diff --cached --quiet || git commit -m "Guardar métricas Esencia de hoy"
+          git pull --rebase origin main
+          git push
