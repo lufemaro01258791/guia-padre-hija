@@ -21,9 +21,9 @@ jobs:
       - run: pip install -r automatizacion/esencia-requirements.txt
       - name: Generar textos y siete imágenes
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
-          OPENAI_TEXT_MODEL: \${{ vars.OPENAI_TEXT_MODEL }}
-          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_IMAGE_MODEL: gemini-3.1-flash-image
         run: python automatizacion/esencia_generar_semana.py
       - name: Guardar calendario y creatividades
