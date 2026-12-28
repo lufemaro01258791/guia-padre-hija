@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Genera una semana editorial para Esencia de hoy con OpenAI + Gemini."""
+import os, json, base64, textwrap, datetime as dt
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from openai import OpenAI
+from google import genai
+from PIL import Image, ImageDraw, ImageFont
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "contenido" / "esencia"
+TZ = ZoneInfo("America/Bogota")
+OPENAI_MODEL = os.environ["OPENAI_TEXT_MODEL"]
+GEMINI_IMAGE_MODEL = os.getenv("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image")
+STYLE = """Esencia de hoy: marca editorial colombiana, humana, cálida, reflexiva y útil.
+Alterna: infografía educativa blanco/negro con ilustración lineal; reflexión monocromática
+cinematográfica; fotografía cinematográfica cálida; frase editorial minimalista.
+Temas diversos: familia, crianza, paternidad, pareja, relaciones, hábitos, autoestima,
+límites, motivación y bienestar. No vender guías en la publicación diaria. No copiar frases,
+diseños ni imágenes de terceros. Nada de culpa, manipulación, diagnósticos o promesas."""
+DAYS = ["lunes","martes","miércoles","jueves","viernes","sábado","domingo"]
+VISUALS = ["infografia_bn","reflexion_mono","foto_cinematografica","frase_editorial"]
+
+def next_monday():
+    today = dt.datetime.now(TZ).date()
+    return today + dt.timedelta(days=(7 - today.weekday()) % 7 or 7)
+
+def recent_themes():
+    path = OUT / "calendario.json"
+    if not path.exists():
+        return "No hay historial editorial anterior."
+    try:
+        old = json.loads(path.read_text("utf-8"))
+        old = sorted(old, key=lambda x:(x.get("date",""),x.get("time","")))[-14:]
+        return json.dumps([{"date":p.get("date"),"theme":p.get("theme"),"format":p.get("format"),"visual_text":p.get("visual_text")} for p in old], ensure_ascii=False)[:5000]
+    except Exception:
+        return "No fue posible leer el historial anterior."
+
+def metrics_context():
+    folder = OUT / "metricas"
+    if not folder.exists():
+        return "Todavía no hay informes históricos."
+    reports = sorted(folder.glob("*.json"))[-3:]
+    if not reports:
+        return "Todavía no hay informes históricos."
+    chunks = []
+    for path in reports:
+        try:
+            data = json.loads(path.read_text("utf-8"))
+            chunks.append({"file": path.name, "posts": data.get("posts", {}), "warnings": data.get("warnings", [])})
+        except Exception:
+            continue
+    return json.dumps(chunks, ensure_ascii=False)[:12000] or "No hay métricas legibles."
+
+def ask_openai(start):
+    client = OpenAI()
+    learning = metrics_context()
+    history = recent_themes()
+    prompt = f"""Planifica siete publicaciones originales, una diaria a las 08:00 America/Bogota,
+desde {start.isoformat()}, en orden de lunes a domingo. Reparte los formatos visuales {VISUALS}
+y evita repetir el tema principal de la semana anterior si está en el archivo de historial.
+Cada elemento debe incluir: date (YYYY-MM-DD), time ("08:00"), theme, format (uno de {VISUALS}),
+visual_text (máximo 18 palabras, español impecable), image_scene (descripción visual SIN texto,
+sin letras ni logotipos), facebook_caption (70-130 palabras), instagram_caption (40-100 palabras),
+conversation_question, alt_text, hashtags (lista de 3 a 6).
+No inventes estadísticas ni afirmaciones médicas/psicológicas. La imagen debe ser vertical 4:5,
+legible en móvil y coherente con la frase. La pregunta debe invitar conversación genuina.
+Devuelve exclusivamente JSON con clave posts que contenga exactamente siete elementos.
+HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusiones): {learning}\nESTILO Y REGLAS: {STYLE}\nUsa métricas solo para formular hipótesis prudentes; alterna formatos y no repitas el tema ganador automáticamente."""
+    resp = client.responses.create(
+        model=OPENAI_MODEL,
+        instructions="Eres el director editorial y copywriter principal de Esencia de hoy. Devuelve JSON válido, sin Markdown.",
+        input=prompt,
+        text={"format":{"type":"json_object"}}
+    )
+    data = json.loads(resp.output_text)
+    posts = data.get("posts", [])
+    if len(posts) != 7:
+        raise RuntimeError(f"OpenAI devolvió {len(posts)} publicaciones; se requieren exactamente 7.")
+    for i, p in enumerate(posts):
+        expected = (start + dt.timedelta(days=i)).isoformat()
+        if p.get("date") != expected or p.get("time") != "08:00":
+            raise RuntimeError(f"Fecha/hora incorrecta en la publicación {i+1}: {p.get('date')} {p.get('time')}")
+        if p.get("format") not in VISUALS:
+            raise RuntimeError("Formato visual no permitido.")
+        for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text"):
+            if not str(p.get(key,"")).strip():
+                raise RuntimeError(f"Falta {key} en la publicación {i+1}.")
+    # Revisión editorial independiente: claridad, ortografía, sensibilidad, originalidad y consistencia.
+    review = client.responses.create(
+        model=OPENAI_MODEL,
+        instructions="Eres el consejo de calidad de Esencia de hoy: editor, verificador de hechos, especialista en sensibilidad, accesibilidad y adaptación social. Corrige sin cambiar el sentido. Devuelve JSON válido.",
+        input="Revisa estas siete publicaciones. Conserva exactamente fechas, horas, IDs si existen y formatos. Mejora redacción, evita clichés, frases copiadas, clickbait, culpabilización, afirmaciones médicas y ventas. Comprueba que cada caption termine con su pregunta de conversación y hashtags moderados. Devuelve JSON con clave posts y exactamente siete elementos, con todos los campos originales.\n\n" + json.dumps(posts, ensure_ascii=False),
+        text={"format":{"type":"json_object"}}
+    )
+    reviewed = json.loads(review.output_text).get("posts", [])
+    if len(reviewed) != 7:
+        raise RuntimeError("La revisión editorial no devolvió siete publicaciones.")
+    for i, p in enumerate(reviewed):
+        expected = (start + dt.timedelta(days=i)).isoformat()
+        if p.get("date") != expected or p.get("time") != "08:00" or p.get("format") not in VISUALS:
+            raise RuntimeError("La revisión editorial alteró fecha, hora o formato.")
+        for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text","conversation_question"):
+            if not str(p.get(key,"")).strip():
+                raise RuntimeError(f"La revisión editorial eliminó el campo obligatorio {key}.")
+        question = str(p.get("conversation_question", "")).strip()
+        tags = p.get("hashtags", [])
+        tag_text = " ".join(t if str(t).startswith("#") else "#" + str(t).replace(" ", "") for t in tags[:6])
+        for channel in ("facebook_caption", "instagram_caption"):
+            caption = str(p.get(channel, "")).strip()
+            if question and question not in caption:
+                caption += "\n\n" + question
+            if tag_text and tag_text not in caption:
+                caption += "\n\n" + tag_text
+            p[channel] = caption
+    return reviewed
+
+def make_image(scene, visual_text, visual_format, destination):
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    style = {
+      "infografia_bn":"Infografía educativa minimalista, blanco y negro, ilustraciones lineales sencillas, módulos claros, espacio negativo.",
+      "reflexion_mono":"Fotografía editorial cinematográfica monocromática, sombras profundas, contraste elegante, emoción contenida.",
+      "foto_cinematografica":"Fotografía realista cinematográfica cálida, luz natural, composición humana, tonos neutros y ocre.",
+      "frase_editorial":"Fondo editorial minimalista cálido, textura sutil, composición elegante, mucho espacio negativo."
+    }[visual_format]
+    prompt = f"""Create one original vertical 4:5 editorial image, high quality, for a Colombian
+Spanish-language wellbeing and family community. {style}
+Scene: {scene}
+Do not include any text, letters, typography, logos, watermark, collage, or UI. No copied
+existing artwork. Leave clean negative space around the central subject. Natural, respectful,
+non-stereotyped human representation. Output image only."""
+    result = client.interactions.create(model=GEMINI_IMAGE_MODEL, input=prompt)
+    image_data = getattr(getattr(result, "output_image", None), "data", None)
+    if not image_data:
+        for step in getattr(result, "steps", []) or []:
+            candidate = getattr(step, "image", None) or getattr(step, "output_image", None)
+            if candidate and getattr(candidate, "data", None):
+                image_data = candidate.data
+                break
+    if not image_data:
+        raise RuntimeError("Gemini no devolvió una imagen; no se crea una publicación sin creatividad.")
+    raw = base64.b64decode(image_data)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_bytes(raw)
+    # Mantener imagen limpia: el texto visual se conserva como metadato para diseño posterior.
+    with Image.open(destination) as im:
+        im = im.convert("RGB")
+        target_ratio = 4 / 5
+        ratio = im.width / im.height
+        if ratio > target_ratio:
+            nw = int(im.height * target_ratio)
+            left = (im.width - nw) // 2
+            im = im.crop((left, 0, left + nw, im.height))
+        elif ratio < target_ratio:
+            nh = int(im.width / target_ratio)
+            top = (im.height - nh) // 2
+            im = im.crop((0, top, im.width, top + nh))
+        im = im.resize((1080, 1350))
+        draw = ImageDraw.Draw(im, "RGBA")
+        words = visual_text.split()
+        lines, line = [], []
+        for word in words:
+            test = " ".join(line + [word])
+            if len(test) > 29 and line:
+                lines.append(" ".join(line)); line = [word]
+            else:
+                line.append(word)
+        if line: lines.append(" ".join(line))
+        font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+        bold_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
+        try:
+            font = ImageFont.truetype(bold_path if visual_format == "infografia_bn" else font_path, 66)
+        except OSError:
+            font = ImageFont.load_default()
+        heights = [draw.textbbox((0,0), s, font=font)[3] for s in lines]
+        block_h = sum(heights) + max(0, len(lines)-1)*18
+        y = int(1350 * 0.70 - block_h/2)
+        pad = 30
+        max_w = max(draw.textbbox((0,0), s, font=font)[2] for s in lines)
+        x0, y0 = max(45, (1080-max_w)//2-pad), y-pad
+        x1, y1 = min(1035, (1080+max_w)//2+pad), y+block_h+pad
+        if visual_format == "infografia_bn":
+            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(255,255,255,220))
+            fill, shadow = (20,20,20,255), None
+        else:
+            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(0,0,0,115))
+            fill, shadow = (255,255,255,255), (0,0,0,150)
+        for s, h in zip(lines, heights):
+            w = draw.textbbox((0,0), s, font=font)[2]
+            x = (1080-w)//2
+            if shadow: draw.text((x+2,y+3), s, font=font, fill=shadow)
+            draw.text((x,y), s, font=font, fill=fill)
+            y += h+18
+        im.save(destination, "JPEG", quality=92, optimize=True)
+
+def main():
+    start = next_monday()
+    posts = ask_openai(start)
+    folder = OUT / "assets" / start.strftime("%Y-W%W")
+    for i, p in enumerate(posts, 1):
+        img = folder / f"post-{i:02d}.jpg"
+        make_image(p["image_scene"], p["visual_text"], p["format"], img)
+        p["id"] = f"ESH-{start.strftime('%Y%m%d')}-{i:02d}"
+        p["image"] = str(img.relative_to(ROOT)).replace("\\","/")
+        p["status"] = "ready"
+        p["timezone"] = "America/Bogota"
+    OUT.mkdir(parents=True, exist_ok=True)
+    cal = OUT / "calendario.json"
+    old = json.loads(cal.read_text("utf-8")) if cal.exists() else []
+    # Reemplaza solo la misma semana; conserva semanas anteriores y sus registros.
+    old = [x for x in old if not (start.isoformat() <= x.get("date","") <= (start+dt.timedelta(days=6)).isoformat())]
+    old.extend(posts)
+    old.sort(key=lambda x:(x["date"],x["time"]))
+    cal.write_text(json.dumps(old,ensure_ascii=False,indent=2),encoding="utf-8")
+    print(f"Semana generada: {start} a {start+dt.timedelta(days=6)}. {len(posts)} imágenes guardadas.")
+
+if __name__ == "__main__":
+    main()

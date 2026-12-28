@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   medir:
@@ -36,4 +36,15 @@ jobs:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python automatizacion/medir_publicaciones.py
+        run: |
+          python automatizacion/medir_publicaciones.py
+          python automatizacion/esencia_medicion.py
+      - name: Guardar métricas editoriales
+        if: steps.ciclo.outputs.ejecutar == 'true'
+        run: |
+          git config user.name "esencia-analytics-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contenido/esencia/metricas/
+          git diff --cached --quiet || git commit -m "Guardar métricas Esencia de hoy"
+          git pull --rebase origin main
+          git push
