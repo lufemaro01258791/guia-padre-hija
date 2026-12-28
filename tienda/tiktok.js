@@ -6,13 +6,15 @@
   var ID='D1FJ0SBC77U9O7GC2750';
   var interno=false;
   try{interno=localStorage.getItem('eh_interno')==='1';}catch(e){}
+  /* Cada página puede definir window.TT_PRODUCT={id,name,price} antes de cargar este archivo. Sin eso, el producto es «Criar a mi hija». */
+  var PR=window.TT_PRODUCT||{id:'guia-padre-hija',name:'Criar a mi hija siendo padre soltero',price:9000};
   window.tt=function(ev,extra,eventId){
     try{
       if(interno||!window.ttq)return;
       var p={
-        contents:[{content_id:'guia-padre-hija',content_type:'product',content_name:'Criar a mi hija siendo padre soltero',quantity:1,price:9000}],
+        contents:[{content_id:PR.id,content_type:'product',content_name:PR.name,quantity:1,price:PR.price}],
         content_type:'product',
-        value:9000,
+        value:PR.price,
         currency:'COP'
       };
       if(extra){for(var k in extra){if(Object.prototype.hasOwnProperty.call(extra,k))p[k]=extra[k];}}

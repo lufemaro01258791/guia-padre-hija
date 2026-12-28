@@ -89,7 +89,7 @@
     },
     {
       "id": "calma",
-      "estado": "pronto",
+      "estado": "activo",
       "etiqueta": "Bienestar · 25 páginas",
       "nombre": "Calma Mental",
       "gancho": "10 ejercicios de calma de 1 a 15 minutos, con plan de 21 días.",
@@ -98,7 +98,7 @@
         "10 ejercicios paso a paso, con sus cuidados",
         "5 bonos para imprimir: diario de 21 días, 24 tarjetas, ritual de la noche, hojas de pensamientos y carpeta para la consulta"
       ],
-      "precio": 19900,
+      "precio": 9000,
       "imagen": "img/calma.jpg",
       "ancho": 640,
       "alto": 906,

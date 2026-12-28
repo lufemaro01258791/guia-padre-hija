@@ -54,6 +54,11 @@ Dominan los suplementos y las psicólogas. Guías digitales para el público gen
 - «Precio especial» y ofertas confusas. Un solo precio.
 - Promesas de resultado o de salud: no.
 
-## Pendiente de aprobación de Luis (no se ha cambiado nada en Calma Mental)
+## Aprobado por Luis y aplicado (27 dic, 10 p. m.)
 
-Ver la propuesta en el chat del 27 dic.
+- Precio único de $9.000 en la página, el pago (Wompi, 900000 centavos), la tienda y el agente de WhatsApp. «Antes $19.900» es el precio real anterior.
+- Primera pantalla con la escena de la noche («Tu cabeza no se apaga de noche»), precio y botón; medios de pago nombrados sin destacar Wompi.
+- Tres versiones por anuncio con `?a=`: N (noche), C (cuerpo en alerta), M (1 minuto) y E (cinco pestañas abiertas).
+- Demostración «Pruébalo ahora» con 6 de las 24 tarjetas del Bono 2.
+- Estudios citados, con sus límites: Zoccola 2009 (70 personas, reloj de actividad), Dippel 2024 (7 ensayos, 999 personas, efecto pequeño, sin seguimiento largo), Balban 2023 (108 personas, 28 días, exploratorio).
+- Anuncio pago solo en TikTok con «Promocionar» (lo paga Luis); Facebook e Instagram son contenido orgánico que lleva al enlace del perfil (la tienda).

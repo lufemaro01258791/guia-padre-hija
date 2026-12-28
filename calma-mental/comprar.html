@@ -79,43 +79,48 @@ var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e
 if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
+<script>window.TT_PRODUCT={id:'calma-mental',name:'Calma Mental',price:9000};</script>
+<script src="/guia-padre-hija/tienda/tiktok.js"></script>
 </head>
 <body>
 <main class="wrap">
 <h1>Calma Mental</h1>
 <p class="small" style="color:var(--muted)">Guía de 25 páginas + 5 bonos · archivos PDF</p>
-<p class="pp">$19.900 COP <span style="font-size:1rem;color:var(--muted);font-family:'Source Sans 3',sans-serif;font-weight:600">· pago único</span></p>
+<p class="pp">$9.000 COP <span style="font-size:1rem;color:var(--muted);font-family:'Source Sans 3',sans-serif;font-weight:600">· pago único</span></p>
 <div class="caja aviso">
 <h2>Antes de pagar: cómo recibes tu guía</h2>
 <ol>
-<li>Pagas de forma segura en Wompi (Nequi, PSE, Bancolombia o tarjeta, según disponibilidad).</li>
-<li>Cuando veas <strong>«Pago aprobado»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de Wompi.</li>
+<li>Pagas de forma segura con Nequi, Bancolombia, Daviplata, PSE (Davivienda y otros bancos) o tarjeta débito o crédito.</li>
+<li>Cuando veas <strong>«Pago aprobado»</strong>, toca el botón <strong>«Volver al comercio»</strong>. Está más abajo en la pantalla de pago.</li>
 <li>Ahí aparece tu descarga. <strong>Guarda esa página en favoritos</strong> o copia el enlace que te mostramos.</li>
 </ol>
-<p class="small" style="margin:.7rem 0 0;color:var(--muted)">Si cierras la pantalla sin querer, no pasa nada: con el número de transacción de tu recibo de Wompi recuperas tu descarga.</p>
+<p class="small" style="margin:.7rem 0 0;color:var(--muted)">Si cierras la pantalla sin querer, no pasa nada: con el número de transacción de tu comprobante de pago recuperas tu descarga.</p>
 </div>
-<p><button class="btn" id="pagar" type="button">Pagar $19.900 COP con Wompi</button></p>
+<p><button class="btn" id="pagar" type="button">Pagar $9.000 COP</button></p>
 <p class="small" id="estado" role="status" style="color:var(--muted)"></p>
 <p class="small" style="color:var(--muted)">Material educativo de autocuidado: no diagnostica, no trata ni reemplaza a un profesional de la salud. Garantía de 7 días. ¿Dudas? Escríbenos por WhatsApp al <a href="https://wa.me/573117082179">+57 311 708 2179</a>.</p>
 <p class="small" style="color:var(--muted)"><a href="./">← Volver a la página de la guía</a> · <a href="terminos.html">Términos</a> · <a href="../politica-privacidad.html">Privacidad</a></p>
 </main>
 <script>
 (function(){
-  var PRICE=19900;
+  var PRICE=9000;
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}
   var prod={content_name:'Calma Mental',content_ids:['calma-mental'],content_type:'product',value:PRICE,currency:'COP'};
   fb('track','PageView');
+  try{tt('ViewContent');}catch(x){}
   var s=location.search||'';
   document.querySelector('a[href^="./"]').href='./'+s;
   document.getElementById('pagar').addEventListener('click',function(){
     var b=this,e=document.getElementById('estado');
     fb('track','InitiateCheckout',prod);
+    try{tt('ClickButton');tt('AddToCart');tt('InitiateCheckout');}catch(x){}
     b.disabled=true;e.textContent='Creando tu pedido…';
     fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'calma-mental',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})})
     .then(function(r){return r.json();}).then(function(j){
       if(j.checkout_url){
-        e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';
-        location.href=j.checkout_url;
+        e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos al pago seguro… Recuerda tocar «Volver al comercio» al terminar.';
+        try{tt('PlaceAnOrder');}catch(x){}
+        setTimeout(function(){location.href=j.checkout_url;},400);
       }else{e.textContent=j.error||'No se pudo crear el pedido.';b.disabled=false;}
     }).catch(function(){e.textContent='No pudimos conectar. Intenta de nuevo.';b.disabled=false;});
   });

@@ -15,3 +15,7 @@
 - Borrar de «Información del producto» las entradas viejas (lámpara solar, licuadora y demás productos de la tienda) y la entrada repurposed que sigue con la imagen del "precio especial".
 - Revisar si las imágenes subidas al agente muestran $24.900 o $17.900 (no se pueden cambiar desde el panel lateral).
 - Probar escribiendo al número del negocio desde otro teléfono.
+
+## Calma Mental a la venta (27 dic, 10 p. m.)
+- Bloque 1: «PRÓXIMAMENTE: CALMA MENTAL» se reemplazó por la entrada 5) CALMA MENTAL a $9.000 (antes $19.900), con lo que trae, los cuidados, el enlace de compra con UTM y la regla de no dar consejos médicos. «Las cuatro a la venta» pasó a «Las cinco a la venta».
+- El foco de los anuncios sigue siendo «Criar a mi hija»; Calma Mental se ofrece si la piden o si el tema lo pide.
