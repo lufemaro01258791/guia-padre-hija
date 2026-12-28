@@ -8,7 +8,7 @@ from openai import OpenAI
 from google import genai
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "contenido" / "esencia"
 TZ = ZoneInfo("America/Bogota")
 OPENAI_MODEL = os.environ["OPENAI_TEXT_MODEL"]
