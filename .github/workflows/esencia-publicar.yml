@@ -19,10 +19,10 @@ jobs:
           python-version: '3.12'
       - name: Publicar piezas que correspondan
         env:
-          META_PAGE_TOKEN: \${{ secrets.META_PAGE_TOKEN }}
-          FB_PAGE_ID: \${{ secrets.FB_PAGE_ID }}
-          IG_USER_ID: \${{ secrets.IG_USER_ID }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
           META_GRAPH_VERSION: v26.0
         run: python automatizacion/esencia_publicar.py
       - name: Guardar estado de publicación
