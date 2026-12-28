@@ -12,12 +12,12 @@ B, A_, C = BLANCO, AMAR, CLARO
 
 # ---------- reels que enseñan (tarjetas reales del Bono 2)
 ENSENA = {
- 'T1': dict(gancho=[[('¿Antes de una reunión', B)], [('se te acelera todo?', A_)]], titulo='Soplar una vela',
+ 'T1': dict(dur='1 minuto', gancho=[[('¿Antes de una reunión', B)], [('se te acelera todo?', A_)]], titulo='Soplar una vela',
             pasos=['Inhala por la nariz contando 4.', 'Exhala como si soplaras una vela.', 'Repite 5 veces, despacio.'],
             guiado=[dict(dur=4, r0=130, r1=330, titulo='Inhala', sub='por la nariz · cuenta 4', num='cuenta', aire='sube', cuenco=293.66),
                     dict(dur=5, r0=330, r1=130, titulo='Sopla', sub='despacio, como a una vela', aire='baja', cuenco=220.0)] * 2,
             pie='Hazlo conmigo. Tú sigues hasta 5.', paleta='frio', respira=True, a='M'),
- 'T2': dict(gancho=[[('¿Tienes todo en la', B)], [('cabeza a la vez?', A_)]], titulo='Cuenta regresiva 5-4-3-2-1',
+ 'T2': dict(dur='2 a 3 minutos', gancho=[[('¿Tienes todo en la', B)], [('cabeza a la vez?', A_)]], titulo='Cuenta regresiva 5-4-3-2-1',
             pasos=['Nombra 5 cosas que ves y 4 que tocas.', 'Luego 3 que escuchas y 2 que hueles.', 'Termina con 1 trago de agua.'],
             guiado=[dict(dur=3.3, r0=235, r1=250, titulo='Cosas que ves', sub='nombra 5, en voz baja', num=5, cuenco=293.66),
                     dict(dur=3.3, r0=250, r1=235, titulo='Cosas que tocas', sub='nombra 4', num=4),
@@ -25,18 +25,18 @@ ENSENA = {
                     dict(dur=3.3, r0=250, r1=235, titulo='Olores que notas', sub='nombra 2', num=2),
                     dict(dur=3.3, r0=235, r1=200, titulo='Un trago de agua', sub='tómalo despacio', num=1, cuenco=220.0)],
             pie='Hazlo conmigo, de 5 a 1.', paleta='frio', respira=False, a='M'),
- 'T3': dict(gancho=[[('¿En la cama la', B)], [('cabeza no para?', A_)]], titulo='Contar 10 exhalaciones',
+ 'T3': dict(dur='2 minutos', gancho=[[('¿En la cama la', B)], [('cabeza no para?', A_)]], titulo='Contar 10 exhalaciones',
             pasos=['Respira normal, sin forzar.', 'Cuenta 1 en cada exhalación, hasta 10.', 'Si te pierdes, vuelve al 1.'],
             guiado=sum([[dict(dur=2.6, r0=150, r1=290, titulo='Inhala', sub='normal, sin forzar', aire='sube', cuenco=293.66 if i == 0 else None),
                          dict(dur=3.6, r0=290, r1=150, titulo='Exhala', sub=f'cuenta {i + 1}', num=i + 1, aire='baja', cuenco=220.0 if i == 0 else None)] for i in range(3)], []),
             pie='Hazlo conmigo. Tú sigues hasta 10.', paleta='frio', respira=True, a='M'),
- 'T4': dict(gancho=[[('¿Sientes las manos y', B)], [('el pecho tensos?', A_)]], titulo='Calor de las manos',
+ 'T4': dict(dur='1 minuto', gancho=[[('¿Sientes las manos y', B)], [('el pecho tensos?', A_)]], titulo='Calor de las manos',
             pasos=['Frota las palmas con calma.', 'Siente el calor en las manos.', 'Apóyalas un momento en tu pecho.'],
             guiado=[dict(dur=5, r0=150, r1=230, titulo='Frota las palmas', sub='con calma', cuenco=293.66),
                     dict(dur=5, r0=230, r1=310, titulo='Siente el calor', sub='en tus manos'),
                     dict(dur=5, r0=310, r1=260, titulo='Apóyalas en tu pecho', sub='y respira normal', cuenco=220.0)],
             pie='Hazlo conmigo, un momento en cada paso.', paleta='calido', respira=False, a='M'),
- 'T5': dict(gancho=[[('¿En la fila o en el bus', B)], [('no puedes parar?', A_)]], titulo='Escucha tres sonidos',
+ 'T5': dict(dur='1 minuto', gancho=[[('¿En la fila o en el bus', B)], [('no puedes parar?', A_)]], titulo='Escucha tres sonidos',
             pasos=['Cierra los ojos o baja la mirada.', 'Nombra un sonido lejano y uno cercano.', 'Busca uno más y abre los ojos.'],
             guiado=[dict(dur=4.6, r0=150, r1=250, titulo='Un sonido lejano', sub='baja la mirada o cierra los ojos', cuenco=293.66),
                     dict(dur=4.6, r0=250, r1=330, titulo='Uno cercano', sub='nómbralo en voz baja'),
@@ -80,8 +80,8 @@ def esc_final_venta():
 
 def reel_ensena(r):
     ex = ENSENA[r]
-    esc = [esc_texto(3.4, [(ex['gancho'], 600, 90), ([[('Pruébalo ahora:', C)], [('dura 1 minuto.', A_)]], 1060, 58, LORA)]),
-           esc_texto(2.4, [([[('Ejercicio de 1 minuto', C)]], 500, 46, LORA_I), ([[(ex['titulo'], B)]], 610, 104), ([[('en 3 pasos', A_)]], 780 + 0, 60, LORA)]),
+    esc = [esc_texto(3.4, [(ex['gancho'], 600, 90), ([[('Pruébalo ahora:', C)], [(f"dura {ex['dur']}.", A_)]], 1060, 58, LORA)]),
+           esc_texto(2.4, [([[(f"Ejercicio de {ex['dur']}", C)]], 500, 46, LORA_I), ([[(ex['titulo'], B)]], 610, 104), ([[('en 3 pasos', A_)]], 780 + 0, 60, LORA)]),
            esc_pasos(9.6, ex['titulo'], ex['pasos'])]
     g = esc_guiado(ex['guiado'], ex['pie'], ex['paleta'], ex['respira']); esc.append(g)
     esc.append(esc_pagina(5.2, 'calma-mental/img/ver-tarjetas.jpg', [[('Esta es 1 de las', B)], [('24 tarjetas de Calma Mental', A_)]],
@@ -126,10 +126,10 @@ def textos(rid, pid):
     """Textos de Facebook, Instagram y TikTok para la pieza pid (M01…) del reel rid (T1…, S1…)."""
     if rid in ENSENA:
         ex = ENSENA[rid]; pregunta = ' '.join(t for ln in ex['gancho'] for t, _ in ln)
-        cuerpo = (f'{pregunta} 🌙\n\nPrueba «{ex["titulo"]}». Dura 1 minuto:\n1) {ex["pasos"][0]}\n2) {ex["pasos"][1]}\n3) {ex["pasos"][2]}\n\n'
+        cuerpo = (f'{pregunta} 🌙\n\nPrueba «{ex["titulo"]}». Dura {ex["dur"]}:\n1) {ex["pasos"][0]}\n2) {ex["pasos"][1]}\n3) {ex["pasos"][2]}\n\n'
                   'Es 1 de las 24 tarjetas de Calma Mental: 10 ejercicios de 1 a 15 minutos, plan de 21 días y 5 bonos para imprimir. Link en el perfil.\n\n'
                   'Material educativo: no reemplaza a un profesional de la salud.' + (' Si te mareas, para y respira normal.' if ex['respira'] else '') + f'\n\n{HASH}')
-        titulo_tt = f'{ex["titulo"]}: 1 minuto'; a = ex['a']
+        titulo_tt = f'{ex["titulo"]}: {ex["dur"]}'; a = ex['a']
     else:
         v = VENDE[rid]
         cuerpo = (f'{v["texto_gancho"]}\n{v["texto_beneficio"]}\n\n'

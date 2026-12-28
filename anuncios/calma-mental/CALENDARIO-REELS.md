@@ -19,4 +19,5 @@ Idea de Luis: **en la mañana se enseña, en la tarde se vende**, todos los día
 ## Cómo se hizo / cómo rellenar
 - Motor: `anuncios/calma-mental/reels/motor.py`; contenido: `reels.py`; render + sonido: `render_todo.py` (`python3 render_todo.py contenido/media M11=T6 …`).
 - Calendario: `agregar_calendario.py M11=T6:2027-01-02:07:45 … --aplicar` y luego `python3 automatizacion/agendar_por_foco.py`.
+- Duración de cada ejercicio según su tarjeta: soplar vela, calor de manos y tres sonidos 1 min; contar 10 exhalaciones 2 min; cuenta regresiva 2 a 3 min.
 - Pendiente para rellenar: T6 «Pies en el suelo» y más tarjetas de la guía.
