@@ -10,8 +10,8 @@ Producto: «Calma Mental», precio de lanzamiento **$9.000 COP** (en la página 
 
 ## Piezas
 - `C01` noche, `C02` señales (nota con casillas), `C03` un minuto (manuscrita sobre atardecer). Cada una en `post.jpg` (1080x1350) y `story.jpg` (1080x1920). Ilustraciones propias hechas con código, sin fotos de terceros.
-- `CM9000_anuncio_tiktok_9x16.mp4` (34 s): gancho de noche, ejercicio «Exhalación larga 4-6» guiado con un círculo (inhala 4, exhala 6, dos vueltas) y tarjeta final con $9.000. Cierre: «Toca el botón de abajo».
-- `CM9000_organico_9x16.mp4`: igual, con cierre «Link en el perfil» (Instagram, Facebook).
+- `CM9000_anuncio_tiktok_9x16_v2.mp4` (34 s): gancho de noche, ejercicio «Exhalación larga 4-6» guiado con un círculo (inhala 4, exhala 6, dos vueltas) y tarjeta final con $9.000. Cierre: «Toca el botón de abajo». Sonido suave: colchón grave, aire que respira y cuenco al inicio de cada fase (audio_calma.py).
+- `CM9000_organico_9x16_v2.mp4`: igual, con cierre «Link en el perfil» (Instagram, Facebook).
 - Generadores: `build_calma.py` (imágenes) y `build_video.py` (video). Usan las fuentes de `anuncios/estilo-citas/`.
 
 ## TikTok de pago (botón «Promocionar», lo presiona Luis)

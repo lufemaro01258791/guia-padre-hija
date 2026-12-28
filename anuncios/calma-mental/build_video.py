@@ -118,26 +118,8 @@ def render(escenas,salida):
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait(); assert p.returncode==0
     os.replace(tmp,salida); return total
-# ---------- audio: colchón suave + aire que sube al inhalar y baja al exhalar
-def audio(total,t_resp,salida):
-    sr=44100; n=int(total*sr); t=np.arange(n)/sr
-    pad=(np.sin(2*np.pi*110*t)*.5+np.sin(2*np.pi*165*t)*.32+np.sin(2*np.pi*220.4*t)*.22+np.sin(2*np.pi*277.2*t)*.10)
-    pad*= (0.75+0.25*np.sin(2*np.pi*t/9.0))*0.07
-    rng=np.random.default_rng(3); ruido=rng.standard_normal(n).astype(np.float32)
-    X=np.fft.rfft(ruido); f=np.fft.rfftfreq(n,1/sr); X*=1/(1+(f/700.0)**2); ruido=np.fft.irfft(X,n); ruido/=np.abs(ruido).max()
-    env=np.zeros(n,np.float32)
-    for c in range(2):
-        for ph,(dur,a,b) in enumerate(((4,0.05,1.0),(6,1.0,0.05))):
-            s=int((t_resp+c*10+(0 if ph==0 else 4))*sr); m=int(dur*sr); u=np.linspace(0,1,m); sm=u*u*(3-2*u)
-            env[s:s+m]=a+(b-a)*sm
-    aire=ruido*env*0.22
-    x=pad+aire
-    fi=np.clip(t/1.5,0,1); fo=np.clip((total-t)/1.5,0,1); x*=fi*fo
-    x=np.clip(x/ max(np.abs(x).max(),1e-6)*0.8,-1,1)
-    s16=(x*32767).astype(np.int16); st=np.repeat(s16[:,None],2,axis=1)
-    wav=salida+'.wav'
-    with wave.open(wav,'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes(st.tobytes())
-    return wav
+# ---------- audio (relajante: ver audio_calma.py)
+from audio_calma import audio
 base=[(3.5,esc1),(2.0,esc2),(20.0,esc3),(3.5,esc4)]
 os.makedirs(SAL,exist_ok=True)
 for nombre,cta in (('anuncio_tiktok','Toca el botón de abajo'),('organico','Link en el perfil')):
