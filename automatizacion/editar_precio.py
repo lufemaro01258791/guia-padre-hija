@@ -50,6 +50,30 @@ def graph(path, data=None, method='POST'):
     return http('POST', url, d)
 
 
+MAPA = None
+
+
+def mapa_fotos():
+    """id de foto -> (id de la publicación, texto). 'name' de la foto ya no se puede leer ni editar; se usa la publicación."""
+    global MAPA
+    if MAPA is None:
+        MAPA = {}
+        params = dict(fields='id,message,attachments{target{id},subattachments{target{id}}}', limit='50')
+        for _ in range(8):
+            r = graph(f'{PAGE}/posts', params, method='GET')
+            for p in r.get('data', []):
+                for a in (p.get('attachments') or {}).get('data', []):
+                    t = (a.get('target') or {}).get('id')
+                    if t:
+                        MAPA[str(t)] = (p['id'], p.get('message') or '')
+            after = ((r.get('paging') or {}).get('cursors') or {}).get('after')
+            if not (r.get('paging') or {}).get('next') or not after:
+                break
+            params['after'] = after
+        log(f'Publicaciones de foto encontradas en la Página: {len(MAPA)}')
+    return MAPA
+
+
 def nuevo(t):
     t = t.replace('$24.900 COP · pago único', '$9.000 COP · precio de lanzamiento · pago único')
     t = t.replace('$24.900 COP, pago único', '$9.000 COP (precio de lanzamiento), pago único')
@@ -75,9 +99,11 @@ def main():
             try:
                 es_foto = '_' not in str(fb)
                 if es_foto:
-                    r = graph(str(fb), dict(fields='name'), method='GET')
-                    texto = r.get('name') or ''
-                    post_id = f'{PAGE}_{fb}'
+                    info = mapa_fotos().get(str(fb))
+                    if not info:
+                        log(f'[{pid}] FB: no encuentro la publicación de esa foto en la Página')
+                        continue
+                    post_id, texto = info
                 else:
                     r = graph(str(fb), dict(fields='message'), method='GET')
                     texto = r.get('message') or ''
@@ -96,18 +122,9 @@ def main():
                                 ok = True
                             except RuntimeError as e:
                                 errores.append('post: ' + str(e)[:160])
-                        if not ok and es_foto:
-                            try:
-                                graph(str(fb), dict(name=nt))
-                                ok = True
-                            except RuntimeError as e:
-                                errores.append('foto: ' + str(e)[:160])
                         if ok:
                             # verificar
-                            if es_foto:
-                                chk = graph(str(fb), dict(fields='name'), method='GET').get('name', '')
-                            else:
-                                chk = graph(str(fb), dict(fields='message'), method='GET').get('message', '')
+                            chk = graph(post_id, dict(fields='message'), method='GET').get('message', '')
                             if VIEJO not in chk and '9.000' in chk:
                                 resumen['fb_editados'] += 1
                                 log(f'[{pid}] FB editado y verificado')
@@ -120,7 +137,7 @@ def main():
                     else:
                         log(f'[{pid}] FB tiene el precio viejo (se editaría)')
                 # comentarios de la Página en esa publicación
-                obj = str(fb) if es_foto else post_id
+                obj = post_id
                 try:
                     cs = graph(f'{obj}/comments', dict(fields='id,message,from', limit='50'), method='GET').get('data', [])
                 except RuntimeError:
