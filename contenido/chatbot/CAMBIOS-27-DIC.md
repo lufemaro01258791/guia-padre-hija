@@ -1,0 +1,17 @@
+# Agente de WhatsApp: qué se encontró y qué se cambió (27 dic 2026)
+
+## Qué estaba mal
+- Las instrucciones guardadas en WhatsApp seguían con $24.900 y con el "precio especial $17.900" (los bloques del repositorio nunca se habían pegado ahí).
+- El conocimiento tenía productos viejos y textos de precio/descuento viejos.
+- «Todas las demás personas» estaba en "Sugiere la IA": quien escribía desde el botón de la página (o sin venir de un anuncio) solo recibía borradores que había que aprobar a mano.
+- El Bloque 4 mandaba a una persona cualquier pregunta "que no esté en estos datos".
+
+## Qué se cambió en WhatsApp (todo con "Se actualizó.")
+- Instrucciones: Bloques 1, 2, 4, 5 y 6 reescritos con $9.000, sin precio especial, con medios de pago Wompi (Nequi, Daviplata, Bancolombia, PSE, tarjeta). Reglas nuevas 20 y 21 en el Bloque 5: responder siempre sobre la guía y pasar a una persona solo en los casos del Bloque 4. Bloque 3 sin cambios.
+- Ajustes de respuestas: «Todas las demás personas» = Responde la IA.
+- Conocimiento: producto "Guía «Criar a mi hija»" a 9000; "Ayuda para descargar", "Garantía de 7 días" y "Cómo pagar y recibir" a 9000; "Descuentos" ahora dice que no hay descuentos.
+
+## Pendiente (necesita OK de Luis)
+- Borrar de «Información del producto» las entradas viejas (lámpara solar, licuadora y demás productos de la tienda) y la entrada repurposed que sigue con la imagen del "precio especial".
+- Revisar si las imágenes subidas al agente muestran $24.900 o $17.900 (no se pueden cambiar desde el panel lateral).
+- Probar escribiendo al número del negocio desde otro teléfono.

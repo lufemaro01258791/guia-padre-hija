@@ -10,7 +10,7 @@ Lo que quedó puesto desde WhatsApp Web (cuenta Esencia de hoy). Sirve para rest
 
 ## Meta Business Agent
 - Instrucciones: 4 bloques completos (archivos bloque-1.txt … bloque-4.txt de esta carpeta). Reemplazaron las versiones resumidas por Meta, que traían un enlace falso de Wompi.
-- Respuestas: «Personas que provienen de anuncios» = Responde la IA. «Mis contactos» y «Todas las demás personas» = Sugiere la IA.
+- Respuestas (desde el 27 dic): «Personas que provienen de anuncios» = Responde la IA. «Todas las demás personas» = Responde la IA (antes: Sugiere la IA, por eso casi nadie recibía respuesta). «Mis contactos» = Desactivado.
 - Conocimientos > Información de la empresa: descripción (857 caracteres, las 4 guías a la venta y Calma Mental próximamente), horario (todos los días, tienda digital) y sitio web.
 - Conocimientos > Información de compra: Cómo y dónde comprar, Pago aceptado, Política de envíos y Política de devoluciones, todos reescritos sin el enlace falso de Wompi.
 - Ejemplos de respuestas: la lista conserva ejemplos viejos de otros productos (Consola M15, Bota CIMA, Game TV Stick, breakers). Al intentar agregar ejemplos nuevos, WhatsApp respondió con error; no se pudo.
