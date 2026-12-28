@@ -85,3 +85,29 @@ Son para analizar y decidir cómo hacer un creativo cuando toque generarlo. No s
 - Titular en serif grueso color café oscuro y frase de apoyo en cursiva. Máximo 2 frases.
 - Sin afirmar nada de quien mira. En anuncios, frases impersonales: «Hay una edad en que la cargan dormida hasta la cama. Después ya no.»
 - Para generar la ilustración en Flow (pegar tal cual): *Acuarela sepia sobre papel crema texturado, estilo ilustración editorial, un papá visto de espalda carga a una niña dormida hacia una casa con la puerta iluminada en la noche, camioneta al lado, salpicaduras de tinta marrón, sin texto, cuadrada 1:1.* El texto se pone después con el generador, para que quede nítido.
+
+## Referencias 13 a 15 (28 dic 2026) y la serie de valor V01–V14
+Luis pidió contenido **orgánico sin vender**, para conseguir «me gusta», compartidos y seguidores, con mensajes que hagan decir «esto me pasa a mí». Las imágenes originales no se guardan aquí (son de otros creadores y el repositorio es público).
+
+13. **«Solo una madre ama sin condiciones…»** (acuarela pastel): cielo durazno y lila, pradera con flores, una hoja de papel translúcido con las esquinas dobladas en el centro, ramas con flores y mariposas en las esquinas, una madre y su hija caminando por un sendero, firma de una página. Texto negro en serif normal, dos bloques separados por un renglón. **Por qué funciona:** la frase es una dedicatoria a las madres, se comparte etiquetando; la imagen es suave y se siente como una tarjeta. **Adaptación (T1 pastel):** misma composición, pero pradera, flores, mariposas y figuras dibujadas por nosotros en código, cuatro paletas (amanecer, lila, dorado, menta), palabras clave en cursiva ocre y firma «— Esencia de Hoy —». Frases universales, sin dedicar a nadie.
+14. **«No tiempo de pantalla hasta…»** (página para colorear en blanco y negro): título negro gordo, un niño al centro con un celular y seis viñetas con niños haciendo cada tarea (leer, tarea, ordenar, quehacer, dos actividades creativas). Es una **lista para imprimir y pegar en la nevera**. **Por qué funciona:** se guarda y se comparte entre papás porque resuelve una discusión de casa; el título es una regla. **Adaptación (T2 lista):** seis casillas con iconos de línea gruesa (Lucide, licencia ISC), casilla vacía para marcar, título enorme en Fredoka y subrayado ocre, pie «Guárdalo · Compártelo». Cuatro listas: humor («Cosas que pasan en casas con niños»), «Antes de la pantalla…», «En esta casa…» y «Antes de dormir…». Las ideas son sugerencias de casa, sin cifras médicas.
+15. **«El tiempo es más valioso que el dinero…»** (acuarela cálida): titular manuscrito en mayúsculas negras con dos palabras en ocre sobre papel acuarela con manchas amarillas, y debajo una ilustración de acuarela de un papá que cubre a su hijo dormido, con reloj, llaves y billetera como objetos que cuentan la historia. **Por qué funciona:** contraste de dos valores («tiempo» frente a «dinero») y una escena que lo demuestra sin explicarlo. **Adaptación (T3 acuarela):** escenas propias (las de papá e hija) convertidas en pintura con OpenCV, borde de acuarela mojada, titular en Kalam con las palabras clave en ocre, y preguntas con «Cuéntalo en los comentarios».
+
+### Lo que comparten las 15 (para decidir cada pieza)
+- La frase se entiende sola, tiene de 8 a 20 palabras y toca una emoción o una costumbre de casa.
+- Hay **dos o tres niveles de texto** y **una o dos palabras resaltadas** (ocre en nuestra marca).
+- Hay un **objeto o escena que cuenta la historia** (reloj, trenza, puzle, taza de chocolate), no una foto de stock.
+- El llamado a la acción está en el pie de la publicación: **comenta, guarda, comparte, etiqueta, sigue**. Nunca un producto ni un precio.
+
+### Serie V01–V14 (programada del 28 dic al 3 ene, a las 6:00 a. m. y a las 9:00 p. m.)
+| Plantilla | Piezas | Qué busca |
+|---|---|---|
+| T1 pastel (frases) | V01, V02, V03, V04 | compartidos y «me gusta» |
+| T2 lista (guardar) | V05 humor, V06 pantalla, V07 en esta casa, V08 antes de dormir | guardados y etiquetas |
+| T3 acuarela (frase) | V09, V10, V11, V12 | «me gusta» y compartidos |
+| T3 acuarela (pregunta) | V13 infancia, V14 frase de los papás | comentarios |
+- **Por qué esas horas (hipótesis para medir):** las 6:00 a. m. es la hora de las frases que acompañan al despertar; las 9:00 p. m., la de lo que se comparte y se comenta antes de dormir. Las 7:45, 12:30 y 7:00 p. m. siguen ocupadas por las piezas de los productos.
+- Las piezas llevan `campana = comunidad`: el respondedor automático solo agradece (sin vender ni mandar a WhatsApp) y manda a revisión cualquier pregunta de compra.
+- Sin enlace en el primer comentario (Instagram no deja enlaces en comentarios). Instagram usa «Guárdalo, compártelo, síguenos»; Facebook usa «Compártelo, sigue la página».
+- Generador: `build_organico.py` (T1, T2, T3 y la historia 9:16). Calendario: `agregar_calendario_organico.py`.
+- **Qué se mide:** alcance, compartidos, guardados y seguidores nuevos por plantilla con `automatizacion/medir_publicaciones.py`. La que gane más compartidos se repite con frases nuevas; la que no, se cambia.
