@@ -32,7 +32,7 @@ WA_MOSTRAR = '311 708 2179'
 
 DELICADO = ['abus', 'violacion', 'violen', 'maltrat', 'suicid', 'matarme', 'quitarme la vida', 'quiero morir',
             'autolesion', 'golpea', 'golpes', 'amenaz', 'deprim', 'custodia', 'demanda', 'abogado', 'icbf',
-            'denuncia']
+            'denuncia', 'ansiedad', 'panico', 'psicolog', 'psiquiatr', 'medicamento', 'trastorno', 'ataque de', 'crisis']
 QUEJA = ['estafa', 'fraude', 'mentira', 'robo', 'spam', 'basura', 'engano', 'falso', 'ladron', 'timo']
 INTERES = re.compile(
     r'\b(precio|cuanto|costo|cuesta|vale|valor|link|enlace|info|informacion|quiero|quisiera|interesa|interesada|'
@@ -81,6 +81,15 @@ R_FB_HABLANDO = [
 R_IG_HABLANDO = [
     '¡Hola! El enlace está en la biografía de este perfil: elige «Hablando con Amor».',
     '¡Gracias por tu interés! En el enlace de la biografía elige «Hablando con Amor».',
+]
+# Piezas de «Calma Mental» (campana = 'calma'): no hablan de la guía de crianza ni de su WhatsApp
+R_FB_CALMA = [
+    '¡Hola! Aquí ves lo que incluye «Calma Mental», el precio y cómo se paga: {url}',
+    '¡Gracias por tu interés! Todo sobre «Calma Mental» está aquí: {url}',
+]
+R_IG_CALMA = [
+    '¡Hola! El enlace está en la biografía de este perfil: elige «Calma Mental».',
+    '¡Gracias por tu interés! En el enlace de la biografía elige «Calma Mental».',
 ]
 R_GENERICO = [
     '¡Gracias por comentar!',
@@ -187,10 +196,11 @@ def main():
         es_kit = cal[pid].get('campana') == 'kit'
         es_postres = cal[pid].get('campana') == 'postres'
         es_hablando = cal[pid].get('campana') == 'hablando'
+        es_calma = cal[pid].get('campana') == 'calma'
         es_comunidad = cal[pid].get('campana') == 'comunidad'
         if es_comunidad and cat == 'interes':
             cat, motivo = 'revisar', 'pregunta o posible solicitud; requiere respuesta humana'
-        if (es_kit or es_postres or es_hablando) and cat == 'edad':
+        if (es_kit or es_postres or es_hablando or es_calma) and cat == 'edad':
             cat, motivo = 'revisar', 'pregunta'
         resumen = texto.replace('\n', ' ')[:90]
         if cat == 'revisar':
@@ -202,6 +212,11 @@ def main():
             return
         if es_comunidad:
             r = variante(R_COMUNIDAD, c_id)
+        elif es_calma and cat == 'interes':
+            if canal == 'facebook':
+                r = variante(R_FB_CALMA, c_id).format(url=cal[pid]['enlace_landing'])
+            else:
+                r = variante(R_IG_CALMA, c_id)
         elif es_hablando and cat == 'interes':
             if canal == 'facebook':
                 r = variante(R_FB_HABLANDO, c_id).format(url=cal[pid]['enlace_landing'])
