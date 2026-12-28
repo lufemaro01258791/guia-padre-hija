@@ -3,7 +3,7 @@
 """Recolecta métricas disponibles para publicaciones editoriales; fallos parciales quedan registrados."""
 import os,json,datetime as dt,urllib.request,urllib.parse,urllib.error
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[2]; DIR=ROOT/"contenido"/"esencia"
+ROOT=Path(__file__).resolve().parents[1]; DIR=ROOT/"contenido"/"esencia"
 TOKEN=os.environ["META_PAGE_TOKEN"]; API=os.getenv("META_GRAPH_VERSION","v26.0")
 def get(path,params=None):
     d=dict(params or {}); d["access_token"]=TOKEN
