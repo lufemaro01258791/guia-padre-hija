@@ -1,0 +1,43 @@
+name: Editar precio en publicaciones ya publicadas
+
+# Se activa al cambiar contenido/editar-precio.txt (primera palabra: listar o aplicar).
+# Usa los mismos secretos del publicador. El resultado queda en contenido/editar-precio-log.txt
+
+on:
+  push:
+    paths:
+      - 'contenido/editar-precio.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: editar-precio
+  cancel-in-progress: false
+
+jobs:
+  editar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Editar precio
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python automatizacion/editar_precio.py
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "publicador"
+          git config user.email "publicador@users.noreply.github.com"
+          git add contenido/editar-precio-log.txt || true
+          git diff --cached --quiet || git commit -m "Resultado de editar precio"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done

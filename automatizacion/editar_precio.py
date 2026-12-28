@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Cambia el precio viejo ($24.900) por el de lanzamiento ($9.000) en lo que YA está publicado.
+
+Qué hace:
+  - Facebook: edita el texto de cada publicación (y el primer comentario de la Página si trae el precio).
+  - Instagram: la API de Meta NO permite editar el texto de una publicación. Solo se informa cuáles
+    quedaron con el precio viejo. El primer comentario de la Página se reemplaza (comentario nuevo + borrar el viejo).
+
+Modo (primera palabra de contenido/editar-precio.txt):
+  listar   -> solo lee y cuenta, no cambia nada
+  aplicar  -> hace los cambios
+El resultado queda en contenido/editar-precio-log.txt
+"""
+import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+
+GV = os.environ.get('GRAPH_VERSION', 'v26.0')
+TOKEN = os.environ.get('META_PAGE_TOKEN', '')
+PAGE = os.environ.get('FB_PAGE_ID', '')
+IG = os.environ.get('IG_USER_ID', '')
+HOST = 'https://graph.facebook.com'
+VIEJO = '24.900'
+
+LOG = []
+
+
+def log(*a):
+    s = ' '.join(str(x) for x in a)
+    print(s, flush=True)
+    LOG.append(s)
+
+
+def http(method, url, data=None):
+    body = urllib.parse.urlencode(data).encode() if (data is not None and method == 'POST') else None
+    req = urllib.request.Request(url, data=body, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            txt = r.read().decode()
+    except urllib.error.HTTPError as e:
+        txt = e.read().decode()
+        raise RuntimeError(f'HTTP {e.code}: {txt[:300]}')
+    return json.loads(txt) if txt else {}
+
+
+def graph(path, data=None, method='POST'):
+    d = dict(data or {})
+    d['access_token'] = TOKEN
+    url = f'{HOST}/{GV}/{path}'
+    if method in ('GET', 'DELETE'):
+        return http(method, url + '?' + urllib.parse.urlencode(d))
+    return http('POST', url, d)
+
+
+def nuevo(t):
+    t = t.replace('$24.900 COP · pago único', '$9.000 COP · precio de lanzamiento · pago único')
+    t = t.replace('$24.900 COP, pago único', '$9.000 COP (precio de lanzamiento), pago único')
+    return t
+
+
+def main():
+    modo = (open('contenido/editar-precio.txt').read().split() or ['listar'])[0]
+    log(f'Modo: {modo}')
+    if not (TOKEN and PAGE and IG):
+        log('Faltan los secretos de Meta. No se hace nada.')
+        return
+    estado = json.load(open('contenido/estado.json'))
+    aplicar = modo == 'aplicar'
+    resumen = dict(fb_con_precio=0, fb_editados=0, fb_fallos=0, fbc_editados=0, ig_con_precio=0,
+                   igc_cambiados=0, igc_fallos=0)
+
+    for pid, v in estado.items():
+        fb = v.get('facebook')
+        ig = v.get('instagram')
+        # ---------------- Facebook: texto de la publicación
+        if fb:
+            try:
+                es_foto = '_' not in str(fb)
+                if es_foto:
+                    r = graph(str(fb), dict(fields='name,page_story_id'), method='GET')
+                    texto = r.get('name') or ''
+                    post_id = r.get('page_story_id') or ''
+                else:
+                    r = graph(str(fb), dict(fields='message'), method='GET')
+                    texto = r.get('message') or ''
+                    post_id = str(fb)
+                if VIEJO in texto:
+                    resumen['fb_con_precio'] += 1
+                    nt = nuevo(texto)
+                    if VIEJO in nt:
+                        log(f'[{pid}] FB: queda precio viejo en un formato que no conozco; no se toca')
+                    elif aplicar:
+                        ok = False
+                        errores = []
+                        if post_id:
+                            try:
+                                graph(post_id, dict(message=nt))
+                                ok = True
+                            except RuntimeError as e:
+                                errores.append('post: ' + str(e)[:160])
+                        if not ok and es_foto:
+                            try:
+                                graph(str(fb), dict(name=nt))
+                                ok = True
+                            except RuntimeError as e:
+                                errores.append('foto: ' + str(e)[:160])
+                        if ok:
+                            # verificar
+                            if es_foto:
+                                chk = graph(str(fb), dict(fields='name'), method='GET').get('name', '')
+                            else:
+                                chk = graph(str(fb), dict(fields='message'), method='GET').get('message', '')
+                            if VIEJO not in chk and '9.000' in chk:
+                                resumen['fb_editados'] += 1
+                                log(f'[{pid}] FB editado y verificado')
+                            else:
+                                resumen['fb_fallos'] += 1
+                                log(f'[{pid}] FB: la API dijo OK pero el texto sigue igual')
+                        else:
+                            resumen['fb_fallos'] += 1
+                            log(f'[{pid}] FB no se pudo editar: ' + ' | '.join(errores))
+                    else:
+                        log(f'[{pid}] FB tiene el precio viejo (se editaría)')
+                # comentarios de la Página en esa publicación
+                obj = post_id or str(fb)
+                try:
+                    cs = graph(f'{obj}/comments', dict(fields='id,message,from', limit='50'), method='GET').get('data', [])
+                except RuntimeError:
+                    cs = []
+                for c in cs:
+                    m = c.get('message') or ''
+                    if VIEJO in m and str((c.get('from') or {}).get('id')) == str(PAGE):
+                        if aplicar:
+                            try:
+                                graph(c['id'], dict(message=nuevo(m)))
+                                resumen['fbc_editados'] += 1
+                                log(f'[{pid}] FB comentario editado')
+                            except RuntimeError as e:
+                                log(f'[{pid}] FB comentario no se pudo editar: {str(e)[:160]}')
+                        else:
+                            log(f'[{pid}] FB comentario con precio viejo (se editaría)')
+            except RuntimeError as e:
+                resumen['fb_fallos'] += 1
+                log(f'[{pid}] FB error al leer: {str(e)[:200]}')
+            time.sleep(0.7)
+
+        # ---------------- Instagram
+        if ig:
+            try:
+                cap = graph(str(ig), dict(fields='caption'), method='GET').get('caption') or ''
+                if VIEJO in cap:
+                    resumen['ig_con_precio'] += 1
+                    log(f'[{pid}] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id {ig})')
+                cs = graph(f'{ig}/comments', dict(fields='id,text,username', limit='50'), method='GET').get('data', [])
+                for c in cs:
+                    t = c.get('text') or ''
+                    if VIEJO in t:
+                        if aplicar:
+                            try:
+                                n = graph(f'{ig}/comments', dict(message=nuevo(t))).get('id')
+                                if n:
+                                    graph(c['id'], method='DELETE')
+                                    resumen['igc_cambiados'] += 1
+                                    log(f'[{pid}] IG comentario reemplazado')
+                            except RuntimeError as e:
+                                resumen['igc_fallos'] += 1
+                                log(f'[{pid}] IG comentario no se pudo reemplazar: {str(e)[:160]}')
+                        else:
+                            log(f'[{pid}] IG comentario con precio viejo (se reemplazaría)')
+            except RuntimeError as e:
+                log(f'[{pid}] IG error al leer: {str(e)[:200]}')
+            time.sleep(0.7)
+
+    log('RESUMEN ' + json.dumps(resumen, ensure_ascii=False))
+    with open('contenido/editar-precio-log.txt', 'w', encoding='utf-8') as f:
+        f.write('\n'.join(LOG) + '\n')
+
+
+if __name__ == '__main__':
+    main()
