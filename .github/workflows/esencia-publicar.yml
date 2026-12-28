@@ -1,0 +1,36 @@
+name: Publicar Esencia de hoy
+on:
+  schedule:
+    - cron: '5 13 * * *' # 08:05 America/Bogota; GitHub puede retrasar el inicio
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: esencia-publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Publicar piezas que correspondan
+        env:
+          META_PAGE_TOKEN: \${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: \${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: \${{ secrets.IG_USER_ID }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+          META_GRAPH_VERSION: v26.0
+        run: python automatizacion/esencia_publicar.py
+      - name: Guardar estado de publicación
+        if: always()
+        run: |
+          git config user.name "esencia-publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contenido/esencia/calendario.json contenido/esencia/estado_publicacion.json
+          git diff --cached --quiet || git commit -m "Registrar publicaciones Esencia de hoy"
+          git pull --rebase origin main
+          git push
