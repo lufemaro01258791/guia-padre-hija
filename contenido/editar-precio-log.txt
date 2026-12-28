@@ -1,0 +1,44 @@
+Modo: listar
+[R01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AJWli4HI73tEHfx5w7xrdLu"}}
+[V02] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"A0odSGeBKNMnJV1QIV1mTTu"}}
+[P01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AsQ2GDXWyhefAbzFIW9PEWK"}}
+[A01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AlqWwcAe_s1Vo9N7PcHsArY"}}
+[A01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18083641571766716)
+[N01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AihFCmJPgORCNa5_xm50Jx9"}}
+[N01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17918011362398492)
+[C21] FB tiene el precio viejo (se editaría)
+[C21] FB comentario con precio viejo (se editaría)
+[C21] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113079884339499)
+[N02] FB tiene el precio viejo (se editaría)
+[N02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18103278368106758)
+[N15] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"A2lu6l2H4mi1jas-RtfZ9_P"}}
+[N15] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17887183110534912)
+[X01] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AxjR-NEL12CTC333QNosZ6E"}}
+[X01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18130319572935093)
+[X09] FB tiene el precio viejo (se editaría)
+[X09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18139992706673363)
+[Y06] FB tiene el precio viejo (se editaría)
+[Y06] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18125234557954160)
+[N03] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AB6Nq12eTzL-uxyITCh_fcD"}}
+[N03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18124570427106190)
+[X02] FB tiene el precio viejo (se editaría)
+[X02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113054861202417)
+[Y01] FB tiene el precio viejo (se editaría)
+[Y01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17964033414017214)
+[N04] FB tiene el precio viejo (se editaría)
+[N04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18168015445500643)
+[X03] FB tiene el precio viejo (se editaría)
+[X03] FB comentario con precio viejo (se editaría)
+[X03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18400106689163317)
+[C09] FB tiene el precio viejo (se editaría)
+[C09] FB comentario con precio viejo (se editaría)
+[C09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18123583781009297)
+[Y02] FB tiene el precio viejo (se editaría)
+[Y02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113820491264658)
+[N05] FB tiene el precio viejo (se editaría)
+[N05] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18591114304077307)
+[R10] FB error al leer: HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (page_story_id)","type":"OAuthException","code":100,"fbtrace_id":"AVPqfalN3gtIKhjrXW3iEmA"}}
+[X04] FB tiene el precio viejo (se editaría)
+[X04] FB comentario con precio viejo (se editaría)
+[X04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18119774072336959)
+RESUMEN {"fb_con_precio": 12, "fb_editados": 0, "fb_fallos": 9, "fbc_editados": 0, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
