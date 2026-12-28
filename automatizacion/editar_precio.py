@@ -75,9 +75,9 @@ def main():
             try:
                 es_foto = '_' not in str(fb)
                 if es_foto:
-                    r = graph(str(fb), dict(fields='name,page_story_id'), method='GET')
+                    r = graph(str(fb), dict(fields='name'), method='GET')
                     texto = r.get('name') or ''
-                    post_id = r.get('page_story_id') or ''
+                    post_id = f'{PAGE}_{fb}'
                 else:
                     r = graph(str(fb), dict(fields='message'), method='GET')
                     texto = r.get('message') or ''
@@ -120,7 +120,7 @@ def main():
                     else:
                         log(f'[{pid}] FB tiene el precio viejo (se editaría)')
                 # comentarios de la Página en esa publicación
-                obj = post_id or str(fb)
+                obj = str(fb) if es_foto else post_id
                 try:
                     cs = graph(f'{obj}/comments', dict(fields='id,message,from', limit='50'), method='GET').get('data', [])
                 except RuntimeError:
