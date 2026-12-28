@@ -126,6 +126,13 @@ p+p{margin-top:12px}
 .q-mas{margin-top:14px;font-size:16.5px;color:#33464C}
 .q-res .btn{margin-top:16px}
 .q-otra{display:block;width:100%;margin-top:8px;padding:12px;border:0;background:transparent;color:var(--mar);font-family:var(--display);font-weight:700;font-size:15px;text-decoration:underline;cursor:pointer}
+.hq{background:#FFF9EE;color:var(--tinta);border-radius:22px;padding:13px 14px 8px;margin:0 0 14px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.hq-t{font-family:var(--display);font-weight:800;font-size:16.5px;line-height:1.25;color:var(--noche)}
+.hq .q-p{display:none}
+.hq .q-ops{margin:10px 0 4px}
+.hq .q-ops button{min-height:50px;padding:8px 6px;font-size:14.5px;border-radius:14px}
+.hq .q-e{font-size:16.5px}.hq .q-t{font-size:18px}.hq .q-mas{font-size:15px;margin-top:10px}
+.hq .q-res .btn{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.q-dedo,.q-res{animation:none}}
 
 /* escena */
@@ -251,7 +258,12 @@ footer a{color:#CFE2F6;text-decoration:underline}
 </style>
 <script>
 var PIXEL_ID='2602798103507347';
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+/* Los píxeles (Meta y TikTok) pesan más que la propia página. Se bajan cuando la página ya cargó, la persona toca o scrollea, o pasan 3 s. Así la pantalla de arriba aparece antes y el registro de visitas arranca antes. */
+(function(){var cola=[],ya=0;function ir(){if(ya)return;ya=1;cola.forEach(function(f){try{f();}catch(e){}});cola=[];}
+window.EH_tarde=function(f){if(ya)f();else cola.push(f);};
+window.addEventListener('load',function(){setTimeout(ir,200);});setTimeout(ir,3000);
+['touchstart','pointerdown','scroll','keydown'].forEach(function(n){window.addEventListener(n,ir,{once:true,passive:true});});})();
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];window.EH_tarde(function(){s.parentNode.insertBefore(t,s)})}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 /* Código anónimo del navegador: ayuda a Meta a reconocer la misma visita entre páginas. Las visitas del dueño (eh_interno) no se envían a Meta. */
 var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a-f-]{36}$/.test(v)){if(!window.crypto||!crypto.randomUUID)return '';v=crypto.randomUUID();localStorage.setItem(k,v);}return v;}catch(e){return '';}})();
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
@@ -269,11 +281,77 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
     <p class="eyebrow">Guía en PDF para papás · hijas de 3 a 17 años</p>
     <h1 id="h1">Qué decirle a tu hija <mark>cuando se enoja</mark>, con frases listas para usar</h1>
     <p class="sub" id="sub"><b>«Criar a mi hija»</b> es una guía práctica en PDF, para leer en el celular.</p>
+<script>
+/* Titular según el anuncio: va aquí, justo debajo del titular, para que no se vea el cambio de texto. */
+(function(){
+  /* Variantes por anuncio: la página cambia el titular según el parámetro ?a=A|B|C|D */
+  var V={
+    A:{h:'La primera menstruación de tu hija: qué decirle, qué tener listo y cómo usar una toalla higiénica',
+       s:'El capítulo 7 trae las frases, el kit y el paso a paso. La guía completa tiene 15 capítulos y 5 bonos para imprimir.'},
+    B:{h:'Una rutina de mañana en 4 pasos, con plantillas para imprimir y qué hacer cuando se rompe',
+       s:'Capítulo 4 y Bono 1 de una guía de 68 páginas para criar a tu hija. Incluye 5 bonos para imprimir.'},
+    C:{h:'50 frases para cuando tu hija se cierra, llora o dice “no quiero hablar”',
+       s:'Son el Bono 2 de una guía de 68 páginas con qué decir y qué hacer en cada etapa. Incluye 5 bonos para imprimir.'},
+    D:{h:'Un plan de 30 días para criar a tu hija con cariño y límites',
+       s:'El capítulo 15 te da un paso pequeño por día. La guía tiene 15 capítulos y 5 bonos para imprimir.'}
+  };
+  var vk='G';
+  try{var q=new URLSearchParams(location.search);var a=(q.get('a')||q.get('v')||'').toUpperCase();if(V[a])vk=a;}catch(e){}
+  if(V[vk]){
+    document.getElementById('h1').textContent=V[vk].h;
+    document.getElementById('sub').textContent=V[vk].s;
+  }
+
+  /* Coincidencia con el anuncio: según utm_content (E_, B_, C_) cambia el titular.
+     El anuncio P9000 de TikTok repite en el titular lo que dice el video («padre soltero de una niña que ya casi es mujer»). Los demás visitantes ven el titular de siempre. Si llega ?a=, manda ese. */
+  var ANG={
+    P9000:{k:'P9000',
+       h:'¿Padre soltero de una niña que ya casi es mujer? <mark>Qué decirle cuando se enoja</mark>',
+       s:'Una guía en PDF con frases listas para usar, qué hacer en cada edad y cómo hablarle de la primera menstruación (capítulo 7).'},
+    E:{k:'E10',
+       h:'10 minutos al día con tu hija, sin pantallas, y cómo hacer que cuenten',
+       s:'Capítulo 12 (p. 53) y Bono 3: 45 actividades de 15 minutos, 30 minutos o más, gratis o de bajo costo. Guía de 68 páginas con 5 bonos para imprimir.'},
+    B:{k:'B20',
+       h:'La noche en 20 minutos, con pasos claros y frases listas para usar',
+       s:'Está en el capítulo 4 (p. 15) y en el Planificador de rutinas del Bono 1. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'},
+    C:{k:'CT',
+       h:'La trenza de tres, paso a paso, y cómo cuidar el pelo de tu hija sin perder la paciencia',
+       s:'Capítulo 6 (p. 24): pelo, higiene, ropa y salud. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'}
+  };
+  try{
+    if(!V[vk]){
+      var uc=(new URLSearchParams(location.search).get('utm_content')||'').toUpperCase().split('_')[0];
+      var g=ANG[uc];
+      if(g){
+        vk=g.k;
+        document.getElementById('h1').innerHTML=g.h;
+        document.getElementById('sub').textContent=g.s;
+      }
+    }
+  }catch(e){}
+
+  window.EH_VK=vk;
+})();
+</script>
     <ul class="ticks">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>50 frases</b> para cuando se enoja o llora</span></li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Qué hacer en cada edad</b>, de 3 a 17 años</span></li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>5 bonos para imprimir</b> y plan de 30 días</span></li>
     </ul>
+    <div class="hq"><p class="hq-t">Pruébalo ahora: toca la frase que más te dice tu hija</p>
+<div class="quiz" id="quiz">
+      <div id="qOps">
+        <p class="q-p"><span class="q-dedo" aria-hidden="true"></span>Elige una</p>
+        <div class="q-ops" role="group" aria-label="Frases que dice ella"><button type="button" data-e="“¡Eres el peor papá del mundo!”" data-t="“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”">“¡Eres el peor papá!”</button><button type="button" data-e="“No quiero hablar.”" data-t="“Está bien. Estoy aquí cuando quieras.”">“No quiero hablar”</button><button type="button" data-e="“Déjame en paz.”" data-t="“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”">“Déjame en paz”</button><button type="button" data-e="“No es justo.”" data-t="“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”">“No es justo”</button><button type="button" data-e="“Nadie me entiende.”" data-t="“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”">“Nadie me entiende”</button><button type="button" data-e="“Me siento fea.”" data-t="“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”">“Me siento fea”</button></div>
+      </div>
+      <div class="q-res" id="qRes" hidden aria-live="polite">
+        <p class="q-e"><small>Ella dice</small><span id="qE"></span></p>
+        <p class="q-t"><small>Tú puedes decir</small><span id="qT"></span></p>
+        <p class="q-mas">Esta es <b>1 de las 50 frases</b> de la guía. Trae también qué hacer en cada edad, rutinas y 5 bonos para imprimir.</p>
+        <button class="btn cta" id="btn3" type="button"><span class="bl"><b>Quiero la guía</b><i>$9.000 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="q-otra" id="qOtra" type="button">Probar con otra frase</button>
+      </div>
+    </div></div>
     <div class="offer" id="oferta">
       <div class="of-top">
         <img src="img/hero-portada.webp" width="200" height="284" alt="Portada de la guía Criar a mi hija" fetchpriority="high" decoding="async">
@@ -345,31 +423,11 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   </div>
 </section>
 
-<section class="s alt" id="frase">
-  <div class="wrap">
-    <h2>Pruébalo ahora</h2>
-    <p class="lead">Toca la frase que más escuchas y mira qué puedes responderle.</p>
-    <div class="quiz" id="quiz">
-      <div id="qOps">
-        <p class="q-p"><span class="q-dedo" aria-hidden="true"></span>Elige una</p>
-        <div class="q-ops" role="group" aria-label="Frases que dice ella"><button type="button" data-e="“¡Eres el peor papá del mundo!”" data-t="“Veo que estás muy molesta. Cuando estés lista, me cuentas qué te dolió.”">“¡Eres el peor papá!”</button><button type="button" data-e="“No quiero hablar.”" data-t="“Está bien. Estoy aquí cuando quieras.”">“No quiero hablar”</button><button type="button" data-e="“Déjame en paz.”" data-t="“Te doy espacio. Estoy en la sala; cuando quieras, hablamos.”">“Déjame en paz”</button><button type="button" data-e="“No es justo.”" data-t="“Cuéntame qué te parece injusto. Voy a escucharte antes de responder.”">“No es justo”</button><button type="button" data-e="“Nadie me entiende.”" data-t="“Cuéntame lo que sientes; quiero entenderte, aunque me demore.”">“Nadie me entiende”</button><button type="button" data-e="“Me siento fea.”" data-t="“Gracias por decírmelo. Para mí eres valiosa tal como eres. ¿Qué pasó hoy que te hizo sentir así?”">“Me siento fea”</button></div>
-      </div>
-      <div class="q-res" id="qRes" hidden aria-live="polite">
-        <p class="q-e"><small>Ella dice</small><span id="qE"></span></p>
-        <p class="q-t"><small>Tú puedes decir</small><span id="qT"></span></p>
-        <p class="q-mas">Esta es <b>1 de las 50 frases</b> de la guía. Trae también qué hacer en cada edad, rutinas y 5 bonos para imprimir.</p>
-        <button class="btn cta" id="btn3" type="button"><span class="bl"><b>Quiero la guía</b><i>$9.000 COP · descarga al instante</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button class="q-otra" id="qOtra" type="button">Probar con otra frase</button>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="s" id="escena">
   <div class="wrap">
     <h2>Mira ese momento, y cómo puede terminar distinto</h2>
     <p class="lead">Ella dice “eres el peor papá del mundo” y él responde con calma. La guía te da qué decir y qué hacer: Bono 2, <b>50 frases para conectar</b>, y el capítulo 3, página 11.</p>
-    <video class="escv" id="escV" controls playsinline preload="none" poster="img/escena-flow.jpg" width="540" height="960" aria-label="Escena creada con IA: una niña dice “eres el peor papá del mundo” y su papá responde con calma"><source src="img/escena-flow.mp4" type="video/mp4"></video>
+    <video class="escv" id="escV" controls playsinline preload="none" data-poster="img/escena-flow.jpg" width="540" height="960" aria-label="Escena creada con IA: una niña dice “eres el peor papá del mundo” y su papá responde con calma"><source src="img/escena-flow.mp4" type="video/mp4"></video>
     <p class="small escv-c">Escena animada hecha con IA. Toca para verla con sonido.</p>
   </div>
 </section>
@@ -561,53 +619,17 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 <div class="sticky" id="sticky"><button class="btn" id="btnSticky" type="button"><span class="bl"><b>Quiero la guía · $9.000</b><i>Nequi, Bancolombia, Davivienda o tarjeta</i></span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2A1600"/><path d="M9.5 6.8l5.2 5.2-5.2 5.2" fill="none" stroke="#FFB52E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 
 <script>
+/* El póster del video (46 KB) se baja solo cuando el video está por verse. */
+(function(){var v=document.getElementById('escV');if(!v)return;var p=v.getAttribute('data-poster');function ya(){if(p){v.setAttribute('poster',p);p=null;}}
+if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){ya();o.disconnect();}},{rootMargin:'600px 0px'}).observe(v);}else{window.addEventListener('load',function(){setTimeout(ya,1500);});}})();
+</script>
+<script>
 (function(){
   var PRICE=9000;
   var BTN_IDS=['btn1','btn2','btn3','btn4','btn5','btn6','btnSticky'];
   var reduce=false;try{reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
 
-  /* Variantes por anuncio: la página cambia el titular según el parámetro ?a=A|B|C|D */
-  var V={
-    A:{h:'La primera menstruación de tu hija: qué decirle, qué tener listo y cómo usar una toalla higiénica',
-       s:'El capítulo 7 trae las frases, el kit y el paso a paso. La guía completa tiene 15 capítulos y 5 bonos para imprimir.'},
-    B:{h:'Una rutina de mañana en 4 pasos, con plantillas para imprimir y qué hacer cuando se rompe',
-       s:'Capítulo 4 y Bono 1 de una guía de 68 páginas para criar a tu hija. Incluye 5 bonos para imprimir.'},
-    C:{h:'50 frases para cuando tu hija se cierra, llora o dice “no quiero hablar”',
-       s:'Son el Bono 2 de una guía de 68 páginas con qué decir y qué hacer en cada etapa. Incluye 5 bonos para imprimir.'},
-    D:{h:'Un plan de 30 días para criar a tu hija con cariño y límites',
-       s:'El capítulo 15 te da un paso pequeño por día. La guía tiene 15 capítulos y 5 bonos para imprimir.'}
-  };
-  var vk='G';
-  try{var q=new URLSearchParams(location.search);var a=(q.get('a')||q.get('v')||'').toUpperCase();if(V[a])vk=a;}catch(e){}
-  if(V[vk]){
-    document.getElementById('h1').textContent=V[vk].h;
-    document.getElementById('sub').textContent=V[vk].s;
-  }
-
-  /* Coincidencia con el anuncio: según utm_content (E_, B_, C_) cambia el titular.
-     Los anuncios P y A de TikTok, y los visitantes sin utm_content, ven el titular de siempre. Si llega ?a=, manda ese. */
-  var ANG={
-    E:{k:'E10',
-       h:'10 minutos al día con tu hija, sin pantallas, y cómo hacer que cuenten',
-       s:'Capítulo 12 (p. 53) y Bono 3: 45 actividades de 15 minutos, 30 minutos o más, gratis o de bajo costo. Guía de 68 páginas con 5 bonos para imprimir.'},
-    B:{k:'B20',
-       h:'La noche en 20 minutos, con pasos claros y frases listas para usar',
-       s:'Está en el capítulo 4 (p. 15) y en el Planificador de rutinas del Bono 1. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'},
-    C:{k:'CT',
-       h:'La trenza de tres, paso a paso, y cómo cuidar el pelo de tu hija sin perder la paciencia',
-       s:'Capítulo 6 (p. 24): pelo, higiene, ropa y salud. Guía de 68 páginas para papás que crían a una hija, con 5 bonos para imprimir.'}
-  };
-  try{
-    if(!V[vk]){
-      var uc=(new URLSearchParams(location.search).get('utm_content')||'').toUpperCase().split('_')[0];
-      var g=ANG[uc];
-      if(g){
-        vk=g.k;
-        document.getElementById('h1').textContent=g.h;
-        document.getElementById('sub').textContent=g.s;
-      }
-    }
-  }catch(e){}
+  var vk=window.EH_VK||'G';
 
   /* Píxel de Meta */
   function fb(){try{if(window.fbq)fbq.apply(null,arguments)}catch(e){}}

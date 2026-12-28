@@ -275,7 +275,12 @@ footer a{color:#CFE2F6;text-decoration:underline}
 
 <script>
 var PIXEL_ID='2602798103507347';
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+/* Los píxeles (Meta y TikTok) pesan más que la propia página. Se bajan cuando la página ya cargó, la persona toca o scrollea, o pasan 3 s. Así la pantalla de arriba aparece antes y el registro de visitas arranca antes. */
+(function(){var cola=[],ya=0;function ir(){if(ya)return;ya=1;cola.forEach(function(f){try{f();}catch(e){}});cola=[];}
+window.EH_tarde=function(f){if(ya)f();else cola.push(f);};
+window.addEventListener('load',function(){setTimeout(ir,200);});setTimeout(ir,3000);
+['touchstart','pointerdown','scroll','keydown'].forEach(function(n){window.addEventListener(n,ir,{once:true,passive:true});});})();
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];window.EH_tarde(function(){s.parentNode.insertBefore(t,s)})}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 /* Código anónimo del navegador: ayuda a Meta a reconocer la misma visita entre páginas. Las visitas del dueño (eh_interno) no se envían a Meta. */
 var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a-f-]{36}$/.test(v)){if(!window.crypto||!crypto.randomUUID)return '';v=crypto.randomUUID();localStorage.setItem(k,v);}return v;}catch(e){return '';}})();
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();

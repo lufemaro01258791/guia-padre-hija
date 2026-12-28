@@ -124,6 +124,8 @@
     window.addEventListener('pagehide',function(){enviar(false);});
 
     anotar('entrada','',txt(document.querySelector('h1')).slice(0,110));
+    /* La visita se registra desde el primer segundo, sin esperar a que cargue todo. Antes solo contaban quienes aguantaban hasta el final de la carga (o 4 s), y quien se iba antes no quedaba anotado. */
+    enviar(document.visibilityState==='visible');
     function arrancar(){
       try{var n=performance.getEntriesByType('navigation')[0];if(n&&n.loadEventStart>0)carga=Math.round(n.loadEventStart);}catch(e){}
       mover();var z=zonaVisible();if(z)zonaAct=z.n;
