@@ -95,9 +95,9 @@ MÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusione
         for channel in ("facebook_caption", "instagram_caption"):
             caption = str(p.get(channel, "")).strip()
             if question and question not in caption:
-                caption += "\\n\\n" + question
+                caption += "\n\n" + question
             if tag_text and tag_text not in caption:
-                caption += "\\n\\n" + tag_text
+                caption += "\n\n" + tag_text
             p[channel] = caption
     return reviewed
 
