@@ -1,0 +1,16 @@
+{
+  "id": "guia-crianza",
+  "marca": "Esencia de Hoy · Guía digital en PDF",
+  "titulo_html": "¿Tu hija te dice <mark>“no quiero hablar”</mark>?",
+  "subtitulo": "68 páginas y 15 capítulos con frases para cada situación",
+  "imagen": "img/crianza-paquete.jpg",
+  "encuadre": "50% 50%",
+  "incluye": ["50 frases para conectar", "Planificador de rutinas", "45 actividades padre e hija", "5 bonos para imprimir"],
+  "etiqueta_precio": "Precio de lanzamiento",
+  "precio": "$9.000",
+  "antes": "$24.900",
+  "condiciones": ["Pago único", "Descarga al instante", "Garantía de 7 días"],
+  "cta": "Compra en el link del perfil",
+  "whatsapp": "311 708 2179",
+  "aviso": "Material educativo. No reemplaza a un profesional."
+}
