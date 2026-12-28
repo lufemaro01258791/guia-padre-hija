@@ -1,19 +1,13 @@
-Modo: aplicar
+Modo: listar
 Publicaciones de foto encontradas en la Página: 127
-[A01] FB editado y verificado
-[A01] FB comentario editado
 [A01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18083641571766716)
-[N01] FB editado y verificado
 [N01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17918011362398492)
 [C21] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113079884339499)
 [N02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18103278368106758)
-[N15] FB editado y verificado
 [N15] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17887183110534912)
-[X01] FB editado y verificado
 [X01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18130319572935093)
 [X09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18139992706673363)
 [Y06] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18125234557954160)
-[N03] FB editado y verificado
 [N03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18124570427106190)
 [X02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113054861202417)
 [Y01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17964033414017214)
@@ -23,4 +17,4 @@ Publicaciones de foto encontradas en la Página: 127
 [Y02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113820491264658)
 [N05] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18591114304077307)
 [X04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18119774072336959)
-RESUMEN {"fb_con_precio": 5, "fb_editados": 5, "fb_fallos": 0, "fbc_editados": 1, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
+RESUMEN {"fb_con_precio": 0, "fb_editados": 0, "fb_fallos": 0, "fbc_editados": 0, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
