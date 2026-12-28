@@ -5,7 +5,7 @@ import os, json, time, datetime as dt, urllib.request, urllib.parse, urllib.erro
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/"contenido"/"esencia"
 CAL=DIR/"calendario.json"
 STATE=DIR/"estado_publicacion.json"
