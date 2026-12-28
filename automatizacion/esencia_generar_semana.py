@@ -90,8 +90,52 @@ non-stereotyped human representation. Output image only."""
     # Mantener imagen limpia: el texto visual se conserva como metadato para diseño posterior.
     with Image.open(destination) as im:
         im = im.convert("RGB")
-        if im.width < 700 or im.height < 850:
-            im.thumbnail((1080,1350))
+        target_ratio = 4 / 5
+        ratio = im.width / im.height
+        if ratio > target_ratio:
+            nw = int(im.height * target_ratio)
+            left = (im.width - nw) // 2
+            im = im.crop((left, 0, left + nw, im.height))
+        elif ratio < target_ratio:
+            nh = int(im.width / target_ratio)
+            top = (im.height - nh) // 2
+            im = im.crop((0, top, im.width, top + nh))
+        im = im.resize((1080, 1350))
+        draw = ImageDraw.Draw(im, "RGBA")
+        words = visual_text.split()
+        lines, line = [], []
+        for word in words:
+            test = " ".join(line + [word])
+            if len(test) > 29 and line:
+                lines.append(" ".join(line)); line = [word]
+            else:
+                line.append(word)
+        if line: lines.append(" ".join(line))
+        font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+        bold_path = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
+        try:
+            font = ImageFont.truetype(bold_path if visual_format == "infografia_bn" else font_path, 66)
+        except OSError:
+            font = ImageFont.load_default()
+        heights = [draw.textbbox((0,0), s, font=font)[3] for s in lines]
+        block_h = sum(heights) + max(0, len(lines)-1)*18
+        y = int(1350 * 0.70 - block_h/2)
+        pad = 30
+        max_w = max(draw.textbbox((0,0), s, font=font)[2] for s in lines)
+        x0, y0 = max(45, (1080-max_w)//2-pad), y-pad
+        x1, y1 = min(1035, (1080+max_w)//2+pad), y+block_h+pad
+        if visual_format == "infografia_bn":
+            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(255,255,255,220))
+            fill, shadow = (20,20,20,255), None
+        else:
+            draw.rounded_rectangle((x0,y0,x1,y1), radius=22, fill=(0,0,0,115))
+            fill, shadow = (255,255,255,255), (0,0,0,150)
+        for s, h in zip(lines, heights):
+            w = draw.textbbox((0,0), s, font=font)[2]
+            x = (1080-w)//2
+            if shadow: draw.text((x+2,y+3), s, font=font, fill=shadow)
+            draw.text((x,y), s, font=font, fill=fill)
+            y += h+18
         im.save(destination, "JPEG", quality=92, optimize=True)
 
 def main():
