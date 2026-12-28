@@ -1,7 +1,7 @@
 name: Publicar Esencia de hoy
 on:
   schedule:
-    - cron: '5 13 * * *' # 08:05 America/Bogota; GitHub puede retrasar el inicio
+    - cron: '5 13-18 * * *' # 08:05 America/Bogota; GitHub puede retrasar el inicio
   workflow_dispatch:
 permissions:
   contents: write
