@@ -692,7 +692,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   /* Botón fijo en el celular: aparece cuando ningún botón de compra de la página está a la vista */
   var st=document.getElementById('sticky');
   var vis={};
-  function upd(){var n=0;for(var k in vis)if(vis[k])n++;st.classList.toggle('show',n===0&&window.scrollY>200);}
+  function upd(){var n=0;for(var k in vis)if(vis[k])n++;st.classList.toggle('show',n===0);}
   if('IntersectionObserver' in window){
     var ob=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id]=e.isIntersecting;});upd();},{threshold:.5});
     BTN_IDS.forEach(function(id){if(id==='btnSticky')return;var el=document.getElementById(id);if(el){vis[id]=false;ob.observe(el);}});

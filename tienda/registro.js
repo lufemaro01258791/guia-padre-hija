@@ -91,6 +91,8 @@
     var hitos={};
     /* Persona real: la primera vez que toca o mueve la pantalla queda anotado. Sin eso, la visita solo suma 8 s de lectura. */
     function real(){ultimaAccion=Date.now();if(!humano){humano=true;if(!ses.h){ses.h=1;anotar('clic','','Tocó o movió la pantalla (persona real)');}}}
+    /* Una animación guiada a la vista (ejercicio de respiración) cuenta como atención aunque la persona no toque la pantalla. */
+    window.EH_vivo=function(){ultimaAccion=Date.now();};
     function mover(e){
       if(e)real();
       var alto=document.documentElement.scrollHeight,p=Math.min(100,Math.round((window.pageYOffset+window.innerHeight)/alto*100));

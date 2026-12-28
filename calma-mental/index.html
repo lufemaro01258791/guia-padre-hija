@@ -58,6 +58,17 @@ p+p{margin-top:12px}
 .hero h1 mark{background:none;color:#FFC247}
 .hero .sub{margin-top:10px;font-size:16.5px;line-height:1.45;color:#D4E6E5}
 .hero .sub b{color:#fff}
+.rs{margin-top:14px;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:12px 14px}
+.rs-orb{position:relative;flex:0 0 84px;height:84px;display:grid;place-items:center}
+.rs-orb i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 38%,#FFE9A8 0%,#FFC247 58%,#E59A1C 100%);box-shadow:0 0 26px rgba(255,194,71,.42);transform:scale(.58);transition:transform 6s cubic-bezier(.45,0,.55,1)}
+.rs-orb.in i{transform:scale(1);transition-duration:4s}
+.rs-orb b{position:relative;font-family:var(--display);font-weight:800;font-size:28px;color:#0D2B35}
+.rs-tx small{display:block;font-family:var(--display);font-weight:700;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:#FFC247}
+.rs-tx strong{display:block;margin-top:2px;font-family:var(--display);font-weight:800;font-size:clamp(18px,5.4vw,22px);line-height:1.15;color:#fff}
+.rs-tx span{display:block;margin-top:3px;font-size:13.5px;line-height:1.35;color:#D4E6E5}
+.rs-tx em{display:block;margin-top:3px;font-style:normal;font-size:11.5px;line-height:1.3;color:#9FBFC0}
+.rs-tx button{margin-top:6px;background:none;border:1px solid #FFC247;color:#FFC247;border-radius:999px;padding:6px 14px;font:700 13px var(--display);cursor:pointer}
+@media (prefers-reduced-motion:reduce){.rs-orb i{transition:none}}
 .ticks{list-style:none;margin:12px 0 14px;display:grid;gap:6px}
 .ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.35;color:#E6F1F0}
 .ticks li b{color:#fff}
@@ -282,6 +293,15 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   <div class="wrap">
     <p class="eyebrow">Guía en PDF · 10 ejercicios de calma</p>
     <h1 id="h1">Tu cabeza no se apaga de noche: <mark>10 ejercicios de 1 a 15 minutos</mark> para hacer una pausa</h1>
+    <div class="rs" id="rs" role="group" aria-label="Ejercicio de respiración de un minuto">
+      <div class="rs-orb in" id="rsOrb"><i></i><b id="rsN">4</b></div>
+      <div class="rs-tx">
+        <small>Pruébalo ahora · 1 minuto</small>
+        <strong id="rsF">Inhala por la nariz</strong>
+        <span id="rsS">Cuenta hasta 4 · ciclo 1 de 6</span>
+        <em id="rsE">Si te mareas, para y respira normal.</em>
+      </div>
+    </div>
     <p class="sub" id="sub"><b>«Calma Mental»</b> es una guía práctica en PDF, para leer en el celular y practicar hoy mismo.</p>
     <ul class="ticks">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>24 tarjetas de calma de 1 minuto</b> para recortar y llevar contigo</span></li>
@@ -647,12 +667,51 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   /* Botón fijo en el celular: aparece cuando ningún botón de compra de la página está a la vista */
   var st=document.getElementById('sticky');
   var vis={};
-  function upd(){var n=0;for(var k in vis)if(vis[k])n++;st.classList.toggle('show',n===0&&window.scrollY>200);}
+  function upd(){var n=0;for(var k in vis)if(vis[k])n++;st.classList.toggle('show',n===0);}
   if('IntersectionObserver' in window){
     var ob=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target.id]=e.isIntersecting;});upd();},{threshold:.5});
     BTN_IDS.forEach(function(id){if(id==='btnSticky')return;var el=document.getElementById(id);if(el){vis[id]=false;ob.observe(el);}});
     window.addEventListener('scroll',upd,{passive:true});
   }else{st.classList.add('show');}
+})();
+</script>
+<script>
+/* Ejercicio de respiración de la primera pantalla: inhala 4 s, exhala 6 s, 6 vueltas (1 minuto). */
+(function(){
+  var orb=document.getElementById('rsOrb');if(!orb)return;
+  var n=document.getElementById('rsN'),f=document.getElementById('rsF'),s=document.getElementById('rsS'),e=document.getElementById('rsE');
+  var TOTAL=6,fase,resto,ciclo,reloj=null;
+  function pintar(){
+    n.textContent=resto;
+    f.textContent=fase==='in'?'Inhala por la nariz':'Exhala despacio por la boca';
+    s.textContent='Cuenta hasta '+(fase==='in'?4:6)+' · ciclo '+ciclo+' de '+TOTAL;
+  }
+  function terminar(){
+    clearInterval(reloj);reloj=null;
+    orb.className='rs-orb';n.textContent='✓';
+    f.textContent='Eso fue un minuto';
+    s.innerHTML='Así son los 10 ejercicios de la guía.';
+    e.innerHTML='<button type="button" id="rsRep">Repetir</button>';
+    document.getElementById('rsRep').addEventListener('click',empezar);
+  }
+  function tic(){
+    if(document.visibilityState==='hidden')return;
+    if(window.EH_vivo)window.EH_vivo();
+    resto--;
+    if(resto<=0){
+      if(fase==='in'){fase='ex';resto=6;orb.className='rs-orb';}
+      else{ciclo++;if(ciclo>TOTAL){terminar();return;}fase='in';resto=4;orb.className='rs-orb in';}
+    }
+    pintar();
+  }
+  function empezar(){
+    clearInterval(reloj);
+    fase='in';resto=4;ciclo=1;e.textContent='Si te mareas, para y respira normal.';
+    orb.className='rs-orb';pintar();
+    setTimeout(function(){orb.className='rs-orb in';},60);
+    reloj=setInterval(tic,1000);
+  }
+  empezar();
 })();
 </script>
 <script src="/guia-padre-hija/tienda/registro.js" defer></script>
