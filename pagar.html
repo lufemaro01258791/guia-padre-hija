@@ -30,6 +30,7 @@ var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
 if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
+<script src="/guia-padre-hija/tienda/tiktok.js"></script>
 <noscript><meta http-equiv="refresh" content="0;url=comprar.html"></noscript>
 </head>
 <body>
@@ -57,7 +58,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   function respaldo(){location.replace('comprar.html'+location.search);}
   var estado=document.getElementById('estado'),btn=document.getElementById('ir'),sp=document.getElementById('sp'),err=document.getElementById('err');
   var url='',yendo=false,fin=false;
-  function ir(u){if(yendo)return;yendo=true;estado.textContent='Abriendo Wompi…';setTimeout(function(){location.href=u;},200);}
+  function ir(u){if(yendo)return;yendo=true;estado.textContent='Abriendo Wompi…';try{tt('PlaceAnOrder');}catch(e){}setTimeout(function(){location.href=u;},400);}
   function falla(msg){
     if(fin)return;fin=true;sp.style.display='none';
     estado.textContent='';err.hidden=false;err.textContent=msg;
@@ -66,6 +67,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   function crear(){
     fb('track','PageView');
     fb('track','InitiateCheckout',prod);
+    try{tt('ViewContent');tt('AddToCart');tt('InitiateCheckout');}catch(e){}
     var plazo=setTimeout(function(){falla('Está tardando más de lo normal.');},9000);
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({producto:'guia-padre-hija',fbp:galleta(/(?:^|; )_fbp=([^;]*)/),fbc:marcaFbc()})})

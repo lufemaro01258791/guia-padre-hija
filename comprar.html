@@ -83,6 +83,7 @@ var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
 if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
+<script src="/guia-padre-hija/tienda/tiktok.js"></script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
@@ -120,16 +121,19 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
 
 <script>
 try{fbq('track','PageView');}catch(e){}
+try{tt('ViewContent');}catch(e){}
 document.getElementById('pagar').addEventListener('click',function(){
   var b=this,e=document.getElementById('estado');
   try{fbq('track','InitiateCheckout',{value:9000,currency:'COP',content_ids:['guia-padre-hija'],content_type:'product',content_name:'Criar a mi hija siendo padre soltero'});}catch(x){}
+  try{tt('ClickButton');tt('AddToCart');tt('InitiateCheckout');}catch(x){}
   b.disabled=true;e.textContent='Creando tu pedido…';
   fetch('https://fobmhmmhtdxdprnvyqoh.supabase.co/functions/v1/cobros/crear',{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({producto:'guia-padre-hija',fbp:(document.cookie.match(/(?:^|; )_fbp=([^;]*)/)||[])[1]||'',fbc:(document.cookie.match(/(?:^|; )_fbc=([^;]*)/)||[])[1]||''})
   }).then(function(r){return r.json();}).then(function(j){
     if(j.checkout_url){
       e.textContent=(j.entorno==='test'?'MODO DE PRUEBAS: no se cobra dinero real. ':'')+'Te llevamos a Wompi… Recuerda tocar «Volver al comercio» al terminar.';
-      location.href=j.checkout_url;
+      try{tt('PlaceAnOrder');}catch(x){}
+      setTimeout(function(){location.href=j.checkout_url;},400);
     }else{e.textContent=j.error||'No se pudo crear el pedido.';b.disabled=false;}
   }).catch(function(){e.textContent='No pudimos conectar. Intenta de nuevo.';b.disabled=false;});
 });

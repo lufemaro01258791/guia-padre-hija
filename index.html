@@ -409,6 +409,7 @@ var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
 if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
+<script src="/guia-padre-hija/tienda/tiktok.js"></script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2602798103507347&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
@@ -731,6 +732,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   var prod={content_name:'Criar a mi hija siendo padre soltero',content_ids:['guia-padre-hija'],content_type:'product',content_category:vk,value:PRICE,currency:'COP'};
   fb('track','PageView');
   fb('track','ViewContent',prod);
+  try{tt('ViewContent');}catch(e){}
   function once(name){var done=false;return function(){if(done)return;done=true;fb('trackCustom',name,{variant:vk});};}
   var seen50=once('Scroll50'), seenBonos=once('VioBonos');
   if('IntersectionObserver' in window){
@@ -739,7 +741,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   }
 
   /* Ayuda por WhatsApp y video de la escena */
-  [].slice.call(document.querySelectorAll('a.wa')).forEach(function(a){a.addEventListener('click',function(){fb('track','Contact',{variant:vk});});});
+  [].slice.call(document.querySelectorAll('a.wa')).forEach(function(a){a.addEventListener('click',function(){fb('track','Contact',{variant:vk});try{tt('Contact');}catch(e){}});});
   var escV=document.getElementById('escV');
   if(escV){escV.addEventListener('play',once('VioVideo'));}
 
@@ -787,7 +789,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       .then(function(r){return r.json();})
       .then(function(j){
         if(fin)return;fin=true;clearTimeout(plazo);
-        if(j&&j.checkout_url&&j.entorno==='prod'){setTimeout(function(){window.location.href=j.checkout_url;},250);}
+        if(j&&j.checkout_url&&j.entorno==='prod'){try{tt('PlaceAnOrder');}catch(e){}setTimeout(function(){window.location.href=j.checkout_url;},400);}
         else{porComprar();}
       })
       .catch(function(){if(fin)return;fin=true;clearTimeout(plazo);porComprar();});
@@ -800,6 +802,7 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
       if(pagando)return;
       fb('track','AddToCart',prod);
       fb('track','InitiateCheckout',prod);
+      try{tt('ClickButton');tt('AddToCart');tt('InitiateCheckout');}catch(e){}
       irAPagar();
     });
   });

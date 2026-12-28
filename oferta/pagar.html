@@ -40,6 +40,7 @@ var EHV=(function(){try{var k='eh_vid',v=localStorage.getItem(k)||'';if(!/^[0-9a
 var EHI=(function(){try{return localStorage.getItem('eh_interno')==='1';}catch(e){return false;}})();
 if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{});
 </script>
+<script src="/guia-padre-hija/tienda/tiktok.js"></script>
 </head>
 <body>
 <main class="c">
@@ -94,17 +95,19 @@ if(EHI)window.fbq=function(){};else fbq('init',PIXEL_ID,EHV?{external_id:EHV}:{}
   document.getElementById('wa').href='https://wa.me/573117082179?text='+encodeURIComponent('Hola, vi el precio especial de la guía «Criar a mi hija» y tengo una duda.');
   fb('track','PageView');
   fb('track','ViewContent',prod);
+  try{tt('ViewContent');}catch(e){}
   function falla(msg){yendo=false;btn.disabled=false;btn.textContent='Pagar $9.000 con Wompi';err.hidden=false;err.textContent=msg;}
   btn.addEventListener('click',function(){
     if(yendo)return;yendo=true;err.hidden=true;btn.disabled=true;btn.textContent='Abriendo Wompi…';
     fb('track','InitiateCheckout',prod);
+    try{tt('ClickButton');tt('AddToCart');tt('InitiateCheckout');}catch(e){}
     var plazo=setTimeout(function(){falla('Está tardando más de lo normal. Toca otra vez o escríbenos por WhatsApp.');},12000);
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({fbp:galleta(/(?:^|; )_fbp=([^;]*)/),fbc:marcaFbc()})})
       .then(function(r){return r.json();})
       .then(function(j){
         clearTimeout(plazo);
-        if(j&&j.checkout_url&&j.entorno==='prod'){location.href=j.checkout_url;}
+        if(j&&j.checkout_url&&j.entorno==='prod'){try{tt('PlaceAnOrder');}catch(e){}setTimeout(function(){location.href=j.checkout_url;},400);}
         else{falla('No pudimos abrir el pago. Escríbenos por WhatsApp y te ayudamos.');}
       })
       .catch(function(){clearTimeout(plazo);falla('No pudimos conectar. Revisa tu internet y toca otra vez.');});
