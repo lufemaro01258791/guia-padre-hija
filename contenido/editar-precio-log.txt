@@ -1,19 +1,20 @@
-Modo: comentar (máximo 1)
-[A01] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AXaPWa1QthjUNfFHLOS5x24"}}
-[N01] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AU9j1HnTJosiGb9lAWoxiG9"}}
-[C21] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ATLB0_Vyd9PRQ5bzSONyb8M"}}
-[N02] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Amej5i8nhbdFFZjYJsBc4DA"}}
-[N15] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ApcbnrzAjyqMTJfIchyDCds"}}
-[X01] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AbM_jB60y1C-jZmEliNc01X"}}
-[X09] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A9wAKuabtb2fm4WXnML0UCE"}}
-[Y06] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ACIpmAxijyfWy7bXHLGSbBU"}}
-[N03] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"Am2gY99dXVEYaqgiYlfi_Uz"}}
-[X02] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AZb3QEcSwZQSRQlHF1xLkAH"}}
-[Y01] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A5b33I8431QqCD-pwB-EkoP"}}
-[N04] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ApwpIvAXQYGZ9JmBlCNMeUX"}}
-[X03] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ASi8JQ2scQFNS1o8Pit4t64"}}
-[C09] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"ARcdWY2d6FvVjnFG0q5hFl3"}}
-[Y02] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"AOKqbausA-WkL-8rz7xBI-0"}}
-[N05] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A2rdmOclETqiYsgJlxpL8_d"}}
-[X04] IG no se pudo comentar: HTTP 400: {"error":{"message":"(#10) Application does not have permission for this action","code":10,"type":"OAuthException","fbtrace_id":"A3v-2j9wCh5_7vDYrhZMAc-"}}
-RESUMEN {"ig_comentados": 0, "ig_ya_tenian": 0, "ig_fallos": 17}
+Modo: listar
+Publicaciones de foto encontradas en la Página: 127
+[A01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18083641571766716)
+[N01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17918011362398492)
+[C21] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113079884339499)
+[N02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18103278368106758)
+[N15] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17887183110534912)
+[X01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18130319572935093)
+[X09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18139992706673363)
+[Y06] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18125234557954160)
+[N03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18124570427106190)
+[X02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113054861202417)
+[Y01] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 17964033414017214)
+[N04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18168015445500643)
+[X03] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18400106689163317)
+[C09] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18123583781009297)
+[Y02] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18113820491264658)
+[N05] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18591114304077307)
+[X04] IG: el texto tiene el precio viejo y Meta no deja editarlo por API (id 18119774072336959)
+RESUMEN {"fb_con_precio": 0, "fb_editados": 0, "fb_fallos": 0, "fbc_editados": 0, "ig_con_precio": 17, "igc_cambiados": 0, "igc_fallos": 0}
