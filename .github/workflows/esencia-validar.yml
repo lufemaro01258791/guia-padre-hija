@@ -1,0 +1,28 @@
+name: Validar motor Esencia de hoy
+on:
+  pull_request:
+    paths:
+      - 'automatizacion/esencia_*.py'
+      - 'automatizacion/esencia-requirements.txt'
+      - '.github/workflows/esencia-*.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependencias
+        run: pip install -r automatizacion/esencia-requirements.txt
+      - name: Validar sintaxis Python
+        run: python -m compileall -q automatizacion/esencia_generar_semana.py automatizacion/esencia_publicar.py automatizacion/esencia_medicion.py
+      - name: Verificar que no se guardaron claves en el código
+        run: |
+          if grep -R -nE 'AIza[0-9A-Za-z_-]{30,}|sk-[A-Za-z0-9_-]{20,}' automatizacion/esencia_*.py; then
+            echo "Posible clave expuesta en el código"
+            exit 1
+          fi
