@@ -75,7 +75,31 @@ MÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusione
         for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text"):
             if not str(p.get(key,"")).strip():
                 raise RuntimeError(f"Falta {key} en la publicación {i+1}.")
-    return posts
+    # Revisión editorial independiente: claridad, ortografía, sensibilidad, originalidad y consistencia.
+    review = client.responses.create(
+        model=OPENAI_MODEL,
+        instructions="Eres el consejo de calidad de Esencia de hoy: editor, verificador de hechos, especialista en sensibilidad, accesibilidad y adaptación social. Corrige sin cambiar el sentido. Devuelve JSON válido.",
+        input="Revisa estas siete publicaciones. Conserva exactamente fechas, horas, IDs si existen y formatos. Mejora redacción, evita clichés, frases copiadas, clickbait, culpabilización, afirmaciones médicas y ventas. Comprueba que cada caption termine con su pregunta de conversación y hashtags moderados. Devuelve JSON con clave posts y exactamente siete elementos, con todos los campos originales.\n\n" + json.dumps(posts, ensure_ascii=False),
+        text={"format":{"type":"json_object"}}
+    )
+    reviewed = json.loads(review.output_text).get("posts", [])
+    if len(reviewed) != 7:
+        raise RuntimeError("La revisión editorial no devolvió siete publicaciones.")
+    for i, p in enumerate(reviewed):
+        expected = (start + dt.timedelta(days=i)).isoformat()
+        if p.get("date") != expected or p.get("time") != "08:00" or p.get("format") not in VISUALS:
+            raise RuntimeError("La revisión editorial alteró fecha, hora o formato.")
+        question = str(p.get("conversation_question", "")).strip()
+        tags = p.get("hashtags", [])
+        tag_text = " ".join(t if str(t).startswith("#") else "#" + str(t).replace(" ", "") for t in tags[:6])
+        for channel in ("facebook_caption", "instagram_caption"):
+            caption = str(p.get(channel, "")).strip()
+            if question and question not in caption:
+                caption += "\\n\\n" + question
+            if tag_text and tag_text not in caption:
+                caption += "\\n\\n" + tag_text
+            p[channel] = caption
+    return reviewed
 
 def make_image(scene, visual_text, visual_format, destination):
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
