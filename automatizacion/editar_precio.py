@@ -9,6 +9,8 @@ Qué hace:
 Modo (primera palabra de contenido/editar-precio.txt):
   listar   -> solo lee y cuenta, no cambia nada
   aplicar  -> hace los cambios
+  comentar -> deja un comentario con el precio de lanzamiento en los posts de Instagram que aún muestran
+              el precio viejo (no toca Facebook). Una segunda palabra numérica limita cuántos (ej. «comentar 1»).
 El resultado queda en contenido/editar-precio-log.txt
 """
 import json, os, sys, time, urllib.parse, urllib.request, urllib.error
@@ -74,6 +76,42 @@ def mapa_fotos():
     return MAPA
 
 
+COMENTARIO_IG = 'Precio de lanzamiento: $9.000 COP (antes $24.900). Garantía de 7 días. Venta solo en Colombia por ahora.'
+
+
+def comentar_instagram(estado, limite):
+    hechos = ya = fallos = 0
+    for pid, v in estado.items():
+        ig = v.get('instagram')
+        if not ig:
+            continue
+        try:
+            cap = graph(str(ig), dict(fields='caption'), method='GET').get('caption') or ''
+            if VIEJO not in cap:
+                continue
+            cs = graph(f'{ig}/comments', dict(fields='id,text,username', limit='50'), method='GET').get('data', [])
+            if any('9.000' in (c.get('text') or '') and 'lanzamiento' in (c.get('text') or '').lower() for c in cs):
+                ya += 1
+                log(f'[{pid}] IG ya tiene el comentario del precio nuevo')
+                continue
+            if limite and hechos >= limite:
+                continue
+            n = graph(f'{ig}/comments', dict(message=COMENTARIO_IG)).get('id')
+            time.sleep(1.5)
+            cs2 = graph(f'{ig}/comments', dict(fields='id,text', limit='50'), method='GET').get('data', [])
+            if n and any(c.get('id') == n for c in cs2):
+                hechos += 1
+                log(f'[{pid}] IG comentario publicado y verificado (id {n})')
+            else:
+                fallos += 1
+                log(f'[{pid}] IG: la API dio un id ({n}) pero no aparece en los comentarios')
+        except RuntimeError as e:
+            fallos += 1
+            log(f'[{pid}] IG no se pudo comentar: {str(e)[:220]}')
+        time.sleep(2)
+    log('RESUMEN ' + json.dumps(dict(ig_comentados=hechos, ig_ya_tenian=ya, ig_fallos=fallos)))
+
+
 def nuevo(t):
     t = t.replace('$24.900 COP · pago único', '$9.000 COP · precio de lanzamiento · pago único')
     t = t.replace('$24.900 COP, pago único', '$9.000 COP (precio de lanzamiento), pago único')
@@ -81,12 +119,19 @@ def nuevo(t):
 
 
 def main():
-    modo = (open('contenido/editar-precio.txt').read().split() or ['listar'])[0]
-    log(f'Modo: {modo}')
+    palabras = open('contenido/editar-precio.txt').read().split() or ['listar']
+    modo = palabras[0]
+    limite = int(palabras[1]) if len(palabras) > 1 and palabras[1].isdigit() else 0
+    log(f'Modo: {modo}' + (f' (máximo {limite})' if limite else ''))
     if not (TOKEN and PAGE and IG):
         log('Faltan los secretos de Meta. No se hace nada.')
         return
     estado = json.load(open('contenido/estado.json'))
+    if modo == 'comentar':
+        comentar_instagram(estado, limite)
+        with open('contenido/editar-precio-log.txt', 'w', encoding='utf-8') as f:
+            f.write('\n'.join(LOG) + '\n')
+        return
     aplicar = modo == 'aplicar'
     resumen = dict(fb_con_precio=0, fb_editados=0, fb_fallos=0, fbc_editados=0, ig_con_precio=0,
                    igc_cambiados=0, igc_fallos=0)
