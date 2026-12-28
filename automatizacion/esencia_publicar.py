@@ -36,7 +36,10 @@ def image_url(path):
     return f"https://raw.githubusercontent.com/{REPO}/main/{path}"
 
 def publish_fb(post,url):
-    return call("POST",f"{FB}/photos",{"url":url,"caption":post["facebook_caption"]}).get("post_id") or call("GET",f"{FB}/photos",{}).get("id")
+    result=call("POST",f"{FB}/photos",{"url":url,"caption":post["facebook_caption"]})
+    post_id=result.get("post_id") or result.get("id")
+    if not post_id: raise RuntimeError(f"Facebook no devolvió ID de publicación: {result}")
+    return post_id
 
 def publish_ig(post,url):
     c=call("POST",f"{IG}/media",{"image_url":url,"caption":post["instagram_caption"]})
