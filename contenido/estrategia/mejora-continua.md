@@ -1,0 +1,32 @@
+# Mejora continua del contenido (28 dic 2026)
+
+Regla de Luis: la estrategia se ajusta siempre con los resultados de las mismas publicaciones. Se hace cada vez que se abre una conversación, sin pedir permiso.
+
+## Qué se mira, por pieza
+- TikTok (Buffer, `get_post` con métricas): vistas, segundos promedio vistos, reacciones, comentarios, compartidos.
+- Página (Supabase, tabla `sesiones`, por `fuente`, `medio` y `anuncio` = utm_content): visitas, segundos activos, clics en comprar y en WhatsApp.
+- Ventas: pedidos con estado `pagado` (y los pagos por WhatsApp/Nequi que Luis cuente).
+- Facebook e Instagram orgánicos: Windsor no tiene esas cuentas conectadas, así que se mira por el Administrador de Meta o lo que Luis pase.
+
+## Línea base al 28 dic 2026
+- TikTok orgánico, 3 piezas con datos: «10 minutos. Tú eliges.» (video 11,6 s) 96 vistas, 2,69 s vistos de promedio, 1 reacción; «La trenza de tres» (video 11,4 s) 213 vistas, 4,21 s, 2 reacciones; tarjeta «Nadie me entiende» (imagen) 128 vistas, 3,03 s, 0 reacciones. Nadie compartió ni comentó.
+- Página, últimos 7 días: Facebook pagado 598 visitas con 43 clics en comprar (anuncio A) y 18,2 s activos; TikTok pagado (P9000) 120 visitas, 4,6 s activos y 0 clics; orgánico a la página solo 5 visitas (reel M01) y 3 (C21).
+- Lectura: el orgánico no trae visitas a la página; la gente sale en 3 a 4 segundos. El primer segundo del video decide todo.
+
+## Reglas para decidir
+1. Se compara una pieza cuando tenga 48 horas o 300 vistas. Antes no se concluye nada.
+2. Se compara por tipo (frase, carta, nota, venta) y por tema (crianza o Calma Mental), no pieza por pieza.
+3. Si el promedio visto es menor de 3 s, se acorta el gancho: el primer texto aparece antes y la frase empieza más corta.
+4. Si un tipo supera 2 veces la mediana de vistas o de segundos vistos, el próximo lote lleva más de ese tipo (variantes parecidas, no copias).
+5. Si un tipo queda por debajo de la mitad de la mediana en dos lotes seguidos, se baja o se cambia.
+6. Si hay 500 visitas y 0 ventas, se cambia la oferta o el cierre, no solo el creativo.
+7. La balanza 70/30 se mantiene (`automatizacion/balanza.py`).
+
+## Qué se puede cambiar solo y qué no
+- Se puede: orden, hora y texto de lo que aún no se publicó; lotes nuevos; la cola de TikTok (`contenido/tiktok-cola.json`).
+- No se hace sin Luis: pagar anuncios, borrar publicaciones, escribir a clientes.
+
+## Registro de lotes
+| Lote | Qué trae | Primera lectura |
+|---|---|---|
+| Z01–Z10 (29 dic al 7 ene) | 4 frases, 3 cartas/notas, 3 ventas, música original | pendiente (leer desde el 31 dic) |
