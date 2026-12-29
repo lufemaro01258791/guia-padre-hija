@@ -4,6 +4,24 @@ Referencia: un reel de @viralis.ai (28 dic 2026, 151.794 me gusta y 915 comentar
 
 Lo que pude ver: unas 20 escenas con sus subtítulos, el texto en pantalla y el título del reel. Lo que no pude: oír el audio (voz y música) ni medir la duración exacta; por el ritmo calculo entre 40 y 70 segundos (es un estimado).
 
+## 0. Formato que vamos a usar: 24 segundos (decidido por Luis, 28 dic 2026)
+
+Flow hace clips de 8 segundos, así que cada video nuestro son **3 clips de 8 s = 24 s**, directo y corto. El reel de referencia es más largo; aquí se conserva todo lo que retiene pero con solo 3 partes:
+
+| Clip | Segundos | Qué pasa | Contador | Número grande |
+|---|---|---|---|---|
+| 1. Gancho | 0 a 8 | La frase que rompe la creencia, desde el segundo 0,4. Escena cercana y conocida. | arranca en 0 | no |
+| 2. Viaje | 8 a 16 | Lo que realmente pasa, con el obstáculo o el «por qué». Dos planos de 4 s. | sube al valor del medio | sí, uno solo (dorado) |
+| 3. Solución y cierre | 16 a 24 | Qué hacer, en una frase. Último segundo: una línea suave de WhatsApp o «link en el perfil». | llega al valor final | no |
+
+Reglas del formato corto:
+- Máximo **55 a 60 palabras** de narración en total (unas 18 a 20 por clip). Más que eso no entra a un ritmo que se entienda.
+- **Un solo dato** y **un solo número grande**. Todo lo demás se corta.
+- El contador tiene solo **3 valores** (inicio, medio, final).
+- Subtítulos por palabra en los tres clips; la palabra clave resaltada es la misma que el número grande o el gancho.
+- Cada clip se genera aparte en Flow y se une con la línea de luz dorada saliendo del borde de uno y entrando al siguiente.
+- Guiones listos: sección 7.
+
 ## 1. Cómo está armado el reel
 
 **Idea central.** Toma algo que todos hacen sin pensar (mandar una foto por el celular) y cuenta su viaje **paso a paso, en milisegundos**, como si uno fuera dentro del objeto. Cada paso cambia de lugar y de imagen, pero el hilo es el mismo.
@@ -109,3 +127,40 @@ Cierre suave: <línea de WhatsApp o link en el perfil>
 
 ## 6. Cómo saber si funciona
 Con las reglas de `mejora-continua.md`: comparar por tipo. Meta para estos videos: **más de 6 segundos de visualización promedio** (hoy los de TikTok están entre 2,7 y 4,2) y que lleguen a compartidos y guardados, que es lo que traen seguidores. Si no lo logran en 3 videos, se cambia el gancho antes que el estilo.
+
+## 7. Guiones listos de 24 segundos (3 clips de 8 s)
+
+Todos con la misma estética (sección 2) y el prompt de estilo de 5.1. Narración en español neutro, voz tranquila. Los datos marcados «verificar» se confirman con una fuente antes de grabar y la fuente se anota aquí.
+
+### G1 · Criar a mi hija (el que más conviene primero)
+- **Gancho**: «Lo que dices en los 10 segundos después de un “no quiero hablar” puede cambiarlo todo.»
+- **Contador**: 0 s → 5 s → 10 s. **Número grande**: «10 segundos».
+- **Clip 1 (0 a 8 s)**. Narración: «Tu hija dice “no quiero hablar”. Tienes 10 segundos antes de que la puerta se cierre.» Flow: pasillo cálido de noche, puerta entreabierta de un cuarto con luz tenue, un hilo de luz dorada bajo la puerta; cámara avanza despacio.
+- **Clip 2 (8 a 16 s)**. Narración: «Si preguntas “¿por qué te pones así?”, la puerta se cierra. Si dices “te doy espacio, estoy en la sala”, se queda abierta.» Flow: dos planos de 4 s, el primero con la puerta cerrándose y el hilo de luz apagándose; el segundo con la puerta abierta y el hilo de luz entrando al cuarto.
+- **Clip 3 (16 a 24 s)**. Narración: «Dar espacio también es acompañar. La guía trae 50 frases como esta, listas para usar.» Flow: sala con una lámpara encendida y un sillón vacío, el hilo de luz llega a la lámpara. Último segundo (texto, lo pongo yo): «Escribe GUÍA por WhatsApp · 311 708 2179».
+- **Base real**: capítulo 3 (p. 11) y Bono 2 de la guía; la frase «Te doy espacio. Estoy en la sala; cuando quieras, hablamos» está en la guía.
+
+### G2 · Calma Mental
+- **Gancho**: «Tu cuerpo no sabe que estás en una reunión. Solo sabe cómo respiras.»
+- **Contador**: 0 s → 4 s → 10 s (una vuelta de respiración). **Número grande**: «4 – 6».
+- **Clip 1 (0 a 8 s)**. Narración: «Reunión en cinco minutos y se te acelera todo. Tu cuerpo solo escucha tu respiración.» Flow: escritorio de noche, laptop, taza de café, reloj; el hilo de luz entra por el pecho de una silueta sin rostro; cámara se acerca lento.
+- **Clip 2 (8 a 16 s)**. Narración: «Inhala contando 4. Exhala contando 6. Una exhalación más larga puede ayudar a que tu cuerpo baje el ritmo.» Flow: el hilo de luz sube despacio y baja más despacio, como una ola sobre el agua oscura.
+- **Clip 3 (16 a 24 s)**. Narración: «Repítelo de 6 a 10 veces. Es uno de los 10 ejercicios de Calma Mental.» Flow: amanecer suave sobre la ventana, el hilo de luz se vuelve una línea recta y tranquila. Último segundo: «Link en el perfil».
+- **Base real**: ejercicio «exhalación larga 4-6» de la guía. Texto de pie: «Material educativo: no reemplaza a un profesional de la salud.»
+
+### G3 · Postres en vaso que sí cuajan
+- **Gancho**: «¿Por qué la gelatina con piña fresca nunca cuaja?»
+- **Contador**: 0 h → 2 h → 4 h (horas en la nevera). **Número grande**: «4 horas».
+- **Clip 1 (0 a 8 s)**. Narración: «Pusiste la gelatina con piña a enfriar y a las cuatro horas sigue líquida. No es mala suerte.» Flow: dos vasos transparentes en una nevera con luz azul fría, uno con gelatina firme, otro líquido con trozos de piña; hilo de luz entre los dos.
+- **Clip 2 (8 a 16 s)**. Narración: «La piña fresca trae una enzima, la bromelina, que corta las proteínas de la gelatina y no la deja firmar.» Flow: primer plano muy cercano del trozo de piña soltando destellos dorados que cortan las hebras de la gelatina. (Dato: **verificar** con una fuente de ciencia de los alimentos y anotarla aquí.)
+- **Clip 3 (16 a 24 s)**. Narración: «Con piña de lata, que ya fue calentada, o cocida unos minutos, sí cuaja. Prueba el postre en vaso que sí cuaja.» Flow: el vaso con la gelatina firme y la piña, la cuchara entra y la gelatina sostiene la forma. Último segundo: «Postres en vaso que sí cuajan · link en el perfil».
+- **Nota**: la guía de postres no habla de bromelina (se revisó el repositorio); el cierre vende los postres, no afirma que la guía explique esto.
+
+## 8. Lista de comprobación antes de publicar
+1. Los 3 clips tienen la misma paleta y el mismo hilo de luz.
+2. Narración de 55 a 60 palabras, sin cifras inventadas.
+3. Solo un número grande y un contador de 3 valores.
+4. Subtítulos dentro de la zona segura (y 150 a 1670).
+5. Última línea con WhatsApp o «link en el perfil» (una sola).
+6. Etiqueta de contenido hecho con IA activada.
+7. El dato tiene fuente anotada en este archivo.
