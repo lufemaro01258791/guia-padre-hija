@@ -35,3 +35,6 @@ Si la línea editorial publica sus 7 piezas semanales (sin precio) desde el 4 de
 - Orden y balanza: 7 de valor e identidad + 3 de venta (Z08, Z09, Z10), una por día a las 14:30 del 29 dic al 7 ene. Las de valor llevan una sola línea suave de WhatsApp, sin bloque de precio.
 - Facebook e Instagram: ya en `contenido/calendario.json` (campana `citas`).
 - TikTok: la cola está en `contenido/tiktok-cola.json`. Buffer deja máximo 10 programadas y el canal estaba lleno; cada vez que se publique una se sube la siguiente pieza de la cola (si su texto no aparece ya en Buffer). Pendiente al 28 dic: las 10.
+
+## Fábulas animadas (estilo nuevo) · 28 dic 2026
+Receta en `anuncios/estilo-fabula/ESTILO-FABULA-ANIMADA.md`. Cuentan como **identidad y valor** (sin bloque de precio, cierre con palabra clave a WhatsApp). Primeros guiones listos: F1 crianza («El erizo que se cerraba») y F2 Calma Mental («La olla sin válvula»). Pendiente: las imágenes de las escenas (las genera Luis en Flow) y la primera medición contra Z01–Z10 y el explicativo de 24 s.

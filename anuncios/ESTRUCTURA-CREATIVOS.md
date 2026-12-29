@@ -30,3 +30,9 @@ Reglas de la prueba: solo testimonios reales y con permiso de la persona (captur
 
 ## Reutilización
 Cada creativo sirve para: anuncio, contenido orgánico (TikTok, Instagram, Facebook), imágenes del agente de WhatsApp y la página de ventas.
+
+## Estilos de contenido orgánico disponibles (para valor e identidad)
+Cada receta tiene su carpeta; se escoge según el objetivo de la pieza y se mide con `contenido/estrategia/mejora-continua.md`.
+- **Citas emocionales** (imagen o video con letra y sonido): `anuncios/estilo-citas/ESTILO-CITAS-EMOCIONALES.md` y `anuncios/citas-sonido/`.
+- **Explicativo de viaje con contador** (24 s, 3 clips de Flow): `anuncios/estilo-explicativo/ESTILO-EXPLICATIVO-VIRAL.md`.
+- **Fábula animada que termina en ti** (40 a 46 s, imágenes ilustradas + subtítulos palabra por palabra + giro al espectador + cierre con palabra clave): `anuncios/estilo-fabula/ESTILO-FABULA-ANIMADA.md`.
