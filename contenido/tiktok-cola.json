@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Cola de TikTok (Buffer) de las citas Z01-Z10, en orden. Buffer deja máximo 10 programadas; se suben las que quepan. Una pieza ya está subida si el inicio de su texto aparece en una publicación de Buffer.",
+  "_ayuda": "Cola de TikTok (Buffer) de las citas Z01-Z10 y los retos T01-T02, en orden. Buffer deja máximo 10 programadas; se suben las que quepan. Una pieza ya está subida si el inicio de su texto aparece en una publicación de Buffer. T01 ya está subida (29 dic 21:30); T02 se sube cuando Buffer libere un cupo (antes del 4 ene).",
   "canal": "6b28456a01be4a856c8ecc93",
   "organizacion": "6b284468bb2dff02dfba8a6d",
   "piezas": [
@@ -9,6 +9,14 @@
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Z01/reel.mp4",
       "titulo": "Una hija no necesita un papá perfecto. Necesita uno que vuelva a hablarle después de equiv",
       "texto": "Una hija no necesita un papá perfecto. Necesita uno que vuelva a hablarle después de equivocarse.\n\n¿Cuándo fue la última vez que le pediste perdón a tu hija sin “peros”? En el capítulo 4 de la guía «Criar a mi hija» hay qué decir y cómo reparar cuando te equivocas.\n\nSi quieres la guía completa, escribe GUÍA por WhatsApp: 311 708 2179.\n\n#crianzarespetuosa #papasdehijas #padresolteros #comunicacionfamiliar",
+      "venta": false
+    },
+    {
+      "id": "T01",
+      "dueAt": "2026-12-29T21:30:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/T01/reel.mp4",
+      "titulo": "¿Qué número le pones a tu tensión hoy, del 1 al 10? Respira conmigo 30 segundos",
+      "texto": "¿Qué número le pones a tu tensión hoy, del 1 al 10? 🌊\n\nRespira conmigo 30 segundos: inhala 4, exhala 6. Es 1 de los 10 ejercicios de Calma Mental. Hazlo sentado; si te mareas, respira normal.\n\n¿Qué número eras al empezar y cuál eres ahora? Cuéntalo en los comentarios.\n\nContenido educativo: no reemplaza a un profesional de la salud.\n\nSi quieres las tarjetas de Calma Mental, escribe CALMA por WhatsApp: 311 708 2179.\n\n#calmamental #autocuidado #bienestar #pausa",
       "venta": false
     },
     {
@@ -58,6 +66,14 @@
       "titulo": "Antes de dormir, pregúntate:",
       "texto": "Antes de dormir, pregúntate:\n\n☑ ¿La escuché sin interrumpir?\n☑ ¿Pedí perdón sin “peros”?\n☑ ¿Jugué 10 minutos a lo que ella eligió?\n☑ ¿Le dije algo bonito?\n\nCon uno solo, ya cuenta. Guárdala para esta noche. Son ideas que salen de la guía «Criar a mi hija».\n\nSi quieres la guía completa, escribe GUÍA por WhatsApp: 311 708 2179.\n\n#crianzarespetuosa #papasdehijas #padresolteros #comunicacionfamiliar",
       "venta": false
+    },
+    {
+      "id": "T02",
+      "dueAt": "2027-01-04T20:30:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/T02/reel.mp4",
+      "titulo": "¿Tu cabeza no se apaga de noche? Prueba esto 10 segundos, sentado",
+      "texto": "¿Tu cabeza no se apaga de noche? 🌙\n\nPrueba esto 10 segundos, sentado: inhala 4, exhala 6. Es 1 de los 10 ejercicios de Calma Mental.\n\nCalma Mental: guía en PDF de 25 páginas con 10 ejercicios de 1 a 15 minutos, plan de 21 días y 5 bonos para imprimir. 💰 $9.000 COP · precio de lanzamiento (antes $19.900) · pago único · descarga al instante · garantía de 7 días.\n\nEscribe CALMA por WhatsApp: 311 708 2179 o entra desde el link del perfil.\n\nMaterial educativo: no reemplaza a un profesional de la salud.\n\n#calmamental #autocuidado #bienestar #pausa",
+      "venta": true
     },
     {
       "id": "Z07",
