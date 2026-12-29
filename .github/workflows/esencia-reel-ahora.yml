@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/esencia-reel-ahora.yml'
+      - 'automatizacion/esencia_reel_ahora.py'
   workflow_dispatch:
 permissions:
   contents: write
