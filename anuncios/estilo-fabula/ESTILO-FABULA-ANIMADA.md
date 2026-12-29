@@ -6,6 +6,8 @@ Esta receta copia la **estructura, el ritmo y la técnica**. No copia el lobo, e
 
 Qué analicé de verdad: el video completo (77,3 s). Saqué la voz palabra por palabra, los cortes de escena, un fotograma cada 2,5 s y el nivel del sonido por segundo. Qué no pude: identificar la música (se oye una base continua, pero no sé qué es) ni ver cuánto retuvo en números (no tengo sus estadísticas, solo que a Luis le gustó).
 
+**Molde para llenar (gancho, desarrollo, duración y cierre, sin copiar el video):** `anuncios/estilo-fabula/MOLDE-FABULA.md`. Empezar siempre por ahí al crear una pieza nueva.
+
 ## 0. En seis líneas
 
 1. Abre con una **paradoja visible** (algo que se hace daño y no puede parar).
