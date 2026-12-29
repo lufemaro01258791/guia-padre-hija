@@ -21,6 +21,7 @@ Esta es la hoja que manda. Los otros documentos de `contenido/estrategia/` y `an
 - 103 personas llegaron a apretar «Pagar» por la guía de crianza y no terminaron en Wompi (pedidos pendientes). Es la fuga más grande que se ve: el interés existe, el cierre falla.
 - TikTok pagado a la guía el 28 dic: 150 visitas, 6,2 segundos activos de promedio, 0 clics en comprar.
 - TikTok orgánico del 22 al 28 dic: de 96 a 568 vistas por pieza, de 2,7 a 9,7 segundos vistos de promedio, de 0 a 7 reacciones y ningún comentario. La gente se va en los primeros segundos.
+- Meta pagado del 22 al 29 dic (cuenta Mr Soluciones, solo lectura): se gastaron $196.496 en 5 campañas, con 1.553 clics y 813 vistas de la página; la de ventas «CRIANZA | VENTAS | DIC 21 | VIDEO A» gastó $103.439 y trajo 802 vistas de página (unos $129 por vista); las 3 de WhatsApp (DIC 23, DIC 24 V2 AMPLIO y DIC 24 30K) gastaron $85.072 y iniciaron 20 conversaciones (unos $4.254 por conversación). Compras registradas por Meta: 0 (la página no le reporta ventas pagadas todavía).
 - Lectura: el problema no es la cantidad de contenido, es retener los primeros segundos y dar una razón para comentar. Por eso los formatos nuevos (reto con contador, fábula, explicativo) están hechos para quedarse hasta el final y contestar con un número.
 
 ## 4. Los formatos y su trabajo
