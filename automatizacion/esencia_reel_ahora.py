@@ -128,11 +128,11 @@ def publish_instagram(url):
     if not result.get("id"): raise RuntimeError(f"Instagram no devolvió ID publicado: {result}")
     return result["id"]
 def main():
-    create_creative()
-    # Workflow hace commit y push antes de publicar para que Meta pueda descargar el MP4 público.
-    print("REEL_ASSET_READY")
     if os.getenv("PUBLISH_REEL","false").lower()!="true":
-        print("PUBLISH_REEL=false; no se publicará."); return
+        create_creative()
+        # Workflow hace commit y push antes de publicar para que Meta pueda descargar el MP4 público.
+        print("REEL_ASSET_READY")
+        return
     url=public_url()
     time.sleep(15)
     results={}
