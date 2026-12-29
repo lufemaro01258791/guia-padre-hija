@@ -3,9 +3,10 @@
 Todo se sintetiza aquí: una nota suave que sube mientras se inhala y baja mientras se exhala, un colchón grave,
 campanitas al terminar cada vuelta y un acorde de alivio. No usa canciones, muestras ni sonidos de terceros.
 Reutiliza la reverb, el filtro y la campanita de anuncios/citas-sonido/audio_citas.py.
-Uso: audio(total, ciclos, campanas, salida, acorde_t=None, semilla=3) -> ruta del .wav
+Uso: audio(total, ciclos, campanas, salida, acorde_t=None, semilla=3, pulsos=None) -> ruta del .wav
  - ciclos: lista de (inicio, segundos_inhalar, segundos_exhalar)
- - campanas: lista de (segundo, frecuencia_hz, volumen)"""
+ - campanas: lista de (segundo, frecuencia_hz, volumen)
+ - pulsos: lista de segundos en que suena un «tum» grave y suave (el reloj de los retos sin respiración)"""
 import os
 import sys
 import wave
@@ -39,7 +40,21 @@ def _guia(inh, exh):
     return y * a * 0.20
 
 
-def audio(total, ciclos, campanas, salida, acorde_t=None, semilla=3):
+def _tum(tc, amp, n):
+    """Un latido suave: nota grave que se apaga rápido."""
+    y = np.zeros(n)
+    s = int(tc * SR)
+    m = int(0.55 * SR)
+    if s >= n:
+        return y
+    m = min(m, n - s)
+    tt = np.arange(m) / SR
+    env = np.exp(-tt / 0.11) * np.clip(tt / 0.006, 0, 1)
+    y[s:s + m] = (np.sin(2 * np.pi * 130.8 * tt) + 0.35 * np.sin(2 * np.pi * 261.6 * tt)) * env * amp
+    return y
+
+
+def audio(total, ciclos, campanas, salida, acorde_t=None, semilla=3, pulsos=None):
     rng = np.random.default_rng(semilla)
     n = int(total * SR)
     t = np.arange(n) / SR
@@ -55,6 +70,9 @@ def audio(total, ciclos, campanas, salida, acorde_t=None, semilla=3):
         m = min(len(g), n - s)
         if m > 0:
             x[s:s + m] += g[:m]
+    # Latidos suaves (reloj).
+    for tp in (pulsos or []):
+        x += _tum(tp, 0.075, n)
     # Campanitas.
     for (tc, fr, amp) in campanas:
         x += ac._campana(tc, fr, amp, n)

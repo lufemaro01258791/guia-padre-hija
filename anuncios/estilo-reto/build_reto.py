@@ -371,7 +371,8 @@ def a_bytes(img, n, dur, t):
 def audio_de(p, trabajo, id_):
     n = p['ciclos']
     ciclos = [(p['t0'] + 10.0 * i, 4.0, 6.0) for i in range(n)]
-    return audio_reto.audio(p['dur'], ciclos, p['campanas'], os.path.join(trabajo, id_), acorde_t=p['acorde'], semilla=int(id_[1:]) + 20)
+    return audio_reto.audio(p['dur'], ciclos, p['campanas'], os.path.join(trabajo, id_), acorde_t=p['acorde'], semilla=int(id_[1:]) + 20,
+                            pulsos=p.get('pulsos'))
 
 
 def render(id_, carpeta, trabajo):
