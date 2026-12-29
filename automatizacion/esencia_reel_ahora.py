@@ -9,10 +9,6 @@ from google import genai
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"contenido"/"esencia"/"reels"
 OUT.mkdir(parents=True,exist_ok=True)
-TOKEN=os.environ["META_PAGE_TOKEN"]
-FB=os.environ["FB_PAGE_ID"]
-IG=os.environ["IG_USER_ID"]
-REPO=os.environ["GITHUB_REPOSITORY"]
 VERSION=os.getenv("META_GRAPH_VERSION","v26.0")
 TODAY=os.getenv("REEL_DATE","").strip() or time.strftime("%Y%m%d")
 BASE=OUT/f"esencia-reel-{TODAY}"
@@ -45,7 +41,10 @@ def meta(method,path,data=None, raw=None, headers=None, host="https://graph.face
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Meta HTTP {e.code}: {e.read().decode(errors='replace')[:900]}")
 def create_creative():
-    client=genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    gemini_key=os.getenv("GEMINI_API_KEY","").strip()
+    if not gemini_key:
+        raise RuntimeError("Falta el secreto GEMINI_API_KEY en GitHub Actions. Configúralo en Settings > Secrets and variables > Actions.")
+    client=genai.Client(api_key=gemini_key)
     prompt=("Create one premium, original, photorealistic vertical 9:16 image for an editorial community "
             "about family, relationships and emotional wellbeing in Colombia. "+SCENE+
             " Absolutely no text, watermark, typography, logos or collage. Portrait composition.")
@@ -98,33 +97,38 @@ def create_creative():
     if not VIDEO.exists() or VIDEO.stat().st_size<100000: raise RuntimeError("No se pudo crear el archivo MP4 del Reel.")
     print(f"VIDEO_READY {VIDEO} {VIDEO.stat().st_size} bytes")
 def public_url():
-    return f"https://raw.githubusercontent.com/{REPO}/main/{VIDEO.relative_to(ROOT).as_posix()}"
+    repo=os.environ["GITHUB_REPOSITORY"]
+    return f"https://raw.githubusercontent.com/{repo}/main/{VIDEO.relative_to(ROOT).as_posix()}"
 def publish_facebook(url):
-    start=meta("POST",f"{FB}/video_reels",{"upload_phase":"start","access_token":TOKEN})
+    fb_id=os.environ["FB_PAGE_ID"]
+    token=os.environ["META_PAGE_TOKEN"]
+    start=meta("POST",f"{fb_id}/video_reels",{"upload_phase":"start","access_token":token})
     vid=start.get("video_id")
     if not vid: raise RuntimeError(f"Facebook no devolvió video_id: {start}")
     data=VIDEO.read_bytes()
     req=urllib.request.Request(f"https://rupload.facebook.com/video-upload/{VERSION}/{vid}",data=data,
-        headers={"Authorization":f"OAuth {TOKEN}","offset":"0","file_size":str(len(data)),"Content-Type":"application/octet-stream"},method="POST")
+        headers={"Authorization":f"OAuth {token}","offset":"0","file_size":str(len(data)),"Content-Type":"application/octet-stream"},method="POST")
     try:
         with urllib.request.urlopen(req,timeout=300) as r: upload=r.read().decode(errors="replace")
     except urllib.error.HTTPError as e: raise RuntimeError(f"Facebook upload HTTP {e.code}: {e.read().decode(errors='replace')[:700]}")
-    finish=meta("POST",f"{FB}/video_reels",{"upload_phase":"finish","video_id":vid,"video_state":"PUBLISHED","description":CAPTION,"access_token":TOKEN})
+    finish=meta("POST",f"{fb_id}/video_reels",{"upload_phase":"finish","video_id":vid,"video_state":"PUBLISHED","description":CAPTION,"access_token":token})
     if finish.get("success") is False: raise RuntimeError(f"Facebook no confirmó publicación: {finish}")
     return vid
 def publish_instagram(url):
-    c=meta("POST",f"{IG}/media",{"media_type":"REELS","video_url":url,"caption":CAPTION,"share_to_feed":"true","access_token":TOKEN})
+    ig_id=os.environ["IG_USER_ID"]
+    token=os.environ["META_PAGE_TOKEN"]
+    c=meta("POST",f"{ig_id}/media",{"media_type":"REELS","video_url":url,"caption":CAPTION,"share_to_feed":"true","access_token":token})
     cid=c.get("id")
     if not cid: raise RuntimeError(f"Instagram no devolvió container ID: {c}")
     deadline=time.time()+900
     while time.time()<deadline:
-        st=meta("GET",cid,{"fields":"status_code","access_token":TOKEN}).get("status_code")
+        st=meta("GET",cid,{"fields":"status_code","access_token":token}).get("status_code")
         print("Instagram container:",st)
         if st=="FINISHED": break
         if st in ("ERROR","EXPIRED"): raise RuntimeError(f"Instagram procesó el Reel con estado {st}")
         time.sleep(12)
     else: raise RuntimeError("Tiempo agotado esperando procesamiento del Reel en Instagram.")
-    result=meta("POST",f"{IG}/media_publish",{"creation_id":cid,"access_token":TOKEN})
+    result=meta("POST",f"{ig_id}/media_publish",{"creation_id":cid,"access_token":token})
     if not result.get("id"): raise RuntimeError(f"Instagram no devolvió ID publicado: {result}")
     return result["id"]
 def main():
