@@ -196,7 +196,7 @@ def main():
         es_kit = cal[pid].get('campana') == 'kit'
         es_postres = cal[pid].get('campana') == 'postres'
         es_hablando = cal[pid].get('campana') == 'hablando'
-        es_calma = cal[pid].get('campana') == 'calma'
+        es_calma = cal[pid].get('campana') == 'calma' or '/calma-mental/' in (cal[pid].get('enlace_landing') or '')   # incluye las citas y retos de Calma Mental
         es_comunidad = cal[pid].get('campana') == 'comunidad'
         if es_comunidad and cat == 'interes':
             cat, motivo = 'revisar', 'pregunta o posible solicitud; requiere respuesta humana'

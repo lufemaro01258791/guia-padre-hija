@@ -30,3 +30,4 @@ Regla de Luis: la estrategia se ajusta siempre con los resultados de las mismas 
 | Lote | Qué trae | Primera lectura |
 |---|---|---|
 | Z01–Z10 (29 dic al 7 ene) | 4 frases, 3 cartas/notas, 3 ventas, música original | pendiente (leer desde el 31 dic) |
+| T01 y T02 (reto de respiración, 29 dic y 4 ene) | T01 enseña («Exhala largo», 41 s, TikTok + FB/IG 29 dic 21:30); T02 vende (26 s, FB/IG 4 ene 20:30). Sonido original | pendiente: de T01 leer segundos vistos (meta ≥ 60 % de 41 s = 25 s) y comentarios por 100 me gusta (meta > 3) desde el 31 dic |

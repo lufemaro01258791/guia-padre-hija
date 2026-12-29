@@ -111,7 +111,11 @@ Pie del video: «¿Qué número eras al empezar y cuál eres ahora? 🌊 Conteni
 - **Se hace completo con nuestro código**, sin Flow y sin imágenes de Luis: se dibuja cada fotograma (ola, pelota, etiquetas, contador, fondo que cambia de color), se mezcla con el sonido sintetizado y se une con ffmpeg. Formato 1080×1920, 30 fps, sin cortes.
 - Sonido nuevo en `anuncios/citas-sonido/audio_citas.py` (o un archivo hermano): una nota que sube y baja con la respiración, campanitas suaves y un acorde de cierre. Todo original.
 - **Voz**: opcional. El reto funciona solo con texto en pantalla y sonido. Si Luis quiere, graba las 4 frases de hito en el celular.
-- Pendiente de construir: `anuncios/estilo-reto/build_reto.py` (con los parámetros: duración del reto, número de vueltas, nombres de niveles, pregunta final).
+- **Ya construido (29 dic 2026)**: `anuncios/estilo-reto/build_reto.py` dibuja el video y `anuncios/estilo-reto/audio_reto.py` sintetiza el sonido (reusa la reverb y la campanita de `audio_citas.py`). Se corre con `python3 anuncios/estilo-reto/build_reto.py <carpeta> T01 T02` y tarda unos 2 min y medio en total. Con `--cuadros 5 9 20` guarda esos instantes como imágenes para revisar sin renderizar el video.
+- Piezas hechas con él: **T01** «Exhala largo» (enseña, 41 s: 4 s de arranque + 3 vueltas de 10 s con niveles OLEAJE, BRISA y CALMA + «¡LISTO!» + pregunta «¿Qué número eres ahora?» y una línea chica de WhatsApp) y **T02** (vende, 26 s: gancho «¿Tu cabeza no se apaga de noche?», una vuelta de prueba de 10 s y tarjeta de oferta de Calma Mental con $9.000, antes $19.900, y «Escribe CALMA por WhatsApp»). Los datos de la oferta salen de lo verificado de la guía (25 páginas, 10 ejercicios de 1 a 15 minutos, 7 situaciones, plan de 21 días, 5 bonos).
+- Para hacer otro reto (otro producto o más vueltas): copiar una entrada de `PIEZAS` en `build_reto.py` y cambiar `ciclos`, `niveles`, título y textos. No hay que tocar el dibujo ni el sonido.
+- Se programan con `anuncios/estilo-reto/agregar_calendario_reto.py` (campana `reto`) y para TikTok con `contenido/tiktok-cola.json`.
+- Los IDs `T01`, `T02`… son de este estilo (la letra R ya la usan otras piezas).
 
 ## 9. Qué medir y cuándo se cambia
 
