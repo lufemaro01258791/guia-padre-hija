@@ -36,3 +36,4 @@ Cada receta tiene su carpeta; se escoge según el objetivo de la pieza y se mide
 - **Citas emocionales** (imagen o video con letra y sonido): `anuncios/estilo-citas/ESTILO-CITAS-EMOCIONALES.md` y `anuncios/citas-sonido/`.
 - **Explicativo de viaje con contador** (24 s, 3 clips de Flow): `anuncios/estilo-explicativo/ESTILO-EXPLICATIVO-VIRAL.md`.
 - **Fábula animada que termina en ti** (40 a 46 s, imágenes ilustradas + subtítulos palabra por palabra + giro al espectador + cierre con palabra clave): `anuncios/estilo-fabula/ESTILO-FABULA-ANIMADA.md` y su molde para llenar `anuncios/estilo-fabula/MOLDE-FABULA.md` (la duración se ajusta al tema: 24 a 60 s).
+- **Reto con contador y niveles** (40 a 70 s, una sola pantalla sin cortes, la persona lo hace en vivo, cierre con pregunta que se contesta con un número): `anuncios/estilo-reto/ESTILO-RETO-CON-NIVELES.md`. Primer guion: R1 «Exhala largo» para Calma Mental (sin aguantar el aire).

@@ -38,3 +38,6 @@ Si la línea editorial publica sus 7 piezas semanales (sin precio) desde el 4 de
 
 ## Fábulas animadas (estilo nuevo) · 28 dic 2026
 Receta en `anuncios/estilo-fabula/ESTILO-FABULA-ANIMADA.md`. Cuentan como **identidad y valor** (sin bloque de precio, cierre con palabra clave a WhatsApp). Primeros guiones listos: F1 crianza («El erizo que se cerraba») y F2 Calma Mental («La olla sin válvula»). Pendiente: las imágenes de las escenas (las genera Luis en Flow) y la primera medición contra Z01–Z10 y el explicativo de 24 s.
+
+## Reto con contador y niveles (estilo nuevo) · 29 dic 2026
+Receta en `anuncios/estilo-reto/ESTILO-RETO-CON-NIVELES.md`. Cuenta como **valor e identidad** (sin precio; pregunta final para comentar y una línea chica de WhatsApp). Primer guion: R1 «Exhala largo» de Calma Mental, 40 s de prueba (3 vueltas) o 70 s (6 vueltas). Pendiente: construir el generador y comparar contra Z01–Z10, la fábula y el explicativo de 24 s.
