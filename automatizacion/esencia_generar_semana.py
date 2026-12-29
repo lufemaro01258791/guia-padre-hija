@@ -91,7 +91,7 @@ HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA
     review = client.responses.create(
         model=OPENAI_MODEL,
         instructions="Eres el consejo de calidad de Esencia de hoy: editor, verificador de hechos, especialista en sensibilidad, accesibilidad y adaptación social. Corrige sin cambiar el sentido. Devuelve JSON válido.",
-        input="Revisa estas siete publicaciones. Conserva exactamente fechas, horas, IDs si existen y formatos. Mejora redacción, evita clichés, frases copiadas, clickbait, culpabilización, afirmaciones médicas y ventas. Comprueba que cada caption termine con su pregunta de conversación y hashtags moderados. Devuelve JSON con clave posts y exactamente siete elementos, con todos los campos originales.\n\n" + json.dumps(posts, ensure_ascii=False),
+        input="Revisa estas 28 publicaciones. Conserva exactamente fechas, horas, IDs si existen y formatos. Mejora redacción, evita clichés, frases copiadas, clickbait, culpabilización, afirmaciones médicas y ventas. Comprueba que cada caption termine con su pregunta de conversación y hashtags moderados. Devuelve JSON con clave posts y exactamente 28 elementos, con todos los campos originales.\n\n" + json.dumps(posts, ensure_ascii=False),
         text={"format":{"type":"json_object"}}
     )
     reviewed = json.loads(review.output_text).get("posts", [])
