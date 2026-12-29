@@ -1,5 +1,7 @@
 # Mejora continua del contenido (28 dic 2026)
 
+La hoja que manda es `contenido/estrategia/ESTRATEGIA-UNICA.md`; esta explica cómo se mide y se decide.
+
 Regla de Luis: la estrategia se ajusta siempre con los resultados de las mismas publicaciones. Se hace cada vez que se abre una conversación, sin pedir permiso.
 
 ## Qué se mira, por pieza
@@ -31,3 +33,4 @@ Regla de Luis: la estrategia se ajusta siempre con los resultados de las mismas 
 |---|---|---|
 | Z01–Z10 (29 dic al 7 ene) | 4 frases, 3 cartas/notas, 3 ventas, música original | pendiente (leer desde el 31 dic) |
 | T01 y T02 (reto de respiración, 29 dic y 4 ene) | T01 enseña («Exhala largo», 41 s, TikTok + FB/IG 29 dic 21:30); T02 vende (26 s, FB/IG 4 ene 20:30). Sonido original | pendiente: de T01 leer segundos vistos (meta ≥ 60 % de 41 s = 25 s) y comentarios por 100 me gusta (meta > 3) desde el 31 dic |
+| T03 (reto de escucha de crianza, 9 ene 20:30) | Enseña (45 s): 4 gestos para escuchar a una hija (suelta, ponte a su altura, repite, una pregunta) con contador de 30 s. Pregunta final «¿Cuál te costó más? 1, 2, 3 o 4». Sonido original | pendiente: segundos vistos (meta ≥ 60 % de 45 s = 27 s) y comentarios con un número por cada 100 me gusta (meta > 3), desde el 11 ene |

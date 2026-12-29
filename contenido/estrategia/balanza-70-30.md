@@ -1,5 +1,7 @@
 # Balanza de contenido: 70 % valor e identidad, 30 % venta
 
+Vista completa de la estrategia: `contenido/estrategia/ESTRATEGIA-UNICA.md`.
+
 Decisión de Luis (lunes 28 dic 2026, 3:36 p. m.): no llenar el calendario solo con piezas de venta. Se publica mucho contenido de valor, se construye identidad (que el público se vea reflejado) y una parte, y solo una parte, vende. Lo que ya estaba programado se queda; la regla vale para todo lo nuevo.
 
 ## Los tres tipos de publicación
@@ -41,3 +43,5 @@ Receta en `anuncios/estilo-fabula/ESTILO-FABULA-ANIMADA.md`. Cuentan como **iden
 
 ## Reto con contador y niveles (estilo nuevo) · 29 dic 2026
 Receta en `anuncios/estilo-reto/ESTILO-RETO-CON-NIVELES.md`. Cuenta como **valor e identidad** (sin precio; pregunta final para comentar y una línea chica de WhatsApp). Primeras piezas hechas (generador propio, sin Flow): **T01** «Exhala largo» de Calma Mental (valor, 41 s, 29 dic 21:30) y **T02** «¿Tu cabeza no se apaga de noche?» (venta con prueba de 10 s y oferta, 26 s, 4 ene 20:30; la semana del 4 ene queda con 2 ventas de 17 piezas = 12 %). Pendiente: comparar contra Z01–Z10, la fábula y el explicativo de 24 s.
+
+**T03** «Reto de escucha» (crianza, valor e identidad, 45 s, sábado 9 ene 20:30, sin precio): cae en la semana del 4 ene (sin precio: no suma al aviso de «mucho precio» que esa semana ya tiene). Línea de TikTok: sin emojis, en `contenido/tiktok-cola.json`.
