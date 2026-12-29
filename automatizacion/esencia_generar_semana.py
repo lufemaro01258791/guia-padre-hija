@@ -20,6 +20,7 @@ Temas diversos: familia, crianza, paternidad, pareja, relaciones, hábitos, auto
 límites, motivación y bienestar. No vender guías en la publicación diaria. No copiar frases,
 diseños ni imágenes de terceros. Nada de culpa, manipulación, diagnósticos o promesas."""
 DAYS = ["lunes","martes","miércoles","jueves","viernes","sábado","domingo"]
+SLOTS = ["07:30", "12:30", "16:30", "19:00"]
 VISUALS = ["infografia_bn","reflexion_mono","foto_cinematografica","frase_editorial"]
 
 def next_monday():
@@ -57,16 +58,16 @@ def ask_openai(start):
     client = OpenAI()
     learning = metrics_context()
     history = recent_themes()
-    prompt = f"""Planifica siete publicaciones originales, una diaria a las 08:00 America/Bogota,
-desde {start.isoformat()}, en orden de lunes a domingo. Reparte los formatos visuales {VISUALS}
-y evita repetir el tema principal de la semana anterior si está en el archivo de historial.
-Cada elemento debe incluir: date (YYYY-MM-DD), time ("08:00"), theme, format (uno de {VISUALS}),
+    prompt = f"""Planifica 28 publicaciones originales, cuatro por día, desde {start.isoformat()} hasta seis días después,
+en orden cronológico de lunes a domingo. Para cada día crea una publicación para cada franja: {SLOTS}
+(hora local America/Bogota). Reparte los formatos visuales {VISUALS} y evita repetir temas recientes.
+Cada elemento debe incluir: date (YYYY-MM-DD), time (una de {SLOTS}), theme, format (uno de {VISUALS}),
 visual_text (máximo 18 palabras, español impecable), image_scene (descripción visual SIN texto,
 sin letras ni logotipos), facebook_caption (70-130 palabras), instagram_caption (40-100 palabras),
 conversation_question, alt_text, hashtags (lista de 3 a 6).
 No inventes estadísticas ni afirmaciones médicas/psicológicas. La imagen debe ser vertical 4:5,
 legible en móvil y coherente con la frase. La pregunta debe invitar conversación genuina.
-Devuelve exclusivamente JSON con clave posts que contenga exactamente siete elementos.
+Devuelve exclusivamente JSON con clave posts que contenga exactamente 28 elementos, cuatro por día y uno por franja.
 HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA APRENDER (pueden estar vacías; no inventes conclusiones): {learning}\nESTILO Y REGLAS: {STYLE}\nUsa métricas solo para formular hipótesis prudentes; alterna formatos y no repitas el tema ganador automáticamente."""
     resp = client.responses.create(
         model=OPENAI_MODEL,
@@ -76,12 +77,13 @@ HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA
     )
     data = json.loads(resp.output_text)
     posts = data.get("posts", [])
-    if len(posts) != 7:
-        raise RuntimeError(f"OpenAI devolvió {len(posts)} publicaciones; se requieren exactamente 7.")
+    if len(posts) != 28:
+        raise RuntimeError(f"OpenAI devolvió {len(posts)} publicaciones; se requieren exactamente 28.")
     for i, p in enumerate(posts):
-        expected = (start + dt.timedelta(days=i)).isoformat()
-        if p.get("date") != expected or p.get("time") != "08:00":
-            raise RuntimeError(f"Fecha/hora incorrecta en la publicación {i+1}: {p.get('date')} {p.get('time')}")
+        expected_date = (start + dt.timedelta(days=i // 4)).isoformat()
+        expected_time = SLOTS[i % 4]
+        if p.get("date") != expected_date or p.get("time") != expected_time:
+            raise RuntimeError(f"Fecha/hora incorrecta en la publicación {i+1}: {p.get('date')} {p.get('time')}; se esperaba {expected_date} {expected_time}")
         if p.get("format") not in VISUALS:
             raise RuntimeError("Formato visual no permitido.")
         for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text"):
@@ -95,11 +97,12 @@ HISTORIAL RECIENTE PARA EVITAR REPETICIONES: {history}\nMÉTRICAS RECIENTES PARA
         text={"format":{"type":"json_object"}}
     )
     reviewed = json.loads(review.output_text).get("posts", [])
-    if len(reviewed) != 7:
-        raise RuntimeError("La revisión editorial no devolvió siete publicaciones.")
+    if len(reviewed) != 28:
+        raise RuntimeError("La revisión editorial no devolvió 28 publicaciones.")
     for i, p in enumerate(reviewed):
-        expected = (start + dt.timedelta(days=i)).isoformat()
-        if p.get("date") != expected or p.get("time") != "08:00" or p.get("format") not in VISUALS:
+        expected_date = (start + dt.timedelta(days=i // 4)).isoformat()
+        expected_time = SLOTS[i % 4]
+        if p.get("date") != expected_date or p.get("time") != expected_time or p.get("format") not in VISUALS:
             raise RuntimeError("La revisión editorial alteró fecha, hora o formato.")
         for key in ("theme","visual_text","image_scene","facebook_caption","instagram_caption","alt_text","conversation_question"):
             if not str(p.get(key,"")).strip():
@@ -230,9 +233,11 @@ def main():
     posts = ask_openai(start)
     folder = OUT / "assets" / start.strftime("%Y-W%W")
     for i, p in enumerate(posts, 1):
-        img = folder / f"post-{i:02d}.jpg"
+        day_no = (i - 1) // 4 + 1
+        slot_no = (i - 1) % 4 + 1
+        img = folder / f"post-dia-{day_no:02d}-franja-{slot_no:02d}.jpg"
         make_image(p["image_scene"], p["visual_text"], p["format"], img)
-        p["id"] = f"ESH-{start.strftime('%Y%m%d')}-{i:02d}"
+        p["id"] = f"ESH-{start.strftime('%Y%m%d')}-D{day_no:02d}-H{slot_no:02d}"
         p["image"] = str(img.relative_to(ROOT)).replace("\\","/")
         p["status"] = "ready"
         p["timezone"] = "America/Bogota"
