@@ -3,7 +3,7 @@
   - contenido/calendario.json  (Facebook e Instagram: imagen 4:5, la publica el Action «Publicar contenido»)
   - contenido/tiktok-cola.json (TikTok: video con sonido, se sube a Buffer según cupo)
 Reglas: campana 'referencias' (agendar_por_foco.py no las mueve); sin bloque de precio; sin emojis en TikTok;
-una pieza al día en cada red (FB/IG 17:45, TikTok 19:45) salvo que la pieza ya traiga fecha.
+una pieza al día en cada red (FB/IG 17:45, TikTok 19:45) salvo que la pieza ya traiga fecha, 'hora' (FB/IG) y 'hora_tt' (TikTok).
 Uso: python3 agregar_calendario.py [--desde AAAA-MM-DD] [--media CARPETA]        (muestra el plan)
      python3 agregar_calendario.py [--desde AAAA-MM-DD] [--media CARPETA] --aplicar  (copia medios y guarda)"""
 import datetime as dt
@@ -59,7 +59,7 @@ def entrada(p, fecha, media=None):
     clase = 'Valor' if p.get('balanza') == 'valor' else 'Cita'
     es_baraja = p.get('plantilla') == 'baraja'
     medios = [f'contenido/media/{i}/{f}' for f in laminas(p, media)] if es_baraja else [f'contenido/media/{i}/post.jpg']
-    return dict(id=i, fecha=fecha, hora=HORA_FB, formato='carousel' if es_baraja else 'image', tema='R', oferta=False, campana='referencias',
+    return dict(id=i, fecha=fecha, hora=p.get('hora', HORA_FB), formato='carousel' if es_baraja else 'image', tema='R', oferta=False, campana='referencias',
                 fuente=f"{clase} · referencia · {p['molde']} · {p['tema']}",
                 medios=medios, portada=None, whatsapp_estado_medios=[f'contenido/media/{i}/story.jpg'],
                 fecha_grupos=None, enlace_landing=HUB.format(red='facebook', id=i), enlace_whatsapp=wa,
@@ -72,7 +72,7 @@ def entrada(p, fecha, media=None):
 def entrada_tiktok(p, fecha):
     _, _, tt = textos(p)
     i = p['id']
-    return dict(id=i, dueAt=f'{fecha}T{HORA_TT}:00{TZ}', video=f'{BASE}contenido/media/{i}/reel.mp4',
+    return dict(id=i, dueAt=f"{fecha}T{p.get('hora_tt', HORA_TT)}:00{TZ}", video=f'{BASE}contenido/media/{i}/reel.mp4',
                 titulo=p['titulo_tiktok'][:90], texto=tt, venta=False, serie='referencias')
 
 

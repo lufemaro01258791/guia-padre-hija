@@ -476,5 +476,242 @@
     "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
     "titulo_tiktok": "Un día dejará de mirarme así",
     "fecha": "2027-01-13"
+  },
+  {
+    "id": "Q16",
+    "molde": "deseo de año nuevo con ilustración en acuarela (papá e hija de espaldas)",
+    "plantilla": "deseo_blanco",
+    "escena": "paseo_acuarela",
+    "lineas": [
+      "Para 2027 pido poco:",
+      "que mi hija <i>esté bien</i>,",
+      "se sienta <i>querida</i>",
+      "y siga corriendo",
+      "a <i>abrazarme</i>."
+    ],
+    "audio": [
+      "esperanza",
+      61
+    ],
+    "tema": "ano-nuevo",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Un deseo de año nuevo en primera persona, con letra en negrita y palabras clave en azul sobre una acuarela clara, se comparte más que una frase suelta (en año nuevo la gente busca frases para publicar).",
+    "emoji": "💙",
+    "gancho": "Para 2027 pido poco: que mi hija esté bien, se sienta querida y siga corriendo a abrazarme.",
+    "cuerpo": "Cuando crecen, lo que más se extraña es esa carrera para abrazarte.",
+    "pregunta": "¿Qué pides tú para 2027? Escríbelo abajo, en una sola frase.",
+    "hashtags": "#2027 #añonuevo #crianza #hijas #paternidad",
+    "titulo_tiktok": "Para 2027 pido poco",
+    "fecha": "2027-01-01",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q17",
+    "molde": "cita editorial con resaltador y agradecimiento de fin de año",
+    "plantilla": "resaltador",
+    "escena": "papel",
+    "lineas": [
+      "Este año no pedí",
+      "que fuera <mark>fácil.</mark>",
+      "Pedí que <mark>alcanzara.</mark>",
+      "Alcanzó. Gracias."
+    ],
+    "audio": [
+      "calido",
+      62
+    ],
+    "tema": "fin-de-ano",
+    "balanza": "identidad",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase de gratitud de fin de año, sin imagen y con resaltador, se guarda y se comparte el 31 de diciembre más que una pieza con escena.",
+    "emoji": "🙏",
+    "gancho": "Este año no pedí que fuera fácil. Pedí que alcanzara. Alcanzó. Gracias.",
+    "cuerpo": "Cierra el año agradeciendo lo que sí alcanzó: la comida de hoy, la gente que te abrazó, el esfuerzo que nadie vio.",
+    "pregunta": "¿Qué te alcanzó este año? Cuéntalo en una línea y guarda esta frase para leerla el 1 de enero.",
+    "hashtags": "#findeaño #gratitud #2026 #reflexiones",
+    "titulo_tiktok": "Este año no pedí que fuera fácil",
+    "fecha": "2026-12-31",
+    "hora": "20:00",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q18",
+    "molde": "atardecer con vaso de café y letra negra a mano (humor de papás)",
+    "plantilla": "manuscrita_cielo",
+    "escena": "cafe_atardecer",
+    "lineas": [
+      "Mi mayor logro",
+      "del año: tomarme",
+      "un café caliente."
+    ],
+    "audio": [
+      "calido",
+      63
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Un chiste de papás sobre un logro pequeño, con letra negra a mano sobre un atardecer, trae más comentarios (la gente cuenta el suyo) que una frase seria.",
+    "emoji": "☕",
+    "gancho": "Mi mayor logro del año: tomarme un café caliente.",
+    "cuerpo": "Si criar fuera un deporte, un café a temperatura de café sería medalla de oro.",
+    "pregunta": "Papás y mamás: ¿cuál fue su logro más pequeño (y más grande) del año? Cuéntenlo abajo.",
+    "hashtags": "#papasymamas #humor #crianza #cafe #paternidad #maternidad",
+    "titulo_tiktok": "Mi mayor logro del año",
+    "fecha": "2027-01-06",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q19",
+    "molde": "bloque negro con frase seria y grabado sepia de ajedrez",
+    "plantilla": "bloque_negro",
+    "escena": "ajedrez_grabado",
+    "lineas": [
+      "A las personas no se las",
+      "conoce por lo que prometen,",
+      "sino por lo que repiten",
+      "cuando nadie las mira."
+    ],
+    "audio": [
+      "nostalgia",
+      64
+    ],
+    "tema": "relaciones",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase seria sobre leer a las personas por lo que hacen, en un bloque negro con grabado de ajedrez, se guarda más que las piezas cálidas (prueba del molde de cita oscura).",
+    "emoji": "♟️",
+    "gancho": "A las personas no se las conoce por lo que prometen, sino por lo que repiten cuando nadie las mira.",
+    "cuerpo": "Fíjate en lo que alguien hace una y otra vez. Ahí está la verdad, no en el discurso.",
+    "pregunta": "¿Qué hábito de alguien te mostró quién era de verdad? Guarda esta frase.",
+    "hashtags": "#relaciones #reflexiones #madurez #inteligenciaemocional",
+    "titulo_tiktok": "No por lo que prometen",
+    "fecha": "2027-01-11",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q20",
+    "molde": "acuarela sepia: pareja de ancianos en una banca con palomas",
+    "plantilla": "banca",
+    "escena": "banca_pareja",
+    "lineas": [
+      "Nadie llega a viejo",
+      "junto a alguien por suerte.",
+      "Lo logra <em>eligiéndose,</em>",
+      "un día difícil tras otro."
+    ],
+    "audio": [
+      "nostalgia",
+      65
+    ],
+    "tema": "pareja",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase sobre el amor que dura, con una pareja de ancianos en acuarela sepia, se comparte (etiquetando a la pareja) más que una cita sin imagen.",
+    "emoji": "🕊️",
+    "gancho": "Nadie llega a viejo junto a alguien por suerte. Lo logra eligiéndose, un día difícil tras otro.",
+    "cuerpo": "Elegirse otra vez cada mañana, también cuando cuesta, es lo que construye una vida juntos.",
+    "pregunta": "¿Con quién te imaginas llegando a viejo? Etiquétala o cuéntalo abajo.",
+    "hashtags": "#pareja #amor #vejez #relaciones #reflexiones",
+    "titulo_tiktok": "Nadie llega a viejo junto a alguien por suerte",
+    "fecha": "2027-01-03",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q21",
+    "molde": "fondo oscuro con texto blanco serif y escena de cocina (confesión que invita a opinar)",
+    "plantilla": "noche_serif",
+    "escena": "cocina_noche",
+    "lineas": [
+      "Me van a criticar, pero…",
+      "mi hija lava su plato",
+      "parada en un banquito.",
+      "No es castigo:",
+      "es <em>sentirse parte</em> de la casa."
+    ],
+    "audio": [
+      "calido",
+      66
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Una confesión que invita a discutir (\"Me van a criticar, pero…\") sobre tareas del hogar de los niños trae más comentarios que una frase inspiradora.",
+    "emoji": "🍽️",
+    "gancho": "Me van a criticar, pero… mi hija lava su plato parada en un banquito.",
+    "cuerpo": "No es castigo: es sentirse parte de la casa. Ayudar también le enseña que es parte del equipo.",
+    "pregunta": "¿Tus hijos ayudan en casa? ¿Desde qué edad? Cuéntame abajo.",
+    "hashtags": "#crianza #hijos #papasymamas #educacion #tareasdelhogar",
+    "titulo_tiktok": "Me van a criticar, pero…",
+    "fecha": "2027-01-09",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q23",
+    "molde": "letra a mano en dos colores sobre papel kraft gris (papá e hija)",
+    "plantilla": "bicolor",
+    "escena": "papel_gris",
+    "lineas": [
+      "Mi hija se durmió",
+      "sobre mi brazo.",
+      "No lo moví",
+      "en una hora.",
+      "Fue lo mejor",
+      "<b>de mi día.</b>"
+    ],
+    "audio": [
+      "calido",
+      67
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una escena íntima padre-hija en letra a mano negra con el final en rosa, sobre papel gris, se comparte más que el mismo texto en letra de imprenta.",
+    "emoji": "🩷",
+    "gancho": "Mi hija se durmió sobre mi brazo y no lo moví en una hora. Fue lo mejor de mi día.",
+    "cuerpo": "Hay trabajos que no pagan nada y se sienten como el mejor del mundo.",
+    "pregunta": "¿Cuál fue el mejor momento de tu día que nadie vio? Escríbelo abajo.",
+    "hashtags": "#papa #hijas #crianza #paternidad #amordepadre",
+    "titulo_tiktok": "Fue lo mejor de mi día",
+    "fecha": "2027-01-02",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q30",
+    "molde": "panel blanco sobre acuarela con comillas terracota (frase de gratitud entre personas)",
+    "plantilla": "panel",
+    "escena": "panel_acuarela",
+    "lineas": [
+      "<span class=\"comilla\">“</span>",
+      "Qué suerte cruzarte",
+      "con alguien que te",
+      "hace mejor, sin",
+      "pedirte que cambies.",
+      "<span class=\"comilla\" style=\"height:100px;margin-top:10px\">”</span>"
+    ],
+    "audio": [
+      "esperanza",
+      68
+    ],
+    "tema": "relaciones",
+    "balanza": "valor",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase para dedicarle a alguien, en un panel blanco con acuarela y comillas grandes, se envía por mensaje (compartidas) más que las citas de reflexión general.",
+    "emoji": "🧡",
+    "gancho": "Qué suerte cruzarte con alguien que te hace mejor, sin pedirte que cambies.",
+    "cuerpo": "Las personas que más suman no te cambian: te dan espacio para crecer a tu ritmo.",
+    "pregunta": "¿Quién es esa persona para ti? Envíale esta frase hoy.",
+    "hashtags": "#amistad #relaciones #gratitud #reflexiones",
+    "titulo_tiktok": "Qué suerte cruzarte con alguien así",
+    "fecha": "2027-01-08",
+    "hora": "09:30",
+    "hora_tt": "21:15"
   }
 ]

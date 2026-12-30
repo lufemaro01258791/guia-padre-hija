@@ -1568,6 +1568,36 @@
     "whatsapp_estado": "Calma Mental: guía en PDF con 10 ejercicios y 24 tarjetas. $9.000. Escríbeme CALMA y te cuento."
   },
   {
+    "id": "Q17",
+    "fecha": "2026-12-31",
+    "hora": "20:00",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · cita editorial con resaltador y agradecimiento de fin de año · fin-de-ano",
+    "medios": [
+      "contenido/media/Q17/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q17/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q17",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q17",
+    "facebook": "🙏 Este año no pedí que fuera fácil. Pedí que alcanzara. Alcanzó. Gracias.\n\nCierra el año agradeciendo lo que sí alcanzó: la comida de hoy, la gente que te abrazó, el esfuerzo que nadie vio.\n\n¿Qué te alcanzó este año? Cuéntalo en una línea y guarda esta frase para leerla el 1 de enero.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#findeaño #gratitud #2026 #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q17",
+    "instagram": "🙏 Este año no pedí que fuera fácil. Pedí que alcanzara. Alcanzó. Gracias.\n\nCierra el año agradeciendo lo que sí alcanzó: la comida de hoy, la gente que te abrazó, el esfuerzo que nadie vio.\n\n¿Qué te alcanzó este año? Cuéntalo en una línea y guarda esta frase para leerla el 1 de enero.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#findeaño #gratitud #2026 #reflexiones",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Este año no pedí que fuera fácil. Pedí que alcanzara. Alcanzó. Gracias. Cierra el año agradeciendo lo que sí alcanzó: la comida de hoy, la gente que te abrazó, el esfuerzo que nadie vio.",
+    "molde": "cita editorial con resaltador y agradecimiento de fin de año",
+    "tema_ref": "fin-de-ano",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase de gratitud de fin de año, sin imagen y con resaltador, se guarda y se comparte el 31 de diciembre más que una pieza con escena."
+  },
+  {
     "id": "V10",
     "fecha": "2026-12-31",
     "hora": "21:00",
@@ -1644,6 +1674,36 @@
     "instagram_comentario": "💬 WhatsApp 311 708 2179. El enlace para comprar está en la biografía.",
     "grupos": null,
     "whatsapp_estado": "Contar 10 exhalaciones: un ejercicio de 1 minuto. Escríbeme CALMA y te cuento cómo recibir la guía."
+  },
+  {
+    "id": "Q16",
+    "fecha": "2027-01-01",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · deseo de año nuevo con ilustración en acuarela (papá e hija de espaldas) · ano-nuevo",
+    "medios": [
+      "contenido/media/Q16/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q16/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q16",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q16",
+    "facebook": "💙 Para 2027 pido poco: que mi hija esté bien, se sienta querida y siga corriendo a abrazarme.\n\nCuando crecen, lo que más se extraña es esa carrera para abrazarte.\n\n¿Qué pides tú para 2027? Escríbelo abajo, en una sola frase.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#2027 #añonuevo #crianza #hijas #paternidad",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q16",
+    "instagram": "💙 Para 2027 pido poco: que mi hija esté bien, se sienta querida y siga corriendo a abrazarme.\n\nCuando crecen, lo que más se extraña es esa carrera para abrazarte.\n\n¿Qué pides tú para 2027? Escríbelo abajo, en una sola frase.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#2027 #añonuevo #crianza #hijas #paternidad",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Para 2027 pido poco: que mi hija esté bien, se sienta querida y siga corriendo a abrazarme. Cuando crecen, lo que más se extraña es esa carrera para abrazarte.",
+    "molde": "deseo de año nuevo con ilustración en acuarela (papá e hija de espaldas)",
+    "tema_ref": "ano-nuevo",
+    "objetivo": "compartidos",
+    "hipotesis": "Un deseo de año nuevo en primera persona, con letra en negrita y palabras clave en azul sobre una acuarela clara, se comparte más que una frase suelta (en año nuevo la gente busca frases para publicar)."
   },
   {
     "id": "R13",
@@ -1805,6 +1865,36 @@
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
   },
   {
+    "id": "Q23",
+    "fecha": "2027-01-02",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · letra a mano en dos colores sobre papel kraft gris (papá e hija) · crianza",
+    "medios": [
+      "contenido/media/Q23/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q23/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q23",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q23",
+    "facebook": "🩷 Mi hija se durmió sobre mi brazo y no lo moví en una hora. Fue lo mejor de mi día.\n\nHay trabajos que no pagan nada y se sienten como el mejor del mundo.\n\n¿Cuál fue el mejor momento de tu día que nadie vio? Escríbelo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#papa #hijas #crianza #paternidad #amordepadre",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q23",
+    "instagram": "🩷 Mi hija se durmió sobre mi brazo y no lo moví en una hora. Fue lo mejor de mi día.\n\nHay trabajos que no pagan nada y se sienten como el mejor del mundo.\n\n¿Cuál fue el mejor momento de tu día que nadie vio? Escríbelo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#papa #hijas #crianza #paternidad #amordepadre",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Mi hija se durmió sobre mi brazo y no lo moví en una hora. Fue lo mejor de mi día. Hay trabajos que no pagan nada y se sienten como el mejor del mundo.",
+    "molde": "letra a mano en dos colores sobre papel kraft gris (papá e hija)",
+    "tema_ref": "crianza",
+    "objetivo": "compartidos",
+    "hipotesis": "Una escena íntima padre-hija en letra a mano negra con el final en rosa, sobre papel gris, se comparte más que el mismo texto en letra de imprenta."
+  },
+  {
     "id": "Y05",
     "fecha": "2027-01-02",
     "hora": "12:30",
@@ -1936,6 +2026,36 @@
     "instagram_comentario": "",
     "grupos": "Criar es amar a alguien mientras todavía estás aprendiendo cómo se hace. 💛\n\nY está bien no saberlo todo.\n\n💬 ¿Qué has aprendido en el camino? Cuéntanos.",
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
+  },
+  {
+    "id": "Q20",
+    "fecha": "2027-01-03",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · acuarela sepia: pareja de ancianos en una banca con palomas · pareja",
+    "medios": [
+      "contenido/media/Q20/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q20/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q20",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q20",
+    "facebook": "🕊️ Nadie llega a viejo junto a alguien por suerte. Lo logra eligiéndose, un día difícil tras otro.\n\nElegirse otra vez cada mañana, también cuando cuesta, es lo que construye una vida juntos.\n\n¿Con quién te imaginas llegando a viejo? Etiquétala o cuéntalo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#pareja #amor #vejez #relaciones #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q20",
+    "instagram": "🕊️ Nadie llega a viejo junto a alguien por suerte. Lo logra eligiéndose, un día difícil tras otro.\n\nElegirse otra vez cada mañana, también cuando cuesta, es lo que construye una vida juntos.\n\n¿Con quién te imaginas llegando a viejo? Etiquétala o cuéntalo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#pareja #amor #vejez #relaciones #reflexiones",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Nadie llega a viejo junto a alguien por suerte. Lo logra eligiéndose, un día difícil tras otro. Elegirse otra vez cada mañana, también cuando cuesta, es lo que construye una vida juntos.",
+    "molde": "acuarela sepia: pareja de ancianos en una banca con palomas",
+    "tema_ref": "pareja",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase sobre el amor que dura, con una pareja de ancianos en acuarela sepia, se comparte (etiquetando a la pareja) más que una cita sin imagen."
   },
   {
     "id": "N07",
@@ -2248,6 +2368,36 @@
     "hipotesis": "La frase de hogar con letra manuscrita gana compartidos entre mamás y papás de 30 a 45 años."
   },
   {
+    "id": "Q18",
+    "fecha": "2027-01-06",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · atardecer con vaso de café y letra negra a mano (humor de papás) · crianza",
+    "medios": [
+      "contenido/media/Q18/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q18/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q18",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q18",
+    "facebook": "☕ Mi mayor logro del año: tomarme un café caliente.\n\nSi criar fuera un deporte, un café a temperatura de café sería medalla de oro.\n\nPapás y mamás: ¿cuál fue su logro más pequeño (y más grande) del año? Cuéntenlo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#papasymamas #humor #crianza #cafe #paternidad #maternidad",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q18",
+    "instagram": "☕ Mi mayor logro del año: tomarme un café caliente.\n\nSi criar fuera un deporte, un café a temperatura de café sería medalla de oro.\n\nPapás y mamás: ¿cuál fue su logro más pequeño (y más grande) del año? Cuéntenlo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#papasymamas #humor #crianza #cafe #paternidad #maternidad",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Mi mayor logro del año: tomarme un café caliente. Si criar fuera un deporte, un café a temperatura de café sería medalla de oro.",
+    "molde": "atardecer con vaso de café y letra negra a mano (humor de papás)",
+    "tema_ref": "crianza",
+    "objetivo": "comentarios",
+    "hipotesis": "Un chiste de papás sobre un logro pequeño, con letra negra a mano sobre un atardecer, trae más comentarios (la gente cuenta el suyo) que una frase seria."
+  },
+  {
     "id": "Y03",
     "fecha": "2027-01-06",
     "hora": "12:30",
@@ -2448,6 +2598,36 @@
     "hipotesis": "Las frases de valor propio sobre escena oscura funcionan mejor de noche (después de las 8 p. m.)."
   },
   {
+    "id": "Q30",
+    "fecha": "2027-01-08",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · panel blanco sobre acuarela con comillas terracota (frase de gratitud entre personas) · relaciones",
+    "medios": [
+      "contenido/media/Q30/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q30/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q30",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q30",
+    "facebook": "🧡 Qué suerte cruzarte con alguien que te hace mejor, sin pedirte que cambies.\n\nLas personas que más suman no te cambian: te dan espacio para crecer a tu ritmo.\n\n¿Quién es esa persona para ti? Envíale esta frase hoy.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#amistad #relaciones #gratitud #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q30",
+    "instagram": "🧡 Qué suerte cruzarte con alguien que te hace mejor, sin pedirte que cambies.\n\nLas personas que más suman no te cambian: te dan espacio para crecer a tu ritmo.\n\n¿Quién es esa persona para ti? Envíale esta frase hoy.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#amistad #relaciones #gratitud #reflexiones",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Qué suerte cruzarte con alguien que te hace mejor, sin pedirte que cambies. Las personas que más suman no te cambian: te dan espacio para crecer a tu ritmo.",
+    "molde": "panel blanco sobre acuarela con comillas terracota (frase de gratitud entre personas)",
+    "tema_ref": "relaciones",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase para dedicarle a alguien, en un panel blanco con acuarela y comillas grandes, se envía por mensaje (compartidas) más que las citas de reflexión general."
+  },
+  {
     "id": "C17",
     "fecha": "2027-01-08",
     "hora": "12:30",
@@ -2526,6 +2706,36 @@
     "tema_ref": "crianza",
     "objetivo": "compartidos",
     "hipotesis": "Una imagen concreta (la salida del colegio) emociona más que una frase abstracta; se mide contra Q01."
+  },
+  {
+    "id": "Q21",
+    "fecha": "2027-01-09",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · fondo oscuro con texto blanco serif y escena de cocina (confesión que invita a opinar) · crianza",
+    "medios": [
+      "contenido/media/Q21/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q21/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q21",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q21",
+    "facebook": "🍽️ Me van a criticar, pero… mi hija lava su plato parada en un banquito.\n\nNo es castigo: es sentirse parte de la casa. Ayudar también le enseña que es parte del equipo.\n\n¿Tus hijos ayudan en casa? ¿Desde qué edad? Cuéntame abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crianza #hijos #papasymamas #educacion #tareasdelhogar",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q21",
+    "instagram": "🍽️ Me van a criticar, pero… mi hija lava su plato parada en un banquito.\n\nNo es castigo: es sentirse parte de la casa. Ayudar también le enseña que es parte del equipo.\n\n¿Tus hijos ayudan en casa? ¿Desde qué edad? Cuéntame abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crianza #hijos #papasymamas #educacion #tareasdelhogar",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Me van a criticar, pero… mi hija lava su plato parada en un banquito. No es castigo: es sentirse parte de la casa. Ayudar también le enseña que es parte del equipo.",
+    "molde": "fondo oscuro con texto blanco serif y escena de cocina (confesión que invita a opinar)",
+    "tema_ref": "crianza",
+    "objetivo": "comentarios",
+    "hipotesis": "Una confesión que invita a discutir (\"Me van a criticar, pero…\") sobre tareas del hogar de los niños trae más comentarios que una frase inspiradora."
   },
   {
     "id": "X07",
@@ -2699,6 +2909,36 @@
     "tema_ref": "familia",
     "objetivo": "guardados",
     "hipotesis": "Una tarjeta suave de acuarela con una frase para guardar (formato de una referencia de citas) gana más guardados y compartidas entre personas mayores de 30 que las escenas oscuras."
+  },
+  {
+    "id": "Q19",
+    "fecha": "2027-01-11",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · bloque negro con frase seria y grabado sepia de ajedrez · relaciones",
+    "medios": [
+      "contenido/media/Q19/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q19/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q19",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q19",
+    "facebook": "♟️ A las personas no se las conoce por lo que prometen, sino por lo que repiten cuando nadie las mira.\n\nFíjate en lo que alguien hace una y otra vez. Ahí está la verdad, no en el discurso.\n\n¿Qué hábito de alguien te mostró quién era de verdad? Guarda esta frase.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#relaciones #reflexiones #madurez #inteligenciaemocional",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q19",
+    "instagram": "♟️ A las personas no se las conoce por lo que prometen, sino por lo que repiten cuando nadie las mira.\n\nFíjate en lo que alguien hace una y otra vez. Ahí está la verdad, no en el discurso.\n\n¿Qué hábito de alguien te mostró quién era de verdad? Guarda esta frase.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#relaciones #reflexiones #madurez #inteligenciaemocional",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "A las personas no se las conoce por lo que prometen, sino por lo que repiten cuando nadie las mira. Fíjate en lo que alguien hace una y otra vez. Ahí está la verdad, no en el discurso.",
+    "molde": "bloque negro con frase seria y grabado sepia de ajedrez",
+    "tema_ref": "relaciones",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase seria sobre leer a las personas por lo que hacen, en un bloque negro con grabado de ajedrez, se guarda más que las piezas cálidas (prueba del molde de cita oscura)."
   },
   {
     "id": "N09",

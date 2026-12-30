@@ -22,7 +22,9 @@ sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.join(RAIZ, 'anuncios', 'citas-sonido'))
 import escenas                      # noqa: E402
 import escenas_lote2                # noqa: E402
+import escenas_lote3                # noqa: E402
 escenas.ESCENAS.update(escenas_lote2.ESCENAS_NUEVAS)
+escenas.ESCENAS.update(escenas_lote3.ESCENAS_NUEVAS)
 import audio_citas                  # noqa: E402
 import build_citas as BC            # noqa: E402  (reutiliza la composición de video con capas)
 
@@ -112,6 +114,42 @@ PLANTILLAS = {
 .ln{font-family:Caveat,cursive;font-weight:700;font-size:92px;line-height:1.02;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.65)}
 .ln b{font-weight:700;color:#ffd23f}
 .firma{top:1566px;left:auto;right:80px;text-align:right;font-family:Caveat,cursive;font-weight:700;font-size:44px;letter-spacing:1px;text-transform:none;color:#e7d6b4}""",
+    'deseo_blanco': """
+.bloque{left:70px;right:70px;top:430px;align-items:center;text-align:center;gap:6px}
+.ln{font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.22;color:#141414}
+.ln i{font-style:normal;color:#17639a}
+.firma{top:1640px;color:#4b5b66}""",
+    'bicolor': """
+.bloque{left:150px;right:110px;top:560px;align-items:flex-start;text-align:left;gap:0}
+.ln{font-family:Caveat,cursive;font-weight:700;font-size:104px;line-height:1.04;color:#15120e}
+.ln b{font-weight:700;color:#e8336d}
+.ln svg{display:inline-block;vertical-align:-4px;margin-left:10px}
+.firma{top:1500px;left:auto;right:150px;text-align:right;font-family:Caveat,cursive;font-weight:700;font-size:50px;letter-spacing:1px;text-transform:none;color:#8f8f8a}""",
+    'banca': """
+.bloque{left:80px;right:80px;top:350px;align-items:center;text-align:center;gap:2px}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:62px;line-height:1.22;color:#2a1c14}
+.ln em{font-weight:400;font-style:italic;font-size:56px;color:#6b4e3d}
+.firma{top:1648px;font-family:Montserrat,sans-serif;font-weight:700;font-size:26px;letter-spacing:8px;color:#5a4636;text-shadow:0 2px 10px rgba(247,240,223,.9)}""",
+    'manuscrita_cielo': """
+.bloque{left:150px;right:80px;top:470px;align-items:flex-start;text-align:left;gap:0}
+.ln{font-family:Caveat,cursive;font-weight:700;font-size:100px;line-height:1.04;color:#14100a;text-shadow:0 0 14px rgba(255,248,220,.35)}
+.ln:nth-child(2){padding-left:60px}.ln:nth-child(3){padding-left:130px}
+.firma{top:1660px;left:auto;right:70px;text-align:right;font-family:Caveat,cursive;font-weight:700;font-size:48px;letter-spacing:1px;text-transform:none;color:#f4e6c4;text-shadow:0 2px 12px rgba(0,0,0,.7)}""",
+    'bloque_negro': """
+.bloque{left:90px;right:90px;top:330px;align-items:flex-start;text-align:left;gap:2px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:64px;line-height:1.22;color:#fff}
+.firma{top:742px;left:auto;right:90px;text-align:right;font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:44px;letter-spacing:2px;text-transform:none;color:#fff}""",
+    'noche_serif': """
+.bloque{left:80px;right:80px;top:400px;align-items:center;text-align:center;gap:6px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:64px;line-height:1.24;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.ln:first-child{font-size:50px;color:#d8d4cc;margin-bottom:14px}
+.ln em{font-style:italic;color:#ffd98a}
+.firma{top:1330px;left:auto;right:90px;text-align:right;font-family:Poppins,sans-serif;font-weight:300;font-size:26px;letter-spacing:6px;color:#9d9488}""",
+    'panel': """
+.bloque{left:170px;right:170px;top:0;height:1920px;justify-content:center;align-items:center;text-align:center;gap:0;padding-top:10px}
+.ln{font-family:Poppins,sans-serif;font-weight:300;font-size:62px;line-height:1.28;color:#2f2828}
+.comilla{display:block;font-family:Playfair,serif;font-weight:700;font-size:210px;line-height:.8;height:120px;color:#c9825f}
+.firma{top:1560px;font-family:Poppins,sans-serif;font-weight:300;font-size:26px;letter-spacing:6px;color:#8b8480}""",
     'debate': """
 .caja{position:absolute;left:60px;right:60px;top:1000px;background:#000;padding:46px 40px 46px;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-transform:uppercase}
 .caja .am{color:#ffe11a}
