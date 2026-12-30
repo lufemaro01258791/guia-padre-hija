@@ -449,5 +449,32 @@
     "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
     "titulo_tiktok": "5 frases para cuando una hija se equivoca",
     "fecha": "2027-01-12"
+  },
+  {
+    "id": "Q15",
+    "molde": "primer plano emotivo con letra manuscrita abajo y final amarillo",
+    "plantilla": "manuscrita_baja",
+    "escena": "foto:img/ojo-hija.jpg",
+    "lineas": [
+      "Un día dejará de",
+      "mirarme así.",
+      "Hoy me mira como si",
+      "<b>yo pudiera con todo.</b>"
+    ],
+    "audio": [
+      "nostalgia",
+      56
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "El primer plano de una mirada a contraluz detiene el dedo más que una escena de cocina; la frase en tiempo presente y futuro («hoy me mira así, un día dejará de hacerlo») se comparte entre padres y madres.",
+    "emoji": "🧡",
+    "gancho": "Un día dejará de mirarme así.",
+    "cuerpo": "Hoy me mira como si yo pudiera con todo.",
+    "pregunta": "¿Quién te miraba así cuando eras niño? Cuéntalo abajo.",
+    "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
+    "titulo_tiktok": "Un día dejará de mirarme así",
+    "fecha": "2027-01-13"
   }
 ]

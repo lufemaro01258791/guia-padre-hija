@@ -39,7 +39,7 @@ Reglas de producción: el sonido es siempre original (sin canciones de terceros)
 - **70 % valor e identidad, 30 % venta**, contado por semana y por red (`python3 automatizacion/balanza.py`).
 - Las ventas no van en días seguidos en lo nuevo.
 - Horas que ya usamos: 6:00 y 21:00 línea de comunidad; 12:30 carruseles e imágenes; 14:30 citas Z; 19:00 reels de Calma Mental; noche (20:30 a 21:30) retos T.
-- Referencias Q (nuevo, 29 dic): una pieza al día, 30 dic al 12 ene (Q09 el 31 dic, Q10 el 4 ene y Q14 el 12 ene son «baraja de tarjetas»: carrusel en Facebook e Instagram y reel en TikTok; Q11 a Q13, del 9 al 11 ene, son el lote 2), Facebook e Instagram 17:45 y TikTok 19:45. Retos T programados: **T01** martes 29 dic 21:30 (enseña, Calma Mental), **T02** lunes 4 ene 20:30 (vende, Calma Mental), **T03** sábado 9 ene 20:30 (enseña, crianza: 4 gestos para escuchar a una hija).
+- Referencias Q (nuevo, 29 dic): una pieza al día, 30 dic al 13 ene (Q09 el 31 dic, Q10 el 4 ene y Q14 el 12 ene son «baraja de tarjetas»: carrusel en Facebook e Instagram y reel en TikTok; Q11 a Q13 y Q15, del 9 al 13 ene, son el lote 2), Facebook e Instagram 17:45 y TikTok 19:45. Retos T programados: **T01** martes 29 dic 21:30 (enseña, Calma Mental), **T02** lunes 4 ene 20:30 (vende, Calma Mental), **T03** sábado 9 ene 20:30 (enseña, crianza: 4 gestos para escuchar a una hija).
 - Heredado y que se dejó como estaba por decisión de Luis: los reels de Calma Mental M04, M06, M08 y M10 (19:00, con oferta) caen en 4 días seguidos, y varias piezas de valor llevan bloque de precio. La balanza marca «mucho precio» en las semanas del 4 ene, 11 ene y 8 feb; se corrige con lo nuevo, no tocando lo programado.
 
 ## 6. Reglas de cada red
