@@ -33,21 +33,35 @@ def args():
 
 
 def textos(p):
-    fb_ig = f"{p['emoji']} {p['gancho']}\n\n{p['cuerpo']}\n\n{p['pregunta']}\n\n"
+    desliza = f"Desliza y mira las {len(p['tarjetas'])} 👉\n\n" if p.get('plantilla') == 'baraja' else ''
+    fb_ig = f"{p['emoji']} {p['gancho']}\n\n{desliza}{p['cuerpo']}\n\n{p['pregunta']}\n\n"
     fb = fb_ig + 'Compártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n' + p['hashtags']
     ig = fb_ig + 'Guárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n' + p['hashtags']
     tt = f"{p['gancho']}\n\n{p['cuerpo']}\n\n{p['pregunta']}\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n{p['hashtags']} #reflexion"
     return fb, ig, tt
 
 
-def entrada(p, fecha):
+def laminas(p, media=None):
+    """Nombres de las tarjetas (slide-1..N.jpg) que tiene la pieza, en la carpeta del repositorio o en --media."""
+    n = 0
+    for base in (RAIZ + f'contenido/media/{p["id"]}', os.path.join(media, p['id']) if media else None):
+        if base and os.path.exists(os.path.join(base, 'slide-1.jpg')):
+            while os.path.exists(os.path.join(base, f'slide-{n + 1}.jpg')):
+                n += 1
+            break
+    return [f'slide-{k}.jpg' for k in range(1, n + 1)]
+
+
+def entrada(p, fecha, media=None):
     i = p['id']
     fb, ig, _ = textos(p)
     wa = WA + urllib.parse.quote('Hola, vi una publicación de Esencia de Hoy. Ref: FB-' + i)
     clase = 'Valor' if p.get('balanza') == 'valor' else 'Cita'
-    return dict(id=i, fecha=fecha, hora=HORA_FB, formato='image', tema='R', oferta=False, campana='referencias',
+    es_baraja = p.get('plantilla') == 'baraja'
+    medios = [f'contenido/media/{i}/{f}' for f in laminas(p, media)] if es_baraja else [f'contenido/media/{i}/post.jpg']
+    return dict(id=i, fecha=fecha, hora=HORA_FB, formato='carousel' if es_baraja else 'image', tema='R', oferta=False, campana='referencias',
                 fuente=f"{clase} · referencia · {p['molde']} · {p['tema']}",
-                medios=[f'contenido/media/{i}/post.jpg'], portada=None, whatsapp_estado_medios=[f'contenido/media/{i}/story.jpg'],
+                medios=medios, portada=None, whatsapp_estado_medios=[f'contenido/media/{i}/story.jpg'],
                 fecha_grupos=None, enlace_landing=HUB.format(red='facebook', id=i), enlace_whatsapp=wa,
                 facebook=fb, facebook_comentario=f"👉 Más ideas para el día a día en el enlace del perfil: {HUB.format(red='facebook', id=i)}",
                 instagram=ig, instagram_comentario='💬 El enlace está en la biografía.',
@@ -81,18 +95,19 @@ def main():
                 dia += dt.timedelta(days=1)
             fecha = dia.isoformat(); dia += dt.timedelta(days=1)
         ocupadas.add(fecha)
-        for f in ('post.jpg', 'story.jpg', 'reel.mp4'):
+        req = ['post.jpg', 'story.jpg', 'reel.mp4'] + (['slide-1.jpg'] if p.get('plantilla') == 'baraja' else [])
+        for f in req:
             ok = os.path.exists(RAIZ + f'contenido/media/{p["id"]}/{f}') or (media and os.path.exists(os.path.join(media, p['id'], f)))
             if not ok:
                 sys.exit(f'Falta {f} de {p["id"]} (usa --media con la carpeta que dejó build_referencias.py)')
-        nuevos.append((p, entrada(p, fecha))); nuevos_tt.append(entrada_tiktok(p, fecha))
+        nuevos.append((p, entrada(p, fecha, media))); nuevos_tt.append(entrada_tiktok(p, fecha))
         print(fecha, p['id'], p['plantilla'], '|', p['gancho'][:60])
     if not aplicar or not nuevos:
         return
     for p, e in nuevos:
         os.makedirs(RAIZ + f'contenido/media/{p["id"]}', exist_ok=True)
         if media:
-            for f in ('post.jpg', 'story.jpg', 'cover.jpg', 'reel.mp4'):
+            for f in ['post.jpg', 'story.jpg', 'cover.jpg', 'reel.mp4'] + (laminas(p, media) if p.get('plantilla') == 'baraja' else []):
                 shutil.copy(os.path.join(media, p['id'], f), RAIZ + f'contenido/media/{p["id"]}/{f}')
         p['fecha'] = e['fecha']
     cal += [e for _, e in nuevos]

@@ -1504,34 +1504,42 @@
     "whatsapp_estado": "Calma Mental: guía en PDF con 10 ejercicios y 24 tarjetas. $9.000. Escríbeme CALMA y te cuento."
   },
   {
-    "id": "Q02",
+    "id": "Q09",
     "fecha": "2026-12-31",
     "hora": "17:45",
-    "formato": "image",
+    "formato": "carousel",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · pregunta que divide · crianza",
+    "fuente": "Cita · referencia · baraja de tarjetas: lista de 7 · crianza",
     "medios": [
-      "contenido/media/Q02/post.jpg"
+      "contenido/media/Q09/slide-1.jpg",
+      "contenido/media/Q09/slide-2.jpg",
+      "contenido/media/Q09/slide-3.jpg",
+      "contenido/media/Q09/slide-4.jpg",
+      "contenido/media/Q09/slide-5.jpg",
+      "contenido/media/Q09/slide-6.jpg",
+      "contenido/media/Q09/slide-7.jpg",
+      "contenido/media/Q09/slide-8.jpg",
+      "contenido/media/Q09/slide-9.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q02/story.jpg"
+      "contenido/media/Q09/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q02",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q02",
-    "facebook": "⚠️ ¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme?\n\nNo hay respuesta correcta única. Cuéntanos qué haces tú y por qué.\n\nEscribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crianza #hijas #papas #comunicacionfamiliar",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q02",
-    "instagram": "⚠️ ¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme?\n\nNo hay respuesta correcta única. Cuéntanos qué haces tú y por qué.\n\nEscribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crianza #hijas #papas #comunicacionfamiliar",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q09",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q09",
+    "facebook": "💛 7 cosas que una hija nunca olvida.\n\nDesliza y mira las 7 👉\n\n1. Cuando la escuchaste.\n2. Cuando estuviste ahí.\n3. Cuando cumpliste tu promesa.\n4. Cuando reíste con ella.\n5. Cuando le pediste perdón.\n6. Cuando la abrazaste tras fallar.\n7. Cuando creíste en ella.\n\n¿Cuál nunca olvidaste tú? Escribe el número.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crianza #hijas #papasymamas #familia #paternidad",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q09",
+    "instagram": "💛 7 cosas que una hija nunca olvida.\n\nDesliza y mira las 7 👉\n\n1. Cuando la escuchaste.\n2. Cuando estuviste ahí.\n3. Cuando cumpliste tu promesa.\n4. Cuando reíste con ella.\n5. Cuando le pediste perdón.\n6. Cuando la abrazaste tras fallar.\n7. Cuando creíste en ella.\n\n¿Cuál nunca olvidaste tú? Escribe el número.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crianza #hijas #papasymamas #familia #paternidad",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme? No hay respuesta correcta única. Cuéntanos qué haces tú y por qué.",
-    "molde": "pregunta que divide",
+    "whatsapp_estado": "7 cosas que una hija nunca olvida. 1. Cuando la escuchaste.\n2. Cuando estuviste ahí.\n3. Cuando cumpliste tu promesa.\n4. Cuando reíste con ella.\n5. Cuando le pediste perdón.\n6. Cuando la abrazaste tras fallar.\n7. Cuando creíste en ella.",
+    "molde": "baraja de tarjetas: lista de 7",
     "tema_ref": "crianza",
-    "objetivo": "comentarios",
-    "hipotesis": "Una pregunta con tres respuestas cortas genera más comentarios por cada 100 personas alcanzadas que cualquier frase."
+    "objetivo": "compartidos",
+    "hipotesis": "Una lista de 7 tarjetas (formato de una referencia con unos 99 mil me gusta) gana más compartidas y guardados que una frase suelta: cada quien se ve en una tarjeta y quiere mandarla a su papá o a su mamá."
   },
   {
     "id": "M08",
@@ -1689,34 +1697,34 @@
     "whatsapp_estado": "Lo que tu hija quizá no sabe decirte: «Hoy no quiero hablar. Pero quédate cerca». Escríbeme GUÍA y te cuento."
   },
   {
-    "id": "Q03",
+    "id": "Q02",
     "fecha": "2027-01-01",
     "hora": "17:45",
     "formato": "image",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Valor · referencia · cita editorial con resaltador · limites",
+    "fuente": "Cita · referencia · pregunta que divide · crianza",
     "medios": [
-      "contenido/media/Q03/post.jpg"
+      "contenido/media/Q02/post.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q03/story.jpg"
+      "contenido/media/Q02/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q03",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q03",
-    "facebook": "💛 Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.\n\nUn «no» dicho con calma también es una forma de cuidar.\n\n¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#limites #relaciones #autocuidado #reflexiones",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q03",
-    "instagram": "💛 Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.\n\nUn «no» dicho con calma también es una forma de cuidar.\n\n¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#limites #relaciones #autocuidado #reflexiones",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q02",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q02",
+    "facebook": "⚠️ ¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme?\n\nNo hay respuesta correcta única. Cuéntanos qué haces tú y por qué.\n\nEscribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crianza #hijas #papas #comunicacionfamiliar",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q02",
+    "instagram": "⚠️ ¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme?\n\nNo hay respuesta correcta única. Cuéntanos qué haces tú y por qué.\n\nEscribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crianza #hijas #papas #comunicacionfamiliar",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien. Un «no» dicho con calma también es una forma de cuidar.",
-    "molde": "cita editorial con resaltador",
-    "tema_ref": "limites",
-    "objetivo": "guardados",
-    "hipotesis": "Una cita limpia sobre límites se guarda más (guardados por alcance) que las piezas con escena."
+    "whatsapp_estado": "¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme? No hay respuesta correcta única. Cuéntanos qué haces tú y por qué.",
+    "molde": "pregunta que divide",
+    "tema_ref": "crianza",
+    "objetivo": "comentarios",
+    "hipotesis": "Una pregunta con tres respuestas cortas genera más comentarios por cada 100 personas alcanzadas que cualquier frase."
   },
   {
     "id": "M10",
@@ -1848,34 +1856,34 @@
     "whatsapp_estado": "Pausas de 1 a 2 minutos para hoy: soplar una vela, escuchar tres sonidos, calor de las manos, contar 10 exhalaciones. Escríbeme CALMA y te cuento."
   },
   {
-    "id": "Q04",
+    "id": "Q03",
     "fecha": "2027-01-02",
     "hora": "17:45",
     "formato": "image",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · metáfora oscura con frase blanca · autoestima",
+    "fuente": "Valor · referencia · cita editorial con resaltador · limites",
     "medios": [
-      "contenido/media/Q04/post.jpg"
+      "contenido/media/Q03/post.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q04/story.jpg"
+      "contenido/media/Q03/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q04",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q04",
-    "facebook": "🕊️ A veces la puerta no está cerrada.\n\nLo que te retiene es la costumbre de quedarte donde ya no cabes.\n\n¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crecimientopersonal #autoestima #reflexiones #motivacion",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q04",
-    "instagram": "🕊️ A veces la puerta no está cerrada.\n\nLo que te retiene es la costumbre de quedarte donde ya no cabes.\n\n¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crecimientopersonal #autoestima #reflexiones #motivacion",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q03",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q03",
+    "facebook": "💛 Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.\n\nUn «no» dicho con calma también es una forma de cuidar.\n\n¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#limites #relaciones #autocuidado #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q03",
+    "instagram": "💛 Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.\n\nUn «no» dicho con calma también es una forma de cuidar.\n\n¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#limites #relaciones #autocuidado #reflexiones",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "A veces la puerta no está cerrada. Lo que te retiene es la costumbre de quedarte donde ya no cabes.",
-    "molde": "metáfora oscura con frase blanca",
-    "tema_ref": "autoestima",
-    "objetivo": "seguidores",
-    "hipotesis": "Una metáfora fuerte con frase corta atrae a gente nueva (alcance fuera de los seguidores) más que la frase de crianza."
+    "whatsapp_estado": "Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien. Un «no» dicho con calma también es una forma de cuidar.",
+    "molde": "cita editorial con resaltador",
+    "tema_ref": "limites",
+    "objetivo": "guardados",
+    "hipotesis": "Una cita limpia sobre límites se guarda más (guardados por alcance) que las piezas con escena."
   },
   {
     "id": "V14",
@@ -1984,34 +1992,34 @@
     "whatsapp_estado": "Criar a mi hija siendo padre soltero: guía de 68 páginas y 5 bonos. $9.000. Escríbeme GUÍA y te cuento."
   },
   {
-    "id": "Q05",
+    "id": "Q04",
     "fecha": "2027-01-03",
     "hora": "17:45",
     "formato": "image",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · escena nocturna con frase manuscrita · familia",
+    "fuente": "Cita · referencia · metáfora oscura con frase blanca · autoestima",
     "medios": [
-      "contenido/media/Q05/post.jpg"
+      "contenido/media/Q04/post.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q05/story.jpg"
+      "contenido/media/Q04/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q05",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q05",
-    "facebook": "🏡 Una casa en calma no es la que está en silencio.\n\nEs la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».\n\n¿Qué hace que en tu casa se pueda hablar con confianza?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #hogar #crianza #comunicacion",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q05",
-    "instagram": "🏡 Una casa en calma no es la que está en silencio.\n\nEs la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».\n\n¿Qué hace que en tu casa se pueda hablar con confianza?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #hogar #crianza #comunicacion",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q04",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q04",
+    "facebook": "🕊️ A veces la puerta no está cerrada.\n\nLo que te retiene es la costumbre de quedarte donde ya no cabes.\n\n¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crecimientopersonal #autoestima #reflexiones #motivacion",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q04",
+    "instagram": "🕊️ A veces la puerta no está cerrada.\n\nLo que te retiene es la costumbre de quedarte donde ya no cabes.\n\n¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crecimientopersonal #autoestima #reflexiones #motivacion",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "Una casa en calma no es la que está en silencio. Es la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».",
-    "molde": "escena nocturna con frase manuscrita",
-    "tema_ref": "familia",
-    "objetivo": "compartidos",
-    "hipotesis": "La frase de hogar con letra manuscrita gana compartidos entre mamás y papás de 30 a 45 años."
+    "whatsapp_estado": "A veces la puerta no está cerrada. Lo que te retiene es la costumbre de quedarte donde ya no cabes.",
+    "molde": "metáfora oscura con frase blanca",
+    "tema_ref": "autoestima",
+    "objetivo": "seguidores",
+    "hipotesis": "Una metáfora fuerte con frase corta atrae a gente nueva (alcance fuera de los seguidores) más que la frase de crianza."
   },
   {
     "id": "V08",
@@ -2098,34 +2106,40 @@
     "whatsapp_estado": "Antes de dormir, pregúntate: ¿la escuché sin interrumpir? ¿pedí perdón sin “peros”? ¿jugué 10 minutos a lo que ella eligió? Escríbeme GUÍA y te cuento."
   },
   {
-    "id": "Q06",
+    "id": "Q10",
     "fecha": "2027-01-04",
     "hora": "17:45",
-    "formato": "image",
+    "formato": "carousel",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · frase en tiza sobre piedra · limites",
+    "fuente": "Valor · referencia · baraja de tarjetas: lista de 5 · calma",
     "medios": [
-      "contenido/media/Q06/post.jpg"
+      "contenido/media/Q10/slide-1.jpg",
+      "contenido/media/Q10/slide-2.jpg",
+      "contenido/media/Q10/slide-3.jpg",
+      "contenido/media/Q10/slide-4.jpg",
+      "contenido/media/Q10/slide-5.jpg",
+      "contenido/media/Q10/slide-6.jpg",
+      "contenido/media/Q10/slide-7.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q06/story.jpg"
+      "contenido/media/Q10/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q06",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q06",
-    "facebook": "✍️ Si ya lo dijiste tres veces con calma, no lo repitas más.\n\nEso no es orgullo, es respeto por ti.\n\n¿Cuántas veces repites algo antes de soltarlo?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#limites #respeto #relaciones #crecimientopersonal",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q06",
-    "instagram": "✍️ Si ya lo dijiste tres veces con calma, no lo repitas más.\n\nEso no es orgullo, es respeto por ti.\n\n¿Cuántas veces repites algo antes de soltarlo?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#limites #respeto #relaciones #crecimientopersonal",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q10",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q10",
+    "facebook": "🌿 5 pausas de 1 minuto que sí caben en tu día.\n\nDesliza y mira las 5 👉\n\n1. Respira lento contando hasta 4.\n2. Toma agua despacio.\n3. Suelta los hombros.\n4. Pon una mano en el pecho.\n5. Piensa: por hoy hice lo suficiente.\n\n¿Cuál necesitas hoy? Escribe el número.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#autocuidado #bienestar #pausa #calma #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q10",
+    "instagram": "🌿 5 pausas de 1 minuto que sí caben en tu día.\n\nDesliza y mira las 5 👉\n\n1. Respira lento contando hasta 4.\n2. Toma agua despacio.\n3. Suelta los hombros.\n4. Pon una mano en el pecho.\n5. Piensa: por hoy hice lo suficiente.\n\n¿Cuál necesitas hoy? Escribe el número.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#autocuidado #bienestar #pausa #calma #reflexiones",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "Si ya lo dijiste tres veces con calma, no lo repitas más. Eso no es orgullo, es respeto por ti.",
-    "molde": "frase en tiza sobre piedra",
-    "tema_ref": "limites",
-    "objetivo": "compartidos",
-    "hipotesis": "El tono directo («no lo repitas más») polariza y se comparte más que el tono suave; puede traer comentarios en contra."
+    "whatsapp_estado": "5 pausas de 1 minuto que sí caben en tu día. 1. Respira lento contando hasta 4.\n2. Toma agua despacio.\n3. Suelta los hombros.\n4. Pon una mano en el pecho.\n5. Piensa: por hoy hice lo suficiente.",
+    "molde": "baraja de tarjetas: lista de 5",
+    "tema_ref": "calma",
+    "objetivo": "guardados",
+    "hipotesis": "La misma baraja con un tema de autocuidado (sin hijas) se guarda más que la de crianza: quien la ve la quiere tener a mano. Mismo formato, otro tema: así se separa el efecto del formato del efecto del tema."
   },
   {
     "id": "T02",
@@ -2204,34 +2218,34 @@
     "whatsapp_estado": "Carta para ti, que cargas con todo: hoy hiciste lo que pudiste. Parar un minuto también es avanzar. Escríbeme CALMA y te cuento."
   },
   {
-    "id": "Q07",
+    "id": "Q05",
     "fecha": "2027-01-05",
     "hora": "17:45",
     "formato": "image",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · valor propio en escena oscura · autoestima",
+    "fuente": "Cita · referencia · escena nocturna con frase manuscrita · familia",
     "medios": [
-      "contenido/media/Q07/post.jpg"
+      "contenido/media/Q05/post.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q07/story.jpg"
+      "contenido/media/Q05/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q07",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q07",
-    "facebook": "🌙 Quien sabe lo que vale no necesita ganar todas las discusiones.\n\nA veces la mejor respuesta es no entrar a la pelea.\n\n¿Cuál fue la última discusión que decidiste no ganar?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#autoestima #reflexiones #crecimientopersonal #paz",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q07",
-    "instagram": "🌙 Quien sabe lo que vale no necesita ganar todas las discusiones.\n\nA veces la mejor respuesta es no entrar a la pelea.\n\n¿Cuál fue la última discusión que decidiste no ganar?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#autoestima #reflexiones #crecimientopersonal #paz",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q05",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q05",
+    "facebook": "🏡 Una casa en calma no es la que está en silencio.\n\nEs la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».\n\n¿Qué hace que en tu casa se pueda hablar con confianza?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #hogar #crianza #comunicacion",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q05",
+    "instagram": "🏡 Una casa en calma no es la que está en silencio.\n\nEs la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».\n\n¿Qué hace que en tu casa se pueda hablar con confianza?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #hogar #crianza #comunicacion",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "Quien sabe lo que vale no necesita ganar todas las discusiones. A veces la mejor respuesta es no entrar a la pelea.",
-    "molde": "valor propio en escena oscura",
-    "tema_ref": "autoestima",
-    "objetivo": "seguidores",
-    "hipotesis": "Las frases de valor propio sobre escena oscura funcionan mejor de noche (después de las 8 p. m.)."
+    "whatsapp_estado": "Una casa en calma no es la que está en silencio. Es la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».",
+    "molde": "escena nocturna con frase manuscrita",
+    "tema_ref": "familia",
+    "objetivo": "compartidos",
+    "hipotesis": "La frase de hogar con letra manuscrita gana compartidos entre mamás y papás de 30 a 45 años."
   },
   {
     "id": "Y03",
@@ -2304,34 +2318,34 @@
     "instagram_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=instagram&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H01"
   },
   {
-    "id": "Q08",
+    "id": "Q06",
     "fecha": "2027-01-06",
     "hora": "17:45",
     "formato": "image",
     "tema": "R",
     "oferta": false,
     "campana": "referencias",
-    "fuente": "Cita · referencia · lo que de verdad se recuerda · crianza",
+    "fuente": "Cita · referencia · frase en tiza sobre piedra · limites",
     "medios": [
-      "contenido/media/Q08/post.jpg"
+      "contenido/media/Q06/post.jpg"
     ],
     "portada": null,
     "whatsapp_estado_medios": [
-      "contenido/media/Q08/story.jpg"
+      "contenido/media/Q06/story.jpg"
     ],
     "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q08",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q08",
-    "facebook": "🎒 Nadie recuerda la reunión del martes.\n\nTodos recuerdan quién los esperó a la salida del colegio.\n\n¿Quién te esperaba a ti a la salida?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #crianza #recuerdos #papasymamas",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q08",
-    "instagram": "🎒 Nadie recuerda la reunión del martes.\n\nTodos recuerdan quién los esperó a la salida del colegio.\n\n¿Quién te esperaba a ti a la salida?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #crianza #recuerdos #papasymamas",
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q06",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q06",
+    "facebook": "✍️ Si ya lo dijiste tres veces con calma, no lo repitas más.\n\nEso no es orgullo, es respeto por ti.\n\n¿Cuántas veces repites algo antes de soltarlo?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#limites #respeto #relaciones #crecimientopersonal",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q06",
+    "instagram": "✍️ Si ya lo dijiste tres veces con calma, no lo repitas más.\n\nEso no es orgullo, es respeto por ti.\n\n¿Cuántas veces repites algo antes de soltarlo?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#limites #respeto #relaciones #crecimientopersonal",
     "instagram_comentario": "💬 El enlace está en la biografía.",
     "grupos": null,
-    "whatsapp_estado": "Nadie recuerda la reunión del martes. Todos recuerdan quién los esperó a la salida del colegio.",
-    "molde": "lo que de verdad se recuerda",
-    "tema_ref": "crianza",
+    "whatsapp_estado": "Si ya lo dijiste tres veces con calma, no lo repitas más. Eso no es orgullo, es respeto por ti.",
+    "molde": "frase en tiza sobre piedra",
+    "tema_ref": "limites",
     "objetivo": "compartidos",
-    "hipotesis": "Una imagen concreta (la salida del colegio) emociona más que una frase abstracta; se mide contra Q01."
+    "hipotesis": "El tono directo («no lo repitas más») polariza y se comparte más que el tono suave; puede traer comentarios en contra."
   },
   {
     "id": "N08",
@@ -2404,6 +2418,36 @@
     "instagram_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=instagram&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H02"
   },
   {
+    "id": "Q07",
+    "fecha": "2027-01-07",
+    "hora": "17:45",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · valor propio en escena oscura · autoestima",
+    "medios": [
+      "contenido/media/Q07/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q07/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q07",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q07",
+    "facebook": "🌙 Quien sabe lo que vale no necesita ganar todas las discusiones.\n\nA veces la mejor respuesta es no entrar a la pelea.\n\n¿Cuál fue la última discusión que decidiste no ganar?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#autoestima #reflexiones #crecimientopersonal #paz",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q07",
+    "instagram": "🌙 Quien sabe lo que vale no necesita ganar todas las discusiones.\n\nA veces la mejor respuesta es no entrar a la pelea.\n\n¿Cuál fue la última discusión que decidiste no ganar?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#autoestima #reflexiones #crecimientopersonal #paz",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Quien sabe lo que vale no necesita ganar todas las discusiones. A veces la mejor respuesta es no entrar a la pelea.",
+    "molde": "valor propio en escena oscura",
+    "tema_ref": "autoestima",
+    "objetivo": "seguidores",
+    "hipotesis": "Las frases de valor propio sobre escena oscura funcionan mejor de noche (después de las 8 p. m.)."
+  },
+  {
     "id": "C17",
     "fecha": "2027-01-08",
     "hora": "12:30",
@@ -2452,6 +2496,36 @@
     "facebook_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=facebook&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H03",
     "instagram": "Cuando tu peque señale algo, prueba estas 5 frases en vez de repetir «¿qué es esto?» una y otra vez:\n\n1. «¡Mira! Un carro.»\n2. «¿Esto es una pelota o un carro?»\n3. «Sí, un carro rojo.» (suma una palabra a lo que dijo)\n4. «¡Una manzana!» (cuando la señala)\n5. «Ahora tú señalas y yo nombro.»\n\nTruco: sigue su interés. Nombra lo que él mira o toca, no lo que tú quieres enseñarle.\n\nEs el Juego 4 de «Hablando con Amor», una guía de juegos para conversar con tu peque (2 a 5 años).\n\nEnlace en la biografía 👆 (y en el primer comentario).\n\n¿Cuál es la palabra favorita de tu peque ahora?\n\nMaterial educativo: acompaña el juego en casa. No diagnostica ni reemplaza a un pediatra o fonoaudiólogo.\n\n#juegosencasa #crianza #primerainfancia #hablandoconamor #papasymamas",
     "instagram_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=instagram&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H03"
+  },
+  {
+    "id": "Q08",
+    "fecha": "2027-01-08",
+    "hora": "17:45",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · lo que de verdad se recuerda · crianza",
+    "medios": [
+      "contenido/media/Q08/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q08/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q08",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q08",
+    "facebook": "🎒 Nadie recuerda la reunión del martes.\n\nTodos recuerdan quién los esperó a la salida del colegio.\n\n¿Quién te esperaba a ti a la salida?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #crianza #recuerdos #papasymamas",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q08",
+    "instagram": "🎒 Nadie recuerda la reunión del martes.\n\nTodos recuerdan quién los esperó a la salida del colegio.\n\n¿Quién te esperaba a ti a la salida?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #crianza #recuerdos #papasymamas",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Nadie recuerda la reunión del martes. Todos recuerdan quién los esperó a la salida del colegio.",
+    "molde": "lo que de verdad se recuerda",
+    "tema_ref": "crianza",
+    "objetivo": "compartidos",
+    "hipotesis": "Una imagen concreta (la salida del colegio) emociona más que una frase abstracta; se mide contra Q01."
   },
   {
     "id": "X07",

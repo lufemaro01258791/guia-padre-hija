@@ -54,7 +54,7 @@
     "pregunta": "Escribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.",
     "hashtags": "#crianza #hijas #papas #comunicacionfamiliar",
     "titulo_tiktok": "Cuando tu hija se enoja, cedes o te mantienes firme",
-    "fecha": "2026-12-31"
+    "fecha": "2027-01-01"
   },
   {
     "id": "Q03",
@@ -81,7 +81,7 @@
     "pregunta": "¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.",
     "hashtags": "#limites #relaciones #autocuidado #reflexiones",
     "titulo_tiktok": "Poner un límite no es dejar de querer",
-    "fecha": "2027-01-01"
+    "fecha": "2027-01-02"
   },
   {
     "id": "Q04",
@@ -110,7 +110,7 @@
     "pregunta": "¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.",
     "hashtags": "#crecimientopersonal #autoestima #reflexiones #motivacion",
     "titulo_tiktok": "A veces la puerta no está cerrada",
-    "fecha": "2027-01-02"
+    "fecha": "2027-01-03"
   },
   {
     "id": "Q05",
@@ -137,7 +137,7 @@
     "pregunta": "¿Qué hace que en tu casa se pueda hablar con confianza?",
     "hashtags": "#familia #hogar #crianza #comunicacion",
     "titulo_tiktok": "Una casa en calma no es la que está en silencio",
-    "fecha": "2027-01-03"
+    "fecha": "2027-01-05"
   },
   {
     "id": "Q06",
@@ -165,7 +165,7 @@
     "pregunta": "¿Cuántas veces repites algo antes de soltarlo?",
     "hashtags": "#limites #respeto #relaciones #crecimientopersonal",
     "titulo_tiktok": "Si ya lo dijiste tres veces con calma, no lo repitas más",
-    "fecha": "2027-01-04"
+    "fecha": "2027-01-06"
   },
   {
     "id": "Q07",
@@ -191,7 +191,7 @@
     "pregunta": "¿Cuál fue la última discusión que decidiste no ganar?",
     "hashtags": "#autoestima #reflexiones #crecimientopersonal #paz",
     "titulo_tiktok": "Quien sabe lo que vale no necesita ganar todas las discusiones",
-    "fecha": "2027-01-05"
+    "fecha": "2027-01-07"
   },
   {
     "id": "Q08",
@@ -219,6 +219,106 @@
     "pregunta": "¿Quién te esperaba a ti a la salida?",
     "hashtags": "#familia #crianza #recuerdos #papasymamas",
     "titulo_tiktok": "Nadie recuerda la reunión del martes",
-    "fecha": "2027-01-06"
+    "fecha": "2027-01-08"
+  },
+  {
+    "id": "Q09",
+    "molde": "baraja de tarjetas: lista de 7",
+    "plantilla": "baraja",
+    "titulo": "7 cosas que una hija\nnunca olvida",
+    "tarjetas": [
+      {
+        "texto": "Cuando la\nescuchaste",
+        "dibujo": "escuchar"
+      },
+      {
+        "texto": "Cuando\nestuviste ahí",
+        "dibujo": "ahi"
+      },
+      {
+        "texto": "Cuando cumpliste\ntu promesa",
+        "dibujo": "promesa"
+      },
+      {
+        "texto": "Cuando reíste\ncon ella",
+        "dibujo": "rie"
+      },
+      {
+        "texto": "Cuando le\npediste perdón",
+        "dibujo": "perdon"
+      },
+      {
+        "texto": "Cuando la abrazaste\ntras fallar",
+        "dibujo": "abrazo"
+      },
+      {
+        "texto": "Cuando creíste\nen ella",
+        "dibujo": "creiste"
+      }
+    ],
+    "cierre": "Esencia de Hoy",
+    "pie": "Guárdalo y compártelo",
+    "audio": [
+      "calido",
+      51
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una lista de 7 tarjetas (formato de una referencia con unos 99 mil me gusta) gana más compartidas y guardados que una frase suelta: cada quien se ve en una tarjeta y quiere mandarla a su papá o a su mamá.",
+    "emoji": "💛",
+    "gancho": "7 cosas que una hija nunca olvida.",
+    "cuerpo": "1. Cuando la escuchaste.\n2. Cuando estuviste ahí.\n3. Cuando cumpliste tu promesa.\n4. Cuando reíste con ella.\n5. Cuando le pediste perdón.\n6. Cuando la abrazaste tras fallar.\n7. Cuando creíste en ella.",
+    "pregunta": "¿Cuál nunca olvidaste tú? Escribe el número.",
+    "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
+    "titulo_tiktok": "7 cosas que una hija nunca olvida",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "Q10",
+    "molde": "baraja de tarjetas: lista de 5",
+    "plantilla": "baraja",
+    "titulo": "5 pausas de 1 minuto\nque sí caben\nen tu día",
+    "tarjetas": [
+      {
+        "texto": "Respira lento\ncontando hasta 4",
+        "dibujo": "respira"
+      },
+      {
+        "texto": "Toma agua\ndespacio",
+        "dibujo": "agua"
+      },
+      {
+        "texto": "Suelta\nlos hombros",
+        "dibujo": "hombros"
+      },
+      {
+        "texto": "Pon una mano\nen el pecho",
+        "dibujo": "mano_pecho"
+      },
+      {
+        "texto": "Piensa: por hoy\nhice lo suficiente",
+        "dibujo": "piensa"
+      }
+    ],
+    "cierre": "Esencia de Hoy",
+    "pie": "Guárdalo para cuando lo necesites",
+    "segundos": 2.4,
+    "audio": [
+      "esperanza",
+      63
+    ],
+    "tema": "calma",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "La misma baraja con un tema de autocuidado (sin hijas) se guarda más que la de crianza: quien la ve la quiere tener a mano. Mismo formato, otro tema: así se separa el efecto del formato del efecto del tema.",
+    "emoji": "🌿",
+    "gancho": "5 pausas de 1 minuto que sí caben en tu día.",
+    "cuerpo": "1. Respira lento contando hasta 4.\n2. Toma agua despacio.\n3. Suelta los hombros.\n4. Pon una mano en el pecho.\n5. Piensa: por hoy hice lo suficiente.",
+    "pregunta": "¿Cuál necesitas hoy? Escribe el número.",
+    "hashtags": "#autocuidado #bienestar #pausa #calma #reflexiones",
+    "titulo_tiktok": "5 pausas de 1 minuto que sí caben en tu día",
+    "titulo_dibujo": "titulo_adulto",
+    "fecha": "2027-01-04"
   }
 ]

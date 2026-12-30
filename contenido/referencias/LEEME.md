@@ -22,14 +22,18 @@ El paso a paso para cualquier sesión de Claude está en `contenido/estrategia/R
 |---|---|
 | `id` | `Q01`, `Q02`… (las piezas de referencias llevan Q) |
 | `molde` | El nombre del molde (por ejemplo «pregunta que divide») |
-| `plantilla` | `legado`, `manuscrita`, `cita_fina`, `impacto`, `tiza`, `resaltador`, `calido_grande` o `debate` (ver `build_referencias.py`) |
+| `plantilla` | `legado`, `manuscrita`, `cita_fina`, `impacto`, `tiza`, `resaltador`, `calido_grande`, `debate` o `baraja` (ver `build_referencias.py`; `baraja` vive en `build_baraja.py`) |
 | `escena` | `camino`, `camino_rosa`, `casa_noche`, `arbol_niebla`, `jaula`, `piedra_tiza`, `colina_dos`, `papel` o `foto:img/archivo.jpg` |
 | `lineas` | Cada línea aparece sola en el video. `<em>`, `<b>`, `<mark>` y `<u>` resaltan (según la plantilla). En `debate` es una sola línea y `opciones` trae las respuestas cortas |
+| `titulo`, `tarjetas`, `cierre`, `pie` | Solo `baraja`: título de la primera tarjeta; lista de `{texto, dibujo}` (una tarjeta cada una); texto de la tarjeta final (marca) y su pie. `titulo_dibujo` (opcional) elige el dibujo del título. Dibujos: `escuchar`, `ahi`, `promesa`, `rie`, `perdon`, `abrazo`, `creiste`, `respira`, `agua`, `hombros`, `mano_pecho`, `piensa`. `segundos` es lo que dura cada tarjeta (2,5 por defecto) |
 | `audio` | `[modo, semilla]`: modo `calido`, `nostalgia` o `esperanza`. Música original sintetizada |
 | `tema`, `balanza`, `objetivo` | Para medir: `crianza`, `familia`, `limites`, `autoestima`, `calma`; `identidad` o `valor`; `comentarios`, `compartidos`, `guardados` o `seguidores` |
 | `hipotesis` | Qué creemos que pasará con esta pieza (se contrasta con el informe) |
 | `emoji`, `gancho`, `cuerpo`, `pregunta`, `hashtags`, `titulo_tiktok` | Pie de foto. Facebook e Instagram llevan emoji; TikTok sale sin emojis |
 | `fecha` | La pone `agregar_calendario.py` al agendar |
+
+## La baraja de tarjetas (`baraja`)
+Sale como **carrusel** en Facebook e Instagram (una tarjeta por lámina; se desliza como al pasar cartas) y como **reel** de ~25 s en TikTok. Archivos por pieza: `slide-1..N.jpg`, `post.jpg`, `story.jpg`, `cover.jpg`, `reel.mp4`. Instagram permite 10 láminas como máximo: título + 8 tarjetas + cierre. Para ver solo las láminas sin esperar el video: `SOLO_LAMINAS=1 python3 -I anuncios/estilo-referencias/build_referencias.py <carpeta> Q09`.
 
 ## Reglas de estas piezas
 - Una sola idea, de 10 a 25 palabras, con una palabra resaltada.

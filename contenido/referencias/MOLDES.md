@@ -29,6 +29,31 @@ Lo que tienen en común:
 | R7 | Escena épica oscura y frase sobre el valor propio | Atrae a gente nueva por el impacto | **Q07** «valor propio en escena oscura»: un árbol solo bajo la luna |
 | R8 | Acuarela cálida de abuelo y niño, frase en dos tiempos con la segunda parte en cursiva roja | Legado, se comparte entre familia | **Q01** «legado en una escena»: padre e hijo caminando al atardecer |
 
+## Referencia 9 · 29 dic 2026 · «baraja de tarjetas» (video de ~99 mil me gusta)
+Luis la mandó con su primer comentario: agradece y invita a una comunidad más íntima (suscripción). Se mira el molde, no el video.
+
+**Qué hace el video (25 s):** una mano pasa tarjetas de papel una por una sobre lino beige con una ramita de lavanda y conchas; brillos suaves y música tranquila. Título que promete una lista con giro (~2 s), siete tarjetas con una sola palabra y un muñeco redondo con corazones (2 a 3 s cada una) y una tarjeta final con la firma de quien lo hizo, quieta unos 5 s.
+
+**Molde (lo único que se copia):**
+1. Gancho: «N cosas…» con curiosidad y giro al final.
+2. Una idea corta + un dibujo por tarjeta, mismo ritmo (2,5 s).
+3. Pasar de tarjeta es lo que engancha: da ganas de ver la siguiente.
+4. Cierre con tarjeta de marca quieta y un llamado (guardar, compartir).
+5. Primer comentario: gracias + invitación a seguir el perfil (la comunidad). Para nosotros: invitar a seguir Esencia de Hoy y «escribe el número».
+
+**Por qué creemos que funciona:** lista corta que se termina de ver (retención), dibujo simple que se entiende sin sonido, se guarda para releer y se manda «a quien…». Es una lista de la que cada quien elige su número, y eso da comentarios.
+
+**Lo que NO se copia:** las palabras de las tarjetas, el título, el giro de la lista, la firma ni la cuenta. Las dos piezas propias son temas nuestros.
+
+| Ref. | Pieza propia | Prueba |
+|---|---|---|
+| R9 | **Q09** «7 cosas que una hija nunca olvida» (crianza, identidad) | Carrusel de 9 tarjetas en Facebook e Instagram y reel de 25 s en TikTok |
+| R9 | **Q10** «5 pausas de 1 minuto que sí caben en tu día» (calma, valor) | Mismo formato con otro tema y otro personaje: así se separa lo que hace el formato de lo que hace el tema |
+
+**Dibujos y sonido:** hechos con código (`build_baraja.py`): muñecos de palito, corazones y brillos propios; música original sintetizada más un sonido de papel al pasar cada tarjeta. No se usa nada de terceros. Honestidad: la mano que pasa las tarjetas es simulada (la tarjeta se desliza y se desvanece); no hay una mano real.
+
+**Banco de ideas para este molde:** «7 frases que una hija necesita oír», «7 gestos que valen más que un regalo», «7 hábitos de una familia unida», «5 cosas que no le debes explicar a nadie», «5 señales de que ya estás haciéndolo bien».
+
 ## Ángulos para los próximos lotes (banco de ideas)
 Se usan por turnos y según lo que midan los informes; los ángulos nuevos van aquí.
 - **Familia y crianza:** disculpas sin «peros», sobremesa, domingos, abuelos, hermanos que se pelean, lo que se hereda sin querer, cuándo decir «te creo».

@@ -173,6 +173,12 @@ def main():
             continue
         carpeta = os.path.join(salida, p['id'])
         os.makedirs(carpeta, exist_ok=True)
+        if p['plantilla'] == 'baraja':
+            import build_baraja
+            with tempfile.TemporaryDirectory() as trabajo:
+                dur = build_baraja.render(p, carpeta, trabajo, audio_citas)
+            print('ok', p['id'], f'{dur:.1f} s', 'baraja', flush=True)
+            continue
         with tempfile.TemporaryDirectory() as trabajo:
             base, capas = render(p, trabajo)
             dur = capas[-1][1] + 3.4
