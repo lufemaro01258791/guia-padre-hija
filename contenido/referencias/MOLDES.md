@@ -122,4 +122,4 @@ Luis mandó una ilustración (frase deseando lluvia el 31 para que se moje la p�
 
 | Pieza | Molde | Qué cambia |
 |---|---|---|
-| **Q32** | Frase en la voz del perrito sobre una ventana con luces de pólvora, dos cachorros dorados inventados (uno con lágrima y ojos grandes, otro tapándose las orejas) | Frase y escena propias; en la leyenda, 3 consejos sencillos para la noche del 31 (cuarto tranquilo, cobija y música suave, placa por si se escapa) y pregunta para comentar. FB/IG 31 dic 09:30, TikTok 31 dic 11:15. Objetivo: compartidos. |
+| **Q32** | Frase en la voz del perrito sobre una ventana con luces de pólvora. Imagen final: ilustración de un cachorro dorado con lágrima, cobija y osito, hecha por Luis en Gemini con mi frase (montada con `desde_imagen.py`) | Frase propia; en la leyenda, 3 consejos sencillos para la noche del 31 (cuarto tranquilo, cobija y música suave, placa por si se escapa) y pregunta para comentar. FB/IG 31 dic 09:30, TikTok 31 dic 11:15. Objetivo: compartidos. |

@@ -50,3 +50,7 @@ Sale como **carrusel** en Facebook e Instagram (una tarjeta por lámina; se desl
 ## Campos opcionales de una pieza (lote 3)
 - `hora` (FB/IG, por defecto 17:45) y `hora_tt` (TikTok, por defecto 19:45): para poner una pieza en una hora libre sin tapar otras.
 - Las escenas nuevas están en `anuncios/estilo-referencias/escenas_lote3.py` y `escenas_lote3b.py` (se registran en `build_referencias.py`); las plantillas de texto, en `PLANTILLAS` del mismo archivo.
+
+
+### Pieza armada con una imagen que ya trae las letras (Gemini u otra)
+Si Luis manda una imagen 4:5 con el texto incluido, no se redibuja: `python3 -I anuncios/estilo-referencias/desde_imagen.py <imagen> <carpeta_nueva> <ID> --cajas "y0-y1@x0-x1,..." --audio nostalgia:61` deja `post.jpg`, `story.jpg`, `cover.jpg` y `reel.mp4` (las líneas aparecen una a una sobre la imagen sin texto). Las cajas van en coordenadas de la imagen a 1080x1350, una por aparición y la firma al final. Luego se copian a `contenido/media/<ID>/`.
