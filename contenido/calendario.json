@@ -2168,6 +2168,36 @@
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
   },
   {
+    "id": "Q27",
+    "fecha": "2027-01-04",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · paisaje de finca con pregunta de vida (campo o ciudad) para provocar comentarios · estilo-de-vida",
+    "medios": [
+      "contenido/media/Q27/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q27/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q27",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q27",
+    "facebook": "🏡 ¿Cambiarías el ruido de la ciudad por esto? Café de olla, cero trancones y un perro dormido al sol.\n\nImagina despertar con el sonido de la cascada y el olor a leña.\n\nSé sincero: ¿te irías al campo o te quedas en la ciudad? Responde abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#campo #finca #colombia #vidatranquila #cafe",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q27",
+    "instagram": "🏡 ¿Cambiarías el ruido de la ciudad por esto? Café de olla, cero trancones y un perro dormido al sol.\n\nImagina despertar con el sonido de la cascada y el olor a leña.\n\nSé sincero: ¿te irías al campo o te quedas en la ciudad? Responde abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#campo #finca #colombia #vidatranquila #cafe",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "¿Cambiarías el ruido de la ciudad por esto? Café de olla, cero trancones y un perro dormido al sol. Imagina despertar con el sonido de la cascada y el olor a leña.",
+    "molde": "paisaje de finca con pregunta de vida (campo o ciudad) para provocar comentarios",
+    "tema_ref": "estilo-de-vida",
+    "objetivo": "comentarios",
+    "hipotesis": "Una pregunta de decisión (campo o ciudad) sobre una finca ilustrada divide opiniones y trae comentarios más largos que una frase cerrada."
+  },
+  {
     "id": "C19",
     "fecha": "2027-01-04",
     "hora": "12:30",
@@ -2286,6 +2316,36 @@
     "instagram_comentario": "💬 WhatsApp 311 708 2179. El enlace para comprar está en la biografía.",
     "grupos": null,
     "whatsapp_estado": "Calma Mental: guía de 25 páginas con 10 ejercicios, plan de 21 días y 5 bonos. $9.000. Escríbeme CALMA y te cuento."
+  },
+  {
+    "id": "Q28",
+    "fecha": "2027-01-05",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · objetos de la infancia al caer la tarde con título grande y pregunta · nostalgia",
+    "medios": [
+      "contenido/media/Q28/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q28/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q28",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q28",
+    "facebook": "🪁 Tu infancia cabía en esta imagen. ¿Cuál era tu favorito?\n\nEl balón, la cometa, el trompo, las canicas y la cuerda: nos bastaba con eso hasta que oscurecía.\n\n¿Cuál de estos era tu favorito? Escríbelo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#infancia #nostalgia #recuerdos #juegos #colombia",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q28",
+    "instagram": "🪁 Tu infancia cabía en esta imagen. ¿Cuál era tu favorito?\n\nEl balón, la cometa, el trompo, las canicas y la cuerda: nos bastaba con eso hasta que oscurecía.\n\n¿Cuál de estos era tu favorito? Escríbelo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#infancia #nostalgia #recuerdos #juegos #colombia",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Tu infancia cabía en esta imagen. ¿Cuál era tu favorito? El balón, la cometa, el trompo, las canicas y la cuerda: nos bastaba con eso hasta que oscurecía.",
+    "molde": "objetos de la infancia al caer la tarde con título grande y pregunta",
+    "tema_ref": "nostalgia",
+    "objetivo": "comentarios",
+    "hipotesis": "Una imagen de objetos de infancia con una pregunta directa (\"¿cuál era tu favorito?\") trae muchos comentarios cortos y recuerdos."
   },
   {
     "id": "X06",
@@ -2496,6 +2556,36 @@
     "tema_ref": "limites",
     "objetivo": "compartidos",
     "hipotesis": "El tono directo («no lo repitas más») polariza y se comparte más que el tono suave; puede traer comentarios en contra."
+  },
+  {
+    "id": "Q26",
+    "fecha": "2027-01-07",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · atardecer en la playa con silueta en una silla y texto blanco en negrita · descanso",
+    "medios": [
+      "contenido/media/Q26/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q26/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q26",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q26",
+    "facebook": "🌅 Mi plan favorito: una silla, el mar y ningún mensaje por responder.\n\nDesconectarse un rato también es una forma de cuidarte.\n\n¿Cuál es tu plan favorito para desconectarte? Cuéntalo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#descanso #playa #bienestar #desconectar #atardecer",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q26",
+    "instagram": "🌅 Mi plan favorito: una silla, el mar y ningún mensaje por responder.\n\nDesconectarse un rato también es una forma de cuidarte.\n\n¿Cuál es tu plan favorito para desconectarte? Cuéntalo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#descanso #playa #bienestar #desconectar #atardecer",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Mi plan favorito: una silla, el mar y ningún mensaje por responder. Desconectarse un rato también es una forma de cuidarte.",
+    "molde": "atardecer en la playa con silueta en una silla y texto blanco en negrita",
+    "tema_ref": "descanso",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase de desconexión con texto blanco en negrita sobre un atardecer se comparte (la gente la manda a quien necesita descansar)."
   },
   {
     "id": "N08",
@@ -2837,6 +2927,36 @@
     "campana": "reto"
   },
   {
+    "id": "Q22",
+    "fecha": "2027-01-10",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · objetos de antes dibujados a lápiz alrededor de una frase (teléfono, reloj, libro, carta, flores) · relaciones",
+    "medios": [
+      "contenido/media/Q22/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q22/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q22",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q22",
+    "facebook": "☎️ Una llamada hoy cuesta dos minutos. La que no hiciste cuesta años.\n\nLlama hoy a quien extrañas. No esperes la ocasión perfecta.\n\n¿A quién vas a llamar hoy? Cuéntalo abajo para comprometerte.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #amistad #reflexiones #relaciones #gratitud",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q22",
+    "instagram": "☎️ Una llamada hoy cuesta dos minutos. La que no hiciste cuesta años.\n\nLlama hoy a quien extrañas. No esperes la ocasión perfecta.\n\n¿A quién vas a llamar hoy? Cuéntalo abajo para comprometerte.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #amistad #reflexiones #relaciones #gratitud",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Una llamada hoy cuesta dos minutos. La que no hiciste cuesta años. Llama hoy a quien extrañas. No esperes la ocasión perfecta.",
+    "molde": "objetos de antes dibujados a lápiz alrededor de una frase (teléfono, reloj, libro, carta, flores)",
+    "tema_ref": "relaciones",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase corta rodeada de objetos de antes dibujados a lápiz (con flores de color como único acento) se guarda más porque invita a hacer algo hoy: llamar."
+  },
+  {
     "id": "I18",
     "fecha": "2027-01-10",
     "hora": "12:30",
@@ -3015,6 +3135,36 @@
     "hipotesis": "Una frase corta en letra manuscrita sobre una foto cálida, con el final en amarillo (formato de una referencia de primer plano emotivo), mueve más reacciones que el mismo texto en letra de imprenta."
   },
   {
+    "id": "Q24",
+    "fecha": "2027-01-12",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · jardín en acuarela con mascota inventada (tortuga) y frases en cajas redondeadas · autoestima",
+    "medios": [
+      "contenido/media/Q24/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q24/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q24",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q24",
+    "facebook": "🌱 Tu jardín no está atrasado. Hay flores que abren en otra estación. Riega lo tuyo y no compares.\n\nCompararte con el jardín del vecino solo te hace olvidar regar el tuyo.\n\n¿En qué estación sientes que está tu jardín hoy? Cuéntalo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#autoestima #crecimientopersonal #reflexiones #bienestar #tortuga",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q24",
+    "instagram": "🌱 Tu jardín no está atrasado. Hay flores que abren en otra estación. Riega lo tuyo y no compares.\n\nCompararte con el jardín del vecino solo te hace olvidar regar el tuyo.\n\n¿En qué estación sientes que está tu jardín hoy? Cuéntalo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#autoestima #crecimientopersonal #reflexiones #bienestar #tortuga",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Tu jardín no está atrasado. Hay flores que abren en otra estación. Riega lo tuyo y no compares. Compararte con el jardín del vecino solo te hace olvidar regar el tuyo.",
+    "molde": "jardín en acuarela con mascota inventada (tortuga) y frases en cajas redondeadas",
+    "tema_ref": "autoestima",
+    "objetivo": "compartidos",
+    "hipotesis": "Una mascota inventada (tortuga con sombrero y regadera) con la frase en cajas redondeadas atrae a quien se compara con otros y lo comparte, y crea un personaje que se puede repetir en otras piezas."
+  },
+  {
     "id": "I14",
     "fecha": "2027-01-12",
     "hora": "12:30",
@@ -3093,6 +3243,36 @@
     "tema_ref": "crianza",
     "objetivo": "guardados",
     "hipotesis": "Una baraja de 5 frases que se pueden decir tal cual (utilidad inmediata) gana más guardados que una lista de ideas; repetimos el formato que más reacciones tuvo en la referencia de la baraja."
+  },
+  {
+    "id": "Q25",
+    "fecha": "2027-01-13",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · dibujo a tinta con un solo color rojo (potrero de fútbol del barrio) · nostalgia",
+    "medios": [
+      "contenido/media/Q25/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q25/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q25",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q25",
+    "facebook": "⚽ Mi primer estadio fue un potrero: dos piedras por arco y todo el barrio esperando turno.\n\nNo había césped ni tribunas, pero se jugaba con todas las ganas.\n\n¿Cómo se llamaba el potrero de tu barrio? Cuéntalo abajo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#futbol #infancia #barrio #nostalgia #potrero",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q25",
+    "instagram": "⚽ Mi primer estadio fue un potrero: dos piedras por arco y todo el barrio esperando turno.\n\nNo había césped ni tribunas, pero se jugaba con todas las ganas.\n\n¿Cómo se llamaba el potrero de tu barrio? Cuéntalo abajo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#futbol #infancia #barrio #nostalgia #potrero",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Mi primer estadio fue un potrero: dos piedras por arco y todo el barrio esperando turno. No había césped ni tribunas, pero se jugaba con todas las ganas.",
+    "molde": "dibujo a tinta con un solo color rojo (potrero de fútbol del barrio)",
+    "tema_ref": "nostalgia",
+    "objetivo": "comentarios",
+    "hipotesis": "Un recuerdo compartido del barrio (el potrero) dibujado a tinta con un solo acento rojo trae comentarios porque cada persona cuenta cómo se llamaba el suyo."
   },
   {
     "id": "X08",
@@ -3212,6 +3392,36 @@
     "instagram_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=instagram&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H09"
   },
   {
+    "id": "Q31",
+    "fecha": "2027-01-14",
+    "hora": "17:45",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · pergamino con ilustración (columpio) y palabras clave resaltadas en dos bloques · motivacion",
+    "medios": [
+      "contenido/media/Q31/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q31/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q31",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q31",
+    "facebook": "🌿 Un columpio solo sube alto si antes lo echas hacia atrás. Si hoy sientes que retrocedes, quizá solo estés tomando impulso.\n\nLos días lentos también son parte del movimiento.\n\n¿En qué parte del columpio estás hoy? Guarda esta frase para los días en que sientas que retrocedes.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#motivacion #superacion #resiliencia #reflexiones #crecimiento",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q31",
+    "instagram": "🌿 Un columpio solo sube alto si antes lo echas hacia atrás. Si hoy sientes que retrocedes, quizá solo estés tomando impulso.\n\nLos días lentos también son parte del movimiento.\n\n¿En qué parte del columpio estás hoy? Guarda esta frase para los días en que sientas que retrocedes.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#motivacion #superacion #resiliencia #reflexiones #crecimiento",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Un columpio solo sube alto si antes lo echas hacia atrás. Si hoy sientes que retrocedes, quizá solo estés tomando impulso. Los días lentos también son parte del movimiento.",
+    "molde": "pergamino con ilustración (columpio) y palabras clave resaltadas en dos bloques",
+    "tema_ref": "motivacion",
+    "objetivo": "guardados",
+    "hipotesis": "Una imagen que da la vuelta a \"retroceder\" (el columpio) con dos bloques de texto y resaltador se guarda para los días malos, más que una frase motivacional sin imagen."
+  },
+  {
     "id": "N10",
     "fecha": "2027-01-15",
     "hora": "12:30",
@@ -3254,6 +3464,36 @@
     "facebook_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=facebook&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H10",
     "instagram": "Hablando con Amor: esto es lo que incluye.\n\n• Guía de 40 páginas con 10 juegos paso a paso, con frases para decir y qué hacer si hoy no responde.\n• Bono 1: plan de 30 días y registro.\n• Bono 2: 62 tarjetas para jugar.\n• Bono 3: frases para cada momento del día.\n• Bono 4: cuentos y preguntas.\n• Bono 5: carpeta para la consulta.\n\nPara niños de 2 a 5 años. $19.900 COP, pago único, descarga al instante y garantía de 7 días.\n\nEnlace en la biografía 👆 (y en el primer comentario).\n\n¿Qué momento del día te gustaría llenar de más conversación?\n\nMaterial educativo: acompaña el juego en casa. No diagnostica ni reemplaza a un pediatra o fonoaudiólogo.\n\n#crianza #primerainfancia #juegosencasa #hablandoconamor #papasymamas",
     "instagram_comentario": "Guía «Hablando con Amor»: 10 juegos para conversar con tu peque (2 a 5 años), 5 bonos para imprimir y descarga al instante. $19.900 COP, pago único, garantía de 7 días: https://lufemaro01258791.github.io/guia-padre-hija/hablando/?utm_source=instagram&utm_medium=organic&utm_campaign=hablando_con_amor&utm_content=H10"
+  },
+  {
+    "id": "Q29",
+    "fecha": "2027-01-15",
+    "hora": "17:45",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · dos personajes inventados jubilados conversando al atardecer (diálogo nostálgico) · nostalgia",
+    "medios": [
+      "contenido/media/Q29/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q29/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q29",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q29",
+    "facebook": "🌇 —¿Te acuerdas cuando todo se arreglaba con un abrazo? —Y con una merienda a las cuatro. —Éramos felices.\n\nDos viejos amigos, un atardecer y la certeza de que lo simple era lo mejor.\n\n¿Con quién te sentarías a recordar? Etiquétalo.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#nostalgia #amistad #recuerdos #infancia #reflexiones",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q29",
+    "instagram": "🌇 —¿Te acuerdas cuando todo se arreglaba con un abrazo? —Y con una merienda a las cuatro. —Éramos felices.\n\nDos viejos amigos, un atardecer y la certeza de que lo simple era lo mejor.\n\n¿Con quién te sentarías a recordar? Etiquétalo.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#nostalgia #amistad #recuerdos #infancia #reflexiones",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "—¿Te acuerdas cuando todo se arreglaba con un abrazo? —Y con una merienda a las cuatro. —Éramos felices. Dos viejos amigos, un atardecer y la certeza de que lo simple era lo mejor.",
+    "molde": "dos personajes inventados jubilados conversando al atardecer (diálogo nostálgico)",
+    "tema_ref": "nostalgia",
+    "objetivo": "compartidos",
+    "hipotesis": "Un diálogo corto de nostalgia entre dos personajes inventados (monstruo redondo y robot) se comparte con amigos de la infancia, sin usar personajes de otras marcas."
   },
   {
     "id": "I22",

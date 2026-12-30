@@ -45,3 +45,8 @@ Sale como **carrusel** en Facebook e Instagram (una tarjeta por lámina; se desl
 - Sin bloque de precio. El enlace va en el primer comentario (Facebook), la bio (Instagram) y el perfil (TikTok), hacia la tienda con `utm_content` = ID de la pieza.
 - Frases propias, firmadas «Esencia de Hoy». Sin promesas médicas, sin culpa, sin «padre soltero».
 - Una pieza al día en cada red: Facebook e Instagram 17:45, TikTok 19:45.
+
+
+## Campos opcionales de una pieza (lote 3)
+- `hora` (FB/IG, por defecto 17:45) y `hora_tt` (TikTok, por defecto 19:45): para poner una pieza en una hora libre sin tapar otras.
+- Las escenas nuevas están en `anuncios/estilo-referencias/escenas_lote3.py` y `escenas_lote3b.py` (se registran en `build_referencias.py`); las plantillas de texto, en `PLANTILLAS` del mismo archivo.

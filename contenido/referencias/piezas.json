@@ -713,5 +713,239 @@
     "fecha": "2027-01-08",
     "hora": "09:30",
     "hora_tt": "21:15"
+  },
+  {
+    "id": "Q22",
+    "molde": "objetos de antes dibujados a lápiz alrededor de una frase (teléfono, reloj, libro, carta, flores)",
+    "plantilla": "boceto",
+    "escena": "objetos_boceto",
+    "lineas": [
+      "Una llamada hoy",
+      "cuesta dos minutos.",
+      "La que no hiciste",
+      "cuesta <em>años.</em>"
+    ],
+    "audio": [
+      "nostalgia",
+      71
+    ],
+    "tema": "relaciones",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una frase corta rodeada de objetos de antes dibujados a lápiz (con flores de color como único acento) se guarda más porque invita a hacer algo hoy: llamar.",
+    "emoji": "☎️",
+    "gancho": "Una llamada hoy cuesta dos minutos. La que no hiciste cuesta años.",
+    "cuerpo": "Llama hoy a quien extrañas. No esperes la ocasión perfecta.",
+    "pregunta": "¿A quién vas a llamar hoy? Cuéntalo abajo para comprometerte.",
+    "hashtags": "#familia #amistad #reflexiones #relaciones #gratitud",
+    "titulo_tiktok": "Una llamada cuesta dos minutos",
+    "fecha": "2027-01-10",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q24",
+    "molde": "jardín en acuarela con mascota inventada (tortuga) y frases en cajas redondeadas",
+    "plantilla": "cajas",
+    "escena": "jardin_tortuga",
+    "lineas": [
+      "Tu jardín no está atrasado.",
+      "Hay flores que abren",
+      "en otra estación.",
+      "Riega lo tuyo y no compares."
+    ],
+    "audio": [
+      "esperanza",
+      72
+    ],
+    "tema": "autoestima",
+    "balanza": "valor",
+    "objetivo": "compartidos",
+    "hipotesis": "Una mascota inventada (tortuga con sombrero y regadera) con la frase en cajas redondeadas atrae a quien se compara con otros y lo comparte, y crea un personaje que se puede repetir en otras piezas.",
+    "emoji": "🌱",
+    "gancho": "Tu jardín no está atrasado. Hay flores que abren en otra estación. Riega lo tuyo y no compares.",
+    "cuerpo": "Compararte con el jardín del vecino solo te hace olvidar regar el tuyo.",
+    "pregunta": "¿En qué estación sientes que está tu jardín hoy? Cuéntalo abajo.",
+    "hashtags": "#autoestima #crecimientopersonal #reflexiones #bienestar #tortuga",
+    "titulo_tiktok": "Tu jardín no está atrasado",
+    "fecha": "2027-01-12",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q25",
+    "molde": "dibujo a tinta con un solo color rojo (potrero de fútbol del barrio)",
+    "plantilla": "tinta_roja",
+    "escena": "futbol_tinta",
+    "lineas": [
+      "Mi primer estadio",
+      "fue un potrero:",
+      "dos piedras por arco",
+      "y <b>todo el barrio</b>",
+      "esperando turno."
+    ],
+    "audio": [
+      "nostalgia",
+      73
+    ],
+    "tema": "nostalgia",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Un recuerdo compartido del barrio (el potrero) dibujado a tinta con un solo acento rojo trae comentarios porque cada persona cuenta cómo se llamaba el suyo.",
+    "emoji": "⚽",
+    "gancho": "Mi primer estadio fue un potrero: dos piedras por arco y todo el barrio esperando turno.",
+    "cuerpo": "No había césped ni tribunas, pero se jugaba con todas las ganas.",
+    "pregunta": "¿Cómo se llamaba el potrero de tu barrio? Cuéntalo abajo.",
+    "hashtags": "#futbol #infancia #barrio #nostalgia #potrero",
+    "titulo_tiktok": "Mi primer estadio fue un potrero",
+    "fecha": "2027-01-13",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q26",
+    "molde": "atardecer en la playa con silueta en una silla y texto blanco en negrita",
+    "plantilla": "blanco_negrita",
+    "escena": "playa_silla",
+    "lineas": [
+      "Mi plan favorito:",
+      "una silla, el mar",
+      "y ningún mensaje",
+      "por responder."
+    ],
+    "audio": [
+      "calido",
+      74
+    ],
+    "tema": "descanso",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase de desconexión con texto blanco en negrita sobre un atardecer se comparte (la gente la manda a quien necesita descansar).",
+    "emoji": "🌅",
+    "gancho": "Mi plan favorito: una silla, el mar y ningún mensaje por responder.",
+    "cuerpo": "Desconectarse un rato también es una forma de cuidarte.",
+    "pregunta": "¿Cuál es tu plan favorito para desconectarte? Cuéntalo abajo.",
+    "hashtags": "#descanso #playa #bienestar #desconectar #atardecer",
+    "titulo_tiktok": "Una silla, el mar y ningún mensaje",
+    "fecha": "2027-01-07",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q27",
+    "molde": "paisaje de finca con pregunta de vida (campo o ciudad) para provocar comentarios",
+    "plantilla": "blanco_negrita",
+    "escena": "finca",
+    "lineas": [
+      "¿Cambiarías el ruido",
+      "de la ciudad por esto?",
+      "<span style=\"font-size:42px;font-weight:700\">café de olla, cero trancones</span>"
+    ],
+    "audio": [
+      "calido",
+      75
+    ],
+    "tema": "estilo-de-vida",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Una pregunta de decisión (campo o ciudad) sobre una finca ilustrada divide opiniones y trae comentarios más largos que una frase cerrada.",
+    "emoji": "🏡",
+    "gancho": "¿Cambiarías el ruido de la ciudad por esto? Café de olla, cero trancones y un perro dormido al sol.",
+    "cuerpo": "Imagina despertar con el sonido de la cascada y el olor a leña.",
+    "pregunta": "Sé sincero: ¿te irías al campo o te quedas en la ciudad? Responde abajo.",
+    "hashtags": "#campo #finca #colombia #vidatranquila #cafe",
+    "titulo_tiktok": "¿Cambiarías la ciudad por esto?",
+    "fecha": "2027-01-04",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q28",
+    "molde": "objetos de la infancia al caer la tarde con título grande y pregunta",
+    "plantilla": "titulo_dorado",
+    "escena": "juguetes_infancia",
+    "lineas": [
+      "Tu infancia",
+      "cabía en esta imagen.",
+      "¿Cuál era tu favorito?"
+    ],
+    "audio": [
+      "nostalgia",
+      76
+    ],
+    "tema": "nostalgia",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Una imagen de objetos de infancia con una pregunta directa (\"¿cuál era tu favorito?\") trae muchos comentarios cortos y recuerdos.",
+    "emoji": "🪁",
+    "gancho": "Tu infancia cabía en esta imagen. ¿Cuál era tu favorito?",
+    "cuerpo": "El balón, la cometa, el trompo, las canicas y la cuerda: nos bastaba con eso hasta que oscurecía.",
+    "pregunta": "¿Cuál de estos era tu favorito? Escríbelo abajo.",
+    "hashtags": "#infancia #nostalgia #recuerdos #juegos #colombia",
+    "titulo_tiktok": "Tu infancia cabía en esta imagen",
+    "fecha": "2027-01-05",
+    "hora": "09:30",
+    "hora_tt": "21:15"
+  },
+  {
+    "id": "Q29",
+    "molde": "dos personajes inventados jubilados conversando al atardecer (diálogo nostálgico)",
+    "plantilla": "cielo_cursiva",
+    "escena": "personajes_terraza",
+    "lineas": [
+      "—¿Te acuerdas cuando todo",
+      "se arreglaba con un abrazo?",
+      "—Y con una merienda",
+      "a las cuatro.",
+      "—<em>Éramos felices.</em>"
+    ],
+    "audio": [
+      "nostalgia",
+      77
+    ],
+    "tema": "nostalgia",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Un diálogo corto de nostalgia entre dos personajes inventados (monstruo redondo y robot) se comparte con amigos de la infancia, sin usar personajes de otras marcas.",
+    "emoji": "🌇",
+    "gancho": "—¿Te acuerdas cuando todo se arreglaba con un abrazo? —Y con una merienda a las cuatro. —Éramos felices.",
+    "cuerpo": "Dos viejos amigos, un atardecer y la certeza de que lo simple era lo mejor.",
+    "pregunta": "¿Con quién te sentarías a recordar? Etiquétalo.",
+    "hashtags": "#nostalgia #amistad #recuerdos #infancia #reflexiones",
+    "titulo_tiktok": "¿Te acuerdas cuando todo se arreglaba con un abrazo?",
+    "fecha": "2027-01-15",
+    "hora": "17:45",
+    "hora_tt": "19:45"
+  },
+  {
+    "id": "Q31",
+    "molde": "pergamino con ilustración (columpio) y palabras clave resaltadas en dos bloques",
+    "plantilla": "pergamino",
+    "escena": "columpio_pergamino",
+    "lineas": [
+      "Un columpio solo sube alto",
+      "si antes lo echas",
+      "<mark>hacia atrás.</mark>",
+      "Si hoy sientes que retrocedes,",
+      "quizá solo estés",
+      "<mark>tomando impulso.</mark>"
+    ],
+    "audio": [
+      "esperanza",
+      78
+    ],
+    "tema": "motivacion",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una imagen que da la vuelta a \"retroceder\" (el columpio) con dos bloques de texto y resaltador se guarda para los días malos, más que una frase motivacional sin imagen.",
+    "emoji": "🌿",
+    "gancho": "Un columpio solo sube alto si antes lo echas hacia atrás. Si hoy sientes que retrocedes, quizá solo estés tomando impulso.",
+    "cuerpo": "Los días lentos también son parte del movimiento.",
+    "pregunta": "¿En qué parte del columpio estás hoy? Guarda esta frase para los días en que sientas que retrocedes.",
+    "hashtags": "#motivacion #superacion #resiliencia #reflexiones #crecimiento",
+    "titulo_tiktok": "Quizá solo estés tomando impulso",
+    "fecha": "2027-01-14",
+    "hora": "17:45",
+    "hora_tt": "19:45"
   }
 ]

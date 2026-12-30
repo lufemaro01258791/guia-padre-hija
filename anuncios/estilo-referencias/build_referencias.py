@@ -23,8 +23,10 @@ sys.path.insert(0, os.path.join(RAIZ, 'anuncios', 'citas-sonido'))
 import escenas                      # noqa: E402
 import escenas_lote2                # noqa: E402
 import escenas_lote3                # noqa: E402
+import escenas_lote3b               # noqa: E402
 escenas.ESCENAS.update(escenas_lote2.ESCENAS_NUEVAS)
 escenas.ESCENAS.update(escenas_lote3.ESCENAS_NUEVAS)
+escenas.ESCENAS.update(escenas_lote3b.ESCENAS_NUEVAS3B)
 import audio_citas                  # noqa: E402
 import build_citas as BC            # noqa: E402  (reutiliza la composición de video con capas)
 
@@ -150,6 +152,42 @@ PLANTILLAS = {
 .ln{font-family:Poppins,sans-serif;font-weight:300;font-size:62px;line-height:1.28;color:#2f2828}
 .comilla{display:block;font-family:Playfair,serif;font-weight:700;font-size:210px;line-height:.8;height:120px;color:#c9825f}
 .firma{top:1560px;font-family:Poppins,sans-serif;font-weight:300;font-size:26px;letter-spacing:6px;color:#8b8480}""",
+    'boceto': """
+.bloque{left:200px;right:200px;top:0;height:1920px;justify-content:center;align-items:center;text-align:center;gap:0;padding-top:30px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:64px;line-height:1.3;color:#2d2a26}
+.ln em{font-style:italic;font-weight:700;color:#8a4a2a}
+.firma{top:1190px;font-family:Poppins,sans-serif;font-weight:300;font-size:26px;letter-spacing:6px;color:#8a8378}""",
+    'cajas': """
+.bloque{left:70px;right:70px;top:360px;align-items:flex-start;text-align:left;gap:16px}
+.ln{font-family:Montserrat,sans-serif;font-weight:700;font-size:46px;line-height:1.2;color:#27431f;background:rgba(255,255,255,.9);padding:14px 32px;border-radius:44px;box-shadow:0 6px 18px rgba(30,60,30,.18)}
+.ln:last-child{background:#f7d44c;color:#3b2a08}
+.firma{top:1060px;left:auto;right:80px;text-align:right;font-family:Poppins,sans-serif;font-weight:300;font-size:26px;letter-spacing:6px;color:#2f4a2b}""",
+    'tinta_roja': """
+.bloque{left:110px;right:90px;top:400px;align-items:flex-start;text-align:left;gap:2px}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:72px;line-height:1.24;color:#1c1a18}
+.ln b{color:#d4262c}
+.firma{top:930px;left:auto;right:110px;text-align:right;font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:40px;letter-spacing:6px;text-transform:none;color:#4a423a}""",
+    'blanco_negrita': """
+.escena::after{content:'';position:absolute;left:0;top:0;width:1080px;height:1000px;background:linear-gradient(rgba(10,6,20,.45),rgba(10,6,20,0))}
+.bloque{left:80px;right:80px;top:390px;align-items:center;text-align:center;gap:4px}
+.ln{font-family:Montserrat,sans-serif;font-weight:800;font-size:62px;line-height:1.22;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.firma{top:860px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.7)}""",
+    'titulo_dorado': """
+.bloque{left:80px;right:80px;top:380px;align-items:center;text-align:center;gap:6px}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:80px;line-height:1.16;color:#fff;text-shadow:0 4px 22px rgba(90,30,10,.55)}
+.ln:last-child{font-weight:400;font-style:italic;font-size:54px;margin-top:22px;color:#fff3d0}
+.firma{top:900px;color:#fff3d0;text-shadow:0 2px 12px rgba(90,30,10,.6)}""",
+    'cielo_cursiva': """
+.bloque{left:90px;right:90px;top:500px;align-items:flex-start;text-align:left;gap:2px}
+.ln{font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:60px;line-height:1.28;color:#fff;text-shadow:0 3px 18px rgba(30,10,50,.6)}
+.ln em{font-style:italic;font-weight:700;color:#ffd98a}
+.firma{top:1000px;left:auto;right:90px;text-align:right;color:#ffe9c2;text-shadow:0 2px 12px rgba(30,10,50,.7)}""",
+    'pergamino': """
+.bloque{left:110px;right:80px;top:340px;align-items:flex-start;text-align:left;gap:0}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:58px;line-height:1.36;color:#3a2a1a}
+.ln:nth-child(4){margin-top:44px}
+.ln mark{background:linear-gradient(transparent 10%,#ffe34d 10%,#ffe34d 92%,transparent 92%);padding:0 12px;margin:0 -12px;color:inherit}
+.firma{top:960px;left:auto;right:100px;text-align:right;font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:38px;letter-spacing:6px;text-transform:none;color:#6a4a2a}""",
     'debate': """
 .caja{position:absolute;left:60px;right:60px;top:1000px;background:#000;padding:46px 40px 46px;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-transform:uppercase}
 .caja .am{color:#ffe11a}

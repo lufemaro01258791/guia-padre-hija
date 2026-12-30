@@ -166,6 +166,15 @@
       "venta": true
     },
     {
+      "id": "Q27",
+      "dueAt": "2027-01-04T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q27/reel.mp4",
+      "titulo": "¿Cambiarías la ciudad por esto?",
+      "texto": "¿Cambiarías el ruido de la ciudad por esto? Café de olla, cero trancones y un perro dormido al sol.\n\nImagina despertar con el sonido de la cascada y el olor a leña.\n\nSé sincero: ¿te irías al campo o te quedas en la ciudad? Responde abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#campo #finca #colombia #vidatranquila #cafe #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
       "id": "Z07",
       "dueAt": "2027-01-05T14:30:00-05:00",
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Z07/reel.mp4",
@@ -179,6 +188,15 @@
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q05/reel.mp4",
       "titulo": "Una casa en calma no es la que está en silencio",
       "texto": "Una casa en calma no es la que está en silencio.\n\nEs la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».\n\n¿Qué hace que en tu casa se pueda hablar con confianza?\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#familia #hogar #crianza #comunicacion #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
+      "id": "Q28",
+      "dueAt": "2027-01-05T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q28/reel.mp4",
+      "titulo": "Tu infancia cabía en esta imagen",
+      "texto": "Tu infancia cabía en esta imagen. ¿Cuál era tu favorito?\n\nEl balón, la cometa, el trompo, las canicas y la cuerda: nos bastaba con eso hasta que oscurecía.\n\n¿Cuál de estos era tu favorito? Escríbelo abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#infancia #nostalgia #recuerdos #juegos #colombia #reflexion",
       "venta": false,
       "serie": "referencias"
     },
@@ -222,6 +240,15 @@
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q07/reel.mp4",
       "titulo": "Quien sabe lo que vale no necesita ganar todas las discusiones",
       "texto": "Quien sabe lo que vale no necesita ganar todas las discusiones.\n\nA veces la mejor respuesta es no entrar a la pelea.\n\n¿Cuál fue la última discusión que decidiste no ganar?\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#autoestima #reflexiones #crecimientopersonal #paz #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
+      "id": "Q26",
+      "dueAt": "2027-01-07T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q26/reel.mp4",
+      "titulo": "Una silla, el mar y ningún mensaje",
+      "texto": "Mi plan favorito: una silla, el mar y ningún mensaje por responder.\n\nDesconectarse un rato también es una forma de cuidarte.\n\n¿Cuál es tu plan favorito para desconectarte? Cuéntalo abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#descanso #playa #bienestar #desconectar #atardecer #reflexion",
       "venta": false,
       "serie": "referencias"
     },
@@ -279,6 +306,15 @@
       "serie": "referencias"
     },
     {
+      "id": "Q22",
+      "dueAt": "2027-01-10T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q22/reel.mp4",
+      "titulo": "Una llamada cuesta dos minutos",
+      "texto": "Una llamada hoy cuesta dos minutos. La que no hiciste cuesta años.\n\nLlama hoy a quien extrañas. No esperes la ocasión perfecta.\n\n¿A quién vas a llamar hoy? Cuéntalo abajo para comprometerte.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#familia #amistad #reflexiones #relaciones #gratitud #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
       "id": "Q13",
       "dueAt": "2027-01-11T19:45:00-05:00",
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q13/reel.mp4",
@@ -306,11 +342,47 @@
       "serie": "referencias"
     },
     {
+      "id": "Q24",
+      "dueAt": "2027-01-12T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q24/reel.mp4",
+      "titulo": "Tu jardín no está atrasado",
+      "texto": "Tu jardín no está atrasado. Hay flores que abren en otra estación. Riega lo tuyo y no compares.\n\nCompararte con el jardín del vecino solo te hace olvidar regar el tuyo.\n\n¿En qué estación sientes que está tu jardín hoy? Cuéntalo abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#autoestima #crecimientopersonal #reflexiones #bienestar #tortuga #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
       "id": "Q15",
       "dueAt": "2027-01-13T19:45:00-05:00",
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q15/reel.mp4",
       "titulo": "Un día dejará de mirarme así",
       "texto": "Un día dejará de mirarme así.\n\nHoy me mira como si yo pudiera con todo.\n\n¿Quién te miraba así cuando eras niño? Cuéntalo abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#crianza #hijas #papasymamas #familia #paternidad #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
+      "id": "Q25",
+      "dueAt": "2027-01-13T21:15:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q25/reel.mp4",
+      "titulo": "Mi primer estadio fue un potrero",
+      "texto": "Mi primer estadio fue un potrero: dos piedras por arco y todo el barrio esperando turno.\n\nNo había césped ni tribunas, pero se jugaba con todas las ganas.\n\n¿Cómo se llamaba el potrero de tu barrio? Cuéntalo abajo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#futbol #infancia #barrio #nostalgia #potrero #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
+      "id": "Q31",
+      "dueAt": "2027-01-14T19:45:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q31/reel.mp4",
+      "titulo": "Quizá solo estés tomando impulso",
+      "texto": "Un columpio solo sube alto si antes lo echas hacia atrás. Si hoy sientes que retrocedes, quizá solo estés tomando impulso.\n\nLos días lentos también son parte del movimiento.\n\n¿En qué parte del columpio estás hoy? Guarda esta frase para los días en que sientas que retrocedes.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#motivacion #superacion #resiliencia #reflexiones #crecimiento #reflexion",
+      "venta": false,
+      "serie": "referencias"
+    },
+    {
+      "id": "Q29",
+      "dueAt": "2027-01-15T19:45:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/Q29/reel.mp4",
+      "titulo": "¿Te acuerdas cuando todo se arreglaba con un abrazo?",
+      "texto": "—¿Te acuerdas cuando todo se arreglaba con un abrazo? —Y con una merienda a las cuatro. —Éramos felices.\n\nDos viejos amigos, un atardecer y la certeza de que lo simple era lo mejor.\n\n¿Con quién te sentarías a recordar? Etiquétalo.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#nostalgia #amistad #recuerdos #infancia #reflexiones #reflexion",
       "venta": false,
       "serie": "referencias"
     }

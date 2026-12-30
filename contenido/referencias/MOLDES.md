@@ -67,6 +67,35 @@ Luis mandó 6 imágenes y 1 video. **Repetidas (no se vuelven a trabajar, ya tie
 
 **Q14 (baraja, 5 frases):** como el video repetido es el de más me gusta, se hizo una segunda baraja con otro tema y utilidad inmediata: «5 frases para cuando una hija se equivoca» (frases que se pueden decir tal cual). Mide si el formato gana por el formato o por el tema.
 
+## Lote 3 · 29 dic 2026 (noche, 23:35) · referencias 13 a 29
+Luis mandó 17 imágenes y pidió «reemplazar lo que se pueda para mejorar la estrategia y siempre mejorar la idea». Se entendió así: de cada referencia se toma el molde y se **cambian** los elementos (personajes, fotos, frases) por otros propios que sirvan mejor a la estrategia; no se reemplazó nada de lo ya programado. **Repetidas:** la cita beige con resaltador y gratitud de fin de año es el molde R5 (se hizo con otra frase y con fecha del 31 dic); el marco de piedra/rosa (trova y poesía) es la familia de R11.
+
+| Ref. | Qué hace (molde) | Pieza propia (mejora) |
+|---|---|---|
+| R13 | Acuarela clara: madre e hijo de espaldas; deseo de año nuevo con palabras clave en azul | **Q16** papá e hija de espaldas en un sendero; deseo propio para 2027; 1 ene |
+| R14 | Cita beige con resaltador amarillo (gratitud de fin de año) | **Q17** «Este año no pedí que fuera fácil. Pedí que alcanzara.» con la plantilla `resaltador`; 31 dic 20:00 |
+| R15 | Café al atardecer con letra negra a mano | **Q18** humor de papás: «Mi mayor logro del año: tomarme un café caliente.» (invita a contar el suyo) |
+| R16 | Bloque negro arriba con frase seria y grabado sepia debajo (la original la atribuía a una persona real: NO se atribuye) | **Q19** frase propia sobre conocer a las personas por lo que repiten; grabado de ajedrez dibujado con código |
+| R17 | Acuarela sepia de una pareja de ancianos en una banca con palomas | **Q20** frase propia sobre elegirse cada día (sin sugerir que hay que aguantar) |
+| R18 | Cuaderno de objetos de antes (teléfono, reloj, libro, carta) alrededor del texto | **Q22** «Una llamada hoy cuesta dos minutos…», objetos a lápiz y flores de color |
+| R19 | Fondo oscuro, texto blanco en serifa y la foto de un hombre con su nombre (NO se usan fotos ni nombres de personas reales) | **Q21** confesión «Me van a criticar, pero…» con una cocina dibujada; pregunta para comentarios |
+| R20 | Letra a mano en dos colores sobre papel kraft gris, tema padre e hija | **Q23** «Mi hija se durmió sobre mi brazo…» con el final en rosa |
+| R21 | Jardín pintado con una rana de gafas e impermeable y frases en cajas redondeadas | **Q24** jardín con una **tortuga inventada** (sombrero de paja y regadera); frase propia sobre no compararse |
+| R22 | Dibujo a tinta de un futbolista con balón rojo y una palabra roja | **Q25** potrero a tinta (botas viejas, balón rojo, dos piedras de arco); pregunta «¿cómo se llamaba el tuyo?» |
+| R23 | Playa al atardecer con una silueta en una silla y texto blanco | **Q26** «Mi plan favorito: una silla, el mar y ningún mensaje por responder.» (sin alcohol) |
+| R24 | Foto de una finca con una pregunta de vida (campo o ciudad) | **Q27** finca ilustrada (casa blanca de teja, cascada, fogón con tetera, perro dormido) y pregunta propia |
+| R25 | «Mi infancia en una foto»: objetos de niñez con título grande | **Q28** balón, cometa, trompo, canicas y cuerda dibujados; «¿Cuál era tu favorito?» |
+| R26 | Dos personajes de una serie de animación jubilados conversando al atardecer | **Q29** dos personajes **inventados** (monstruo redondo y robot) con diálogo propio. No se dibujan los personajes de la serie, ni «con imágenes originales»: son de otra marca, y Meta o TikTok pueden avisar por derechos de autor y afectar la monetización |
+| R27 | Pergamino con una flecha y palabras amarillas («nunca te rindas») | **Q31** pergamino con un columpio echado hacia atrás: «Si hoy sientes que retrocedes, quizá solo estés tomando impulso.» |
+| R28 | Trova y poesía (frase sobre un fondo de acuarela con placa) | Es de la familia del marco de R11 (Q12); se fusionó con R18 en **Q22** (objetos a lápiz) en vez de repetir el molde |
+| R29 | Panel blanco con acuarela en las esquinas y comillas terracota (frase para dedicar) | **Q30** «Qué suerte cruzarte con alguien que te hace mejor, sin pedirte que cambies.»; plantilla `panel` |
+
+**Fechas (FB/IG 09:30, TikTok 21:15, salvo Q31 y Q29 a las 17:45 y 19:45):** Q17 31 dic 20:00; Q16 1 ene; Q23 2 ene; Q20 3 ene; Q27 4 ene; Q28 5 ene; Q18 6 ene; Q26 7 ene; Q30 8 ene; Q21 9 ene; Q22 10 ene; Q19 11 ene; Q24 12 ene; Q25 13 ene; Q31 14 ene; Q29 15 ene. Van en horas libres para no tapar lo que ya estaba programado (el calendario ya tenía 6 o 7 publicaciones por día).
+
+**Lo que NO se copia:** ninguna frase, ningún nombre ni cuenta, ningún logotipo, ninguna foto de personas reales, ningún personaje de otra marca. Todas las escenas son dibujadas con código (`escenas_lote3.py` y `escenas_lote3b.py`).
+
+**Honestidad sobre las imágenes:** donde la referencia era una **foto** (café, finca, infancia, playa), la pieza es una **ilustración** propia, no una foto: con código no se puede dibujar una foto creíble. Si Luis quiere versiones con foto real, se pueden pedir a Gemini con un prompt y se vuelven a montar con la misma plantilla (como se hizo con Q15).
+
 ## Ángulos para los próximos lotes (banco de ideas)
 Se usan por turnos y según lo que midan los informes; los ángulos nuevos van aquí.
 - **Familia y crianza:** disculpas sin «peros», sobremesa, domingos, abuelos, hermanos que se pelean, lo que se hereda sin querer, cuándo decir «te creo».
