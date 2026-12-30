@@ -37,7 +37,7 @@ def textos(p):
     fb_ig = f"{p['emoji']} {p['gancho']}\n\n{desliza}{p['cuerpo']}\n\n{p['pregunta']}\n\n"
     fb = fb_ig + 'Compártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n' + p['hashtags']
     ig = fb_ig + 'Guárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n' + p['hashtags']
-    tt = f"{p['gancho']}\n\n{p['cuerpo']}\n\n{p['pregunta']}\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n{p['hashtags']} #reflexion"
+    tt = f"{p['gancho']}\n\n{p['cuerpo']}\n\n{p['pregunta']}\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n{p['hashtags']}" + ('' if p.get('tema') == 'mascotas' else ' #reflexion')
     return fb, ig, tt
 
 

@@ -1454,6 +1454,36 @@
     "whatsapp_estado": "Calor de las manos: un ejercicio de 1 minuto. Escríbeme CALMA y te cuento cómo recibir la guía."
   },
   {
+    "id": "Q32",
+    "fecha": "2026-12-31",
+    "hora": "09:30",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · deseo en la voz de los animales + ilustración tierna (cachorros asustados por la pólvora) · mascotas",
+    "medios": [
+      "contenido/media/Q32/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/Q32/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q32",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-Q32",
+    "facebook": "🐶 No sé qué es un año nuevo. Solo sé que el cielo truena sin lluvia, y que tú eres el único lugar donde no tengo miedo.\n\nPara muchos perros y gatos, la noche del 31 es la más larga del año: tiemblan, se esconden y buscan estar pegados a ti.\n\nSi en tu casa vive uno, esta noche puedes ayudarle así:\n1. Déjalo dentro de casa, en un cuarto tranquilo, con ventanas y cortinas cerradas.\n2. Ten a mano su cobija y su cama, y pon música suave o el televisor.\n3. Revisa que tenga su placa, por si se asusta y sale corriendo. Quédate cerca: tu voz tranquila es lo que más le sirve.\n\n¿Dónde se esconde el tuyo cuando suena la pólvora? Cuéntalo en los comentarios.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#mascotas #perros #gatos #findeaño #pirotecnia #amoranimal",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=Q32",
+    "instagram": "🐶 No sé qué es un año nuevo. Solo sé que el cielo truena sin lluvia, y que tú eres el único lugar donde no tengo miedo.\n\nPara muchos perros y gatos, la noche del 31 es la más larga del año: tiemblan, se esconden y buscan estar pegados a ti.\n\nSi en tu casa vive uno, esta noche puedes ayudarle así:\n1. Déjalo dentro de casa, en un cuarto tranquilo, con ventanas y cortinas cerradas.\n2. Ten a mano su cobija y su cama, y pon música suave o el televisor.\n3. Revisa que tenga su placa, por si se asusta y sale corriendo. Quédate cerca: tu voz tranquila es lo que más le sirve.\n\n¿Dónde se esconde el tuyo cuando suena la pólvora? Cuéntalo en los comentarios.\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#mascotas #perros #gatos #findeaño #pirotecnia #amoranimal",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "No sé qué es un año nuevo. Solo sé que el cielo truena sin lluvia, y que tú eres el único lugar donde no tengo miedo. Para muchos perros y gatos, la noche del 31 es la más larga del año: tiemblan, se esconden y buscan estar pegados a ti.\n\nSi en tu casa vive uno, esta noche puedes ayudarle así:\n1. Déjalo dentro de casa, en un cuarto tranquilo, con ventanas y cortinas cerradas.\n2. Ten a mano su cobija y su cama, y pon música suave o el televisor.\n3. Revisa que tenga su placa, por si se asusta y sale corriendo. Quédate cerca: tu voz tranquila es lo que más le sirve.",
+    "molde": "deseo en la voz de los animales + ilustración tierna (cachorros asustados por la pólvora)",
+    "tema_ref": "mascotas",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase en la voz del perrito, con dos cachorros que tiemblan, se comparte más que un regaño contra la pólvora, porque quien tiene mascota la reenvía a su familia y sus vecinos."
+  },
+  {
     "id": "X05",
     "fecha": "2026-12-31",
     "hora": "12:30",

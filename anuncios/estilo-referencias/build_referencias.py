@@ -24,9 +24,11 @@ import escenas                      # noqa: E402
 import escenas_lote2                # noqa: E402
 import escenas_lote3                # noqa: E402
 import escenas_lote3b               # noqa: E402
+import escenas_lote4                # noqa: E402
 escenas.ESCENAS.update(escenas_lote2.ESCENAS_NUEVAS)
 escenas.ESCENAS.update(escenas_lote3.ESCENAS_NUEVAS)
 escenas.ESCENAS.update(escenas_lote3b.ESCENAS_NUEVAS3B)
+escenas.ESCENAS.update(escenas_lote4.ESCENAS_NUEVAS4)
 import audio_citas                  # noqa: E402
 import build_citas as BC            # noqa: E402  (reutiliza la composición de video con capas)
 
@@ -188,6 +190,12 @@ PLANTILLAS = {
 .ln:nth-child(4){margin-top:44px}
 .ln mark{background:linear-gradient(transparent 10%,#ffe34d 10%,#ffe34d 92%,transparent 92%);padding:0 12px;margin:0 -12px;color:inherit}
 .firma{top:960px;left:auto;right:100px;text-align:right;font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:38px;letter-spacing:6px;text-transform:none;color:#6a4a2a}""",
+    'noche_perritos': """
+.bloque{left:80px;right:80px;top:404px;align-items:center;text-align:center;gap:4px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:58px;line-height:1.24;color:#fff4e0;text-shadow:0 2px 16px rgba(5,5,30,.8),0 0 4px rgba(5,5,30,.6)}
+.ln:first-child{font-size:50px;color:#dcd6ec}
+.ln em{font-style:italic;font-weight:700;color:#ffd98a}
+.firma{top:800px;font-family:Caveat,cursive;font-weight:700;font-size:58px;letter-spacing:1px;text-transform:none;color:#ffcf8e;text-shadow:0 2px 12px rgba(5,5,30,.8)}""",
     'debate': """
 .caja{position:absolute;left:60px;right:60px;top:1000px;background:#000;padding:46px 40px 46px;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-transform:uppercase}
 .caja .am{color:#ffe11a}

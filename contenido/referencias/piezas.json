@@ -947,5 +947,37 @@
     "fecha": "2027-01-14",
     "hora": "17:45",
     "hora_tt": "19:45"
+  },
+  {
+    "id": "Q32",
+    "molde": "deseo en la voz de los animales + ilustración tierna (cachorros asustados por la pólvora)",
+    "plantilla": "noche_perritos",
+    "escena": "perritos_pirotecnia",
+    "firma": "— Tu perrito, temblando a tu lado",
+    "espacio": 1.6,
+    "lineas": [
+      "No sé qué es un año nuevo.",
+      "Solo sé que el cielo truena",
+      "sin lluvia,",
+      "y que tú eres el único lugar",
+      "donde <em>no tengo miedo.</em>"
+    ],
+    "audio": [
+      "nostalgia",
+      61
+    ],
+    "tema": "mascotas",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase en la voz del perrito, con dos cachorros que tiemblan, se comparte más que un regaño contra la pólvora, porque quien tiene mascota la reenvía a su familia y sus vecinos.",
+    "emoji": "🐶",
+    "gancho": "No sé qué es un año nuevo. Solo sé que el cielo truena sin lluvia, y que tú eres el único lugar donde no tengo miedo.",
+    "cuerpo": "Para muchos perros y gatos, la noche del 31 es la más larga del año: tiemblan, se esconden y buscan estar pegados a ti.\n\nSi en tu casa vive uno, esta noche puedes ayudarle así:\n1. Déjalo dentro de casa, en un cuarto tranquilo, con ventanas y cortinas cerradas.\n2. Ten a mano su cobija y su cama, y pon música suave o el televisor.\n3. Revisa que tenga su placa, por si se asusta y sale corriendo. Quédate cerca: tu voz tranquila es lo que más le sirve.",
+    "pregunta": "¿Dónde se esconde el tuyo cuando suena la pólvora? Cuéntalo en los comentarios.",
+    "hashtags": "#mascotas #perros #gatos #findeaño #pirotecnia #amoranimal",
+    "titulo_tiktok": "Lo que siente tu perrito el 31",
+    "fecha": "2026-12-31",
+    "hora": "09:30",
+    "hora_tt": "11:15"
   }
 ]

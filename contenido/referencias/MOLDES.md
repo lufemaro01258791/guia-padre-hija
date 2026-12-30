@@ -115,3 +115,11 @@ Se usan por turnos y según lo que midan los informes; los ángulos nuevos van a
 | Seguidores | seguidores nuevos del día de la pieza (Meta o Luis) y alcance fuera de seguidores | Meta; lo que Luis cuente |
 | TikTok | vistas, segundos vistos, reacciones, comentarios, compartidos | Buffer → `contenido/resultados/tiktok.json` |
 | Monetizar | visitas a la página con `utm_content` = ID de la pieza y clics a comprar | Supabase (`sesiones`) |
+
+
+## Pieza suelta · 30 dic 2026 (16:35) · cachorros y pólvora
+Luis mandó una ilustración (frase deseando lluvia el 31 para que se moje la pólvora, con un perro y un gato bajo un paraguas) y pidió una réplica con animalitos más tiernos, más profundos y que retengan. La imagen de origen tiene frase y firma de una autora: **no se copia ni la frase ni la firma ni la escena**. Se toma el molde (deseo en la voz de los animales + ilustración tierna sobre el miedo a la pólvora).
+
+| Pieza | Molde | Qué cambia |
+|---|---|---|
+| **Q32** | Frase en la voz del perrito sobre una ventana con luces de pólvora, dos cachorros dorados inventados (uno con lágrima y ojos grandes, otro tapándose las orejas) | Frase y escena propias; en la leyenda, 3 consejos sencillos para la noche del 31 (cuarto tranquilo, cobija y música suave, placa por si se escapa) y pregunta para comentar. FB/IG 31 dic 09:30, TikTok 31 dic 11:15. Objetivo: compartidos. |
