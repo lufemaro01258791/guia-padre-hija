@@ -22,8 +22,8 @@ El paso a paso para cualquier sesión de Claude está en `contenido/estrategia/R
 |---|---|
 | `id` | `Q01`, `Q02`… (las piezas de referencias llevan Q) |
 | `molde` | El nombre del molde (por ejemplo «pregunta que divide») |
-| `plantilla` | `legado`, `manuscrita`, `cita_fina`, `impacto`, `tiza`, `resaltador`, `calido_grande`, `debate` o `baraja` (ver `build_referencias.py`; `baraja` vive en `build_baraja.py`) |
-| `escena` | `camino`, `camino_rosa`, `casa_noche`, `arbol_niebla`, `jaula`, `piedra_tiza`, `colina_dos`, `papel` o `foto:img/archivo.jpg` |
+| `plantilla` | `legado`, `manuscrita`, `cita_fina`, `impacto`, `tiza`, `resaltador`, `calido_grande`, `debate`, `pared_grande`, `marco_acuarela`, `manuscrita_baja` o `baraja` (ver `build_referencias.py`; `baraja` vive en `build_baraja.py`) |
+| `escena` | `camino`, `camino_rosa`, `casa_noche`, `arbol_niebla`, `jaula`, `piedra_tiza`, `colina_dos`, `papel`, `pared_calida`, `acuarela_marco` o `foto:img/archivo.jpg` (las dos últimas escenas nuevas viven en `escenas_lote2.py`) |
 | `lineas` | Cada línea aparece sola en el video. `<em>`, `<b>`, `<mark>` y `<u>` resaltan (según la plantilla). En `debate` es una sola línea y `opciones` trae las respuestas cortas |
 | `titulo`, `tarjetas`, `cierre`, `pie` | Solo `baraja`: título de la primera tarjeta; lista de `{texto, dibujo}` (una tarjeta cada una); texto de la tarjeta final (marca) y su pie. `titulo_dibujo` (opcional) elige el dibujo del título. Dibujos: `escuchar`, `ahi`, `promesa`, `rie`, `perdon`, `abrazo`, `creiste`, `respira`, `agua`, `hombros`, `mano_pecho`, `piensa`. `segundos` es lo que dura cada tarjeta (2,5 por defecto) |
 | `audio` | `[modo, semilla]`: modo `calido`, `nostalgia` o `esperanza`. Música original sintetizada |
@@ -31,6 +31,11 @@ El paso a paso para cualquier sesión de Claude está en `contenido/estrategia/R
 | `hipotesis` | Qué creemos que pasará con esta pieza (se contrasta con el informe) |
 | `emoji`, `gancho`, `cuerpo`, `pregunta`, `hashtags`, `titulo_tiktok` | Pie de foto. Facebook e Instagram llevan emoji; TikTok sale sin emojis |
 | `fecha` | La pone `agregar_calendario.py` al agendar |
+
+## Plantillas del lote 2
+- `pared_grande` + escena `pared_calida`: frase grande arriba a la izquierda (la última línea en `<em>`, color óxido), firma pequeña debajo y dos figuras de espaldas abajo.
+- `marco_acuarela` + escena `acuarela_marco`: la primera línea es el encabezado pequeño («Para guardar:») y las demás van centradas en el marco dorado; `<em>` pone la frase clave en cursiva granate. Máximo ~22 caracteres por línea.
+- `manuscrita_baja` + `foto:`: letra manuscrita blanca abajo a la izquierda; `<b>` pone en amarillo el final. Usa una foto 4:5 (640×800 o más).
 
 ## La baraja de tarjetas (`baraja`)
 Sale como **carrusel** en Facebook e Instagram (una tarjeta por lámina; se desliza como al pasar cartas) y como **reel** de ~25 s en TikTok. Archivos por pieza: `slide-1..N.jpg`, `post.jpg`, `story.jpg`, `cover.jpg`, `reel.mp4`. Instagram permite 10 láminas como máximo: título + 8 tarjetas + cierre. Para ver solo las láminas sin esperar el video: `SOLO_LAMINAS=1 python3 -I anuncios/estilo-referencias/build_referencias.py <carpeta> Q09`.

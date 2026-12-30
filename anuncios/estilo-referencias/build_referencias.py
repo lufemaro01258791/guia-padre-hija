@@ -21,6 +21,8 @@ RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.join(RAIZ, 'anuncios', 'citas-sonido'))
 import escenas                      # noqa: E402
+import escenas_lote2                # noqa: E402
+escenas.ESCENAS.update(escenas_lote2.ESCENAS_NUEVAS)
 import audio_citas                  # noqa: E402
 import build_citas as BC            # noqa: E402  (reutiliza la composición de video con capas)
 
@@ -93,6 +95,23 @@ PLANTILLAS = {
 .ln{font-family:Playfair,serif;font-weight:700;font-size:66px;line-height:1.22;color:#fff6e6;text-shadow:0 3px 22px rgba(0,0,0,.45)}
 .ln em{font-style:italic;color:#ffc866}
 .firma{top:1572px;color:#f6dcb4}""",
+    'pared_grande': """
+.bloque{left:100px;right:90px;top:395px;align-items:flex-start;text-align:left;gap:0}
+.ln{font-family:Montserrat,sans-serif;font-weight:800;font-size:60px;line-height:1.2;color:#4a1d10;text-shadow:0 1px 0 rgba(255,236,196,.55)}
+.ln em{font-style:normal;color:#a3300f}
+.firma{top:850px;left:100px;right:auto;text-align:left;font-family:Poppins,sans-serif;font-weight:300;font-size:34px;letter-spacing:2px;text-transform:none;color:#6b3a22}""",
+    'marco_acuarela': """
+.bloque{left:190px;right:190px;top:0;height:1920px;justify-content:center;align-items:center;text-align:center;gap:0;padding-bottom:30px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:60px;line-height:1.3;color:#1f1517}
+.ln:first-child{font-size:48px;color:#4a3a3a;margin-bottom:30px}
+.ln em{font-style:italic;color:#8c2f3a}
+.firma{top:1452px;font-family:Poppins,sans-serif;font-weight:300;font-size:28px;letter-spacing:7px;color:#6b5646}""",
+    'manuscrita_baja': """
+.escena::after{content:'';position:absolute;left:0;top:285px;width:1080px;height:1350px;background:linear-gradient(rgba(0,0,0,0) 42%,rgba(8,4,2,.78) 100%)}
+.bloque{left:80px;right:80px;top:1180px;align-items:flex-start;text-align:left;gap:0}
+.ln{font-family:Caveat,cursive;font-weight:700;font-size:92px;line-height:1.02;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.65)}
+.ln b{font-weight:700;color:#ffd23f}
+.firma{top:1566px;left:auto;right:80px;text-align:right;font-family:Caveat,cursive;font-weight:700;font-size:44px;letter-spacing:1px;text-transform:none;color:#e7d6b4}""",
     'debate': """
 .caja{position:absolute;left:60px;right:60px;top:1000px;background:#000;padding:46px 40px 46px;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-transform:uppercase}
 .caja .am{color:#ffe11a}

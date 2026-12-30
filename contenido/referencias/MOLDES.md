@@ -54,6 +54,19 @@ Luis la mandó con su primer comentario: agradece y invita a una comunidad más 
 
 **Banco de ideas para este molde:** «7 frases que una hija necesita oír», «7 gestos que valen más que un regalo», «7 hábitos de una familia unida», «5 cosas que no le debes explicar a nadie», «5 señales de que ya estás haciéndolo bien».
 
+## Lote 2 · 29 dic 2026 (noche) · referencias 10 a 12
+Luis mandó 6 imágenes y 1 video. **Repetidas (no se vuelven a trabajar, ya tienen molde):** el video es exactamente el mismo de la baraja (R9); la frase en tiza sobre piedra es R6; el guerrero frente al oso es R7; la leona con su cría sobre papel negro es R3. Lo nuevo son 3 imágenes:
+
+| Ref. | Qué hace (molde) | Por qué creemos que funciona | Pieza propia |
+|---|---|---|---|
+| R10 | Pared cálida de estuco con sol de tarde; arriba a la izquierda una frase grande y gruesa en café oscuro, en primera persona (identidad de madre e hija); abajo, las dos de espaldas caminando de la mano; una firma pequeña debajo del texto | Primera persona + escena que cualquiera reconoce: se comparte con un «así soy yo». La letra grande se lee sin abrir la imagen | **Q11** «pared cálida con frase grande»: «Hoy quiere ir de mi mano a todos lados. Un día va a querer ir sola. Mientras tanto, camino más despacio.» |
+| R11 | Tarjeta de acuarela de otoño con mariposas y marco dorado geométrico; panel claro al centro con «X dijo:», la frase en serifa negra y un crédito | Se ve «bonita» y se guarda; el nombre de un autor famoso le da peso (eso NO se copia: nunca se atribuye una frase a una persona real) | **Q12** «tarjeta de acuarela con marco dorado»: «Para guardar:» y una frase propia sobre la tarde cualquiera que algún día se querrá volver a vivir |
+| R12 | Primer plano muy cercano (un ojo de niña a contraluz); abajo a la izquierda, letra manuscrita blanca y, en amarillo, la parte final de la frase | El primer plano detiene el dedo; el amarillo marca dónde está el golpe emocional | **Q13** «foto cálida con letra manuscrita abajo»: padre e hija en la cocina, «Mi hija me cuenta su día con las manos. Yo dejo el celular y la escucho con todo.» (final en amarillo) |
+
+**Lo que NO se copia:** ninguna frase (ni «García Márquez dijo», ni la de madre e hija, ni la del ojo), ni las cuentas que firman, ni los nombres, ni la foto. Las escenas son dibujadas con código (`escenas_lote2.py`), no hay imágenes de terceros. Para R12 no se pudo dibujar un primer plano creíble de un ojo o de una mano (se probó y quedó caricaturesco); se usó una foto propia del repositorio que ya servía en anuncios. Si Luis sube una foto de primer plano propia o generada, la plantilla `manuscrita_baja` la usa tal cual.
+
+**Q14 (baraja, 5 frases):** como el video repetido es el de más me gusta, se hizo una segunda baraja con otro tema y utilidad inmediata: «5 frases para cuando una hija se equivoca» (frases que se pueden decir tal cual). Mide si el formato gana por el formato o por el tema.
+
 ## Ángulos para los próximos lotes (banco de ideas)
 Se usan por turnos y según lo que midan los informes; los ángulos nuevos van aquí.
 - **Familia y crianza:** disculpas sin «peros», sobremesa, domingos, abuelos, hermanos que se pelean, lo que se hereda sin querer, cuándo decir «te creo».
@@ -61,6 +74,7 @@ Se usan por turnos y según lo que midan los informes; los ángulos nuevos van a
 - **Valor propio:** no ganar todas las discusiones, empezar tarde, compararse, descansar sin culpa.
 - **Calma y hábitos (Calma Mental):** una pausa de un minuto, la cabeza que no se apaga, lo que se arregla con dormir.
 - **Preguntas que dividen (para comentar):** celular a los 12 años, mesada, quién lava los platos, castigos, abuelos que consienten, hablar de plata con los hijos.
+- **Para las plantillas del lote 2:** pared cálida (R10): «lo que voy a extrañar de esta etapa», «cuando me dice upa», «la mano que ya no me busca»; tarjeta de acuarela (R11): frases para guardar sobre domingos, sobremesa, abuelos, despedidas cortas; letra manuscrita abajo (R12): escenas de cocina, de tarea, de carro, con el final en amarillo.
 - **Formatos nuevos a probar:** carrusel de 5 frases, «cómo se lo dices / cómo se lo podrías decir», lista de tres, carta corta, antes y después de una frase.
 
 ## Cómo se mide cada molde

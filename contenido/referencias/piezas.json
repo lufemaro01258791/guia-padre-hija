@@ -320,5 +320,134 @@
     "titulo_tiktok": "5 pausas de 1 minuto que sí caben en tu día",
     "titulo_dibujo": "titulo_adulto",
     "fecha": "2027-01-04"
+  },
+  {
+    "id": "Q11",
+    "molde": "pared cálida con frase grande y dos figuras de la mano",
+    "plantilla": "pared_grande",
+    "escena": "pared_calida",
+    "lineas": [
+      "Hoy quiere ir de mi mano",
+      "a todos lados. Un día",
+      "va a querer ir sola.",
+      "Mientras tanto,",
+      "<em>camino más despacio.</em>"
+    ],
+    "audio": [
+      "nostalgia",
+      52
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase en primera persona sobre lo que se va a extrañar, sobre una escena cálida (formato de una referencia de identidad de madre e hija), se comparte más porque quien la manda dice «así soy yo con mis hijos».",
+    "emoji": "🌇",
+    "gancho": "Hoy quiere ir de mi mano a todos lados.",
+    "cuerpo": "Un día va a querer ir sola. Mientras tanto, camino más despacio.",
+    "pregunta": "¿Quién te llevó de la mano cuando eras niño? Cuéntalo abajo.",
+    "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
+    "titulo_tiktok": "Hoy quiere ir de mi mano a todos lados",
+    "fecha": "2027-01-09"
+  },
+  {
+    "id": "Q12",
+    "molde": "tarjeta de acuarela con marco dorado y frase para guardar",
+    "plantilla": "marco_acuarela",
+    "escena": "acuarela_marco",
+    "lineas": [
+      "Para guardar:",
+      "La tarde cualquiera",
+      "de hoy será, algún día,",
+      "<em>el recuerdo que</em>",
+      "<em>más querrás volver</em>",
+      "<em>a vivir.</em>"
+    ],
+    "audio": [
+      "esperanza",
+      53
+    ],
+    "tema": "familia",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una tarjeta suave de acuarela con una frase para guardar (formato de una referencia de citas) gana más guardados y compartidas entre personas mayores de 30 que las escenas oscuras.",
+    "emoji": "🍂",
+    "gancho": "La tarde cualquiera de hoy será, algún día, el recuerdo que más querrás volver a vivir.",
+    "cuerpo": "Guárdala para releerla cuando el día se sienta como uno más.",
+    "pregunta": "¿Cuál tarde cualquiera quisieras volver a vivir? Cuéntala abajo.",
+    "hashtags": "#frases #reflexiones #familia #recuerdos #vidasencilla",
+    "titulo_tiktok": "La tarde cualquiera de hoy será un recuerdo",
+    "fecha": "2027-01-10"
+  },
+  {
+    "id": "Q13",
+    "molde": "foto cálida con letra manuscrita abajo y final resaltado en amarillo",
+    "plantilla": "manuscrita_baja",
+    "escena": "foto:img/crianza-escena-conversacion.jpg",
+    "lineas": [
+      "Mi hija me cuenta",
+      "su día con las manos.",
+      "Yo dejo el celular",
+      "<b>y la escucho con todo.</b>"
+    ],
+    "audio": [
+      "calido",
+      54
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase corta en letra manuscrita sobre una foto cálida, con el final en amarillo (formato de una referencia de primer plano emotivo), mueve más reacciones que el mismo texto en letra de imprenta.",
+    "emoji": "🧡",
+    "gancho": "Mi hija me cuenta su día con las manos.",
+    "cuerpo": "Yo dejo el celular y la escucho con todo.",
+    "pregunta": "¿Qué dejas de lado cuando alguien que quieres te cuenta algo? Escríbelo abajo.",
+    "hashtags": "#crianza #hijas #papasymamas #escuchar #paternidad",
+    "titulo_tiktok": "Mi hija me cuenta su día con las manos",
+    "fecha": "2027-01-11"
+  },
+  {
+    "id": "Q14",
+    "molde": "baraja de tarjetas: lista de 5 frases",
+    "plantilla": "baraja",
+    "titulo": "5 frases para cuando\nuna hija se equivoca",
+    "tarjetas": [
+      {
+        "texto": "Gracias por\ncontármelo",
+        "dibujo": "escuchar"
+      },
+      {
+        "texto": "Todos nos\nequivocamos",
+        "dibujo": "ahi"
+      },
+      {
+        "texto": "Lo arreglamos\nentre los dos",
+        "dibujo": "promesa"
+      },
+      {
+        "texto": "Sigo creyendo\nen ti",
+        "dibujo": "creiste"
+      },
+      {
+        "texto": "Te quiero\nigual",
+        "dibujo": "abrazo"
+      }
+    ],
+    "cierre": "Esencia de Hoy",
+    "pie": "Guárdalo y compártelo",
+    "audio": [
+      "calido",
+      55
+    ],
+    "tema": "crianza",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una baraja de 5 frases que se pueden decir tal cual (utilidad inmediata) gana más guardados que una lista de ideas; repetimos el formato que más reacciones tuvo en la referencia de la baraja.",
+    "emoji": "💛",
+    "gancho": "5 frases para cuando una hija se equivoca.",
+    "cuerpo": "1. Gracias por contármelo.\n2. Todos nos equivocamos.\n3. Lo arreglamos entre los dos.\n4. Sigo creyendo en ti.\n5. Te quiero igual.",
+    "pregunta": "¿Cuál le dirías hoy? Escribe el número.",
+    "hashtags": "#crianza #hijas #papasymamas #familia #paternidad",
+    "titulo_tiktok": "5 frases para cuando una hija se equivoca",
+    "fecha": "2027-01-12"
   }
 ]
