@@ -54,3 +54,9 @@ Sale como **carrusel** en Facebook e Instagram (una tarjeta por lámina; se desl
 
 ### Pieza armada con una imagen que ya trae las letras (Gemini u otra)
 Si Luis manda una imagen 4:5 con el texto incluido, no se redibuja: `python3 -I anuncios/estilo-referencias/desde_imagen.py <imagen> <carpeta_nueva> <ID> --cajas "y0-y1@x0-x1,..." --audio nostalgia:61` deja `post.jpg`, `story.jpg`, `cover.jpg` y `reel.mp4` (las líneas aparecen una a una sobre la imagen sin texto). Las cajas van en coordenadas de la imagen a 1080x1350, una por aparición y la firma al final. Luego se copian a `contenido/media/<ID>/`.
+
+### Pieza con ilustración hecha con IA (sin letras) y letras por código
+Es el método por defecto desde el 30 dic 2026 para piezas con escena de personas o animales (los dibujos SVG de `escenas*.py` se ven «de código»).
+1. Pedir la ilustración con la skill `Lovable:media` en el proyecto «Guía Crianza Conversiones» (id `a809c4d6-339f-4c9c-a170-6fbd214c0372`; la cuenta es gratuita, así que se piden varias imágenes en un solo mensaje): formato 4:5, **sin ningún texto**, estilo libro infantil en acuarela con línea de tinta sobre papel crema, personajes originales, y el espacio para las letras vacío (molde A: 58 % de arriba vacío; molde B: 28 % de arriba fundido en papel). Aclarar «solo medios, no cambies la app». Bajar cada archivo con `get_project_document` y `curl` del enlace firmado a una carpeta nueva.
+2. Escribir la ficha `contenido/referencias/fichas/<ID>.json` (ver la cabecera de `desde_ilustracion.py`) y renderizar: `python3 -I anuncios/estilo-referencias/desde_ilustracion.py <ilustracion.png> <carpeta_nueva> <ID> <ficha.json>`.
+3. Mirar `post.jpg` y una hoja de contacto del video; luego seguir con `agregar_calendario.py` como siempre.

@@ -1,0 +1,10 @@
+{
+  "plantilla": "A",
+  "tam": 80, "interlinea": 1.12, "texto_y": 70, "desplazar_y": -50, "fade": 90,
+  "grupos": [
+    {"t": 0.6, "lineas": ["Los niños no", "recuerdan los", "regalos."]},
+    {"t": 3.3, "lineas": ["Recuerdan las", "<em>tardes</em> en que", "alguien se sentó", "a su lado."], "subrayar": true, "subrayar_ancho": 400}
+  ],
+  "firma_izq": "Esencia de Hoy", "firma_der": "Guárdalo y compártelo", "t_firma": 6.2,
+  "audio": ["esperanza", 71], "cola": 3.4
+}

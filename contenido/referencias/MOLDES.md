@@ -123,3 +123,17 @@ Luis mandó una ilustración (frase deseando lluvia el 31 para que se moje la p�
 | Pieza | Molde | Qué cambia |
 |---|---|---|
 | **Q32** | Frase en la voz del perrito sobre una ventana con luces de pólvora. Imagen final: ilustración de un cachorro dorado con lágrima, cobija y osito, hecha por Luis en Gemini con mi frase (montada con `desde_imagen.py`) | Frase propia; en la leyenda, 3 consejos sencillos para la noche del 31 (cuarto tranquilo, cobija y música suave, placa por si se escapa) y pregunta para comentar. FB/IG 31 dic 09:30, TikTok 31 dic 11:15. Objetivo: compartidos. |
+
+
+## Lote 5 · 30 dic 2026 (17:54) · dos referencias ilustradas y un método nuevo
+Luis mandó dos ilustraciones de libro infantil con frase (un papá con su hijo en una colina; una mamá caracol con sus caracolitos en un bosque) y pidió que las imágenes se vean así, no como los dibujos de código de Q32, que le parecieron feos. **Cambio de método:** las ilustraciones ya no se dibujan con SVG; se piden sin letras al generador de imágenes de Lovable (skill «Lovable:media», proyecto «Guía Crianza Conversiones», 2,7 créditos por 2 imágenes) y las letras las pone `desde_ilustracion.py`, así nunca salen con errores y en el video cada línea aparece sola. Las imágenes originales sin letras quedan en `contenido/referencias/ilustraciones/` y la ficha de cada pieza en `contenido/referencias/fichas/`.
+
+**Molde A (papá e hijo):** hoja crema de acuarela; frase grande a mano en la parte alta, con una palabra de color y la última frase subrayada con un trazo naranja; escena de acuarela con línea de tinta en el tercio de abajo; pie con nombre a la izquierda y lema a la derecha.
+**Molde B (mamá caracol):** frase en serif grande y centrada arriba, con dos o tres palabras en dorado; bosque de acuarela que llena la hoja y se funde en papel arriba; animales con ojos grandes que hacen algo cotidiano de crianza; firma pequeña al pie.
+
+| Pieza | Molde | Qué cambia |
+|---|---|---|
+| **Q33** | A | Frase propia sobre lo que recuerdan los niños (los regalos frente a las tardes); personajes propios: un papá con gafas redondas y su hija con trenzas y botas rojas, con una cometa en la hierba. FB/IG 31 dic 16:30, TikTok 31 dic 17:15. |
+| **Q34** | B | Frase propia sobre la paciencia y el «otra vez»; personajes propios: un papá oso con gafas y bufanda que lee a su osita con moño rojo, con luciérnagas. FB/IG 1 ene 11:00, TikTok 1 ene 11:45. |
+
+No se copió nada de las referencias: ni frases, ni firma, ni logo, ni personajes (el papá con gorra y tatuajes, el niño del casco rojo, la mamá caracol). Las imágenes de Luis no se guardan en el repositorio.

@@ -1,0 +1,10 @@
+{
+  "plantilla": "B",
+  "tam": 70, "interlinea": 1.26, "texto_y": 80, "desplazar_y": 0, "fade": 150, "fade_ganancia": 2.2,
+  "grupos": [
+    {"t": 0.6, "lineas": ["No sabía cuánta <em>paciencia</em>", "tenía hasta que me pidió"]},
+    {"t": 3.0, "lineas": ["<em>“otra vez”.</em>"]}
+  ],
+  "firma_izq": "Esencia de Hoy", "firma_der": "Guárdalo y compártelo", "t_firma": 5.4,
+  "audio": ["nostalgia", 72], "cola": 3.4
+}
