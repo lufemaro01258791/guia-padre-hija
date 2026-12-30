@@ -1,0 +1,224 @@
+[
+  {
+    "id": "Q01",
+    "molde": "legado en una escena",
+    "plantilla": "legado",
+    "escena": "camino",
+    "lineas": [
+      "Tus hijos no van a recordar",
+      "todos tus sermones.",
+      "Van a recordar",
+      "<em>cómo los hiciste sentir</em>",
+      "cuando fallaron."
+    ],
+    "audio": [
+      "nostalgia",
+      41
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una frase de legado con escena cálida se comparte más que una pregunta, porque quien la comparte dice algo bueno de sí.",
+    "emoji": "🌅",
+    "gancho": "Tus hijos no van a recordar todos tus sermones.",
+    "cuerpo": "Van a recordar cómo los hiciste sentir cuando fallaron: si los abrazaste o los hiciste sentir pequeños.",
+    "pregunta": "¿Qué es lo que más recuerdas tú de tu papá o de tu mamá?",
+    "hashtags": "#crianza #papasymamas #familia #reflexiones",
+    "titulo_tiktok": "Tus hijos no van a recordar todos tus sermones",
+    "fecha": "2026-12-30"
+  },
+  {
+    "id": "Q02",
+    "molde": "pregunta que divide",
+    "plantilla": "debate",
+    "escena": "foto:img/crianza-escena-enojo.jpg",
+    "lineas": [
+      "¿Cuando tu hija se <span class=\"am\">enoja</span>, cedes para evitar la pelea o te mantienes <span class=\"am\">firme</span>?"
+    ],
+    "opciones": [
+      "CEDO",
+      "FIRME",
+      "DEPENDE"
+    ],
+    "audio": [
+      "calido",
+      42
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "comentarios",
+    "hipotesis": "Una pregunta con tres respuestas cortas genera más comentarios por cada 100 personas alcanzadas que cualquier frase.",
+    "emoji": "⚠️",
+    "gancho": "¿Cuando tu hija se enoja, cedes para evitar la pelea o te mantienes firme?",
+    "cuerpo": "No hay respuesta correcta única. Cuéntanos qué haces tú y por qué.",
+    "pregunta": "Escribe CEDO, FIRME o DEPENDE y cuéntanos tu razón.",
+    "hashtags": "#crianza #hijas #papas #comunicacionfamiliar",
+    "titulo_tiktok": "Cuando tu hija se enoja, cedes o te mantienes firme",
+    "fecha": "2026-12-31"
+  },
+  {
+    "id": "Q03",
+    "molde": "cita editorial con resaltador",
+    "plantilla": "resaltador",
+    "escena": "papel",
+    "lineas": [
+      "Poner un <mark>límite no es</mark>",
+      "<mark>dejar de querer.</mark>",
+      "Es enseñar",
+      "cómo se quiere bien."
+    ],
+    "audio": [
+      "esperanza",
+      43
+    ],
+    "tema": "limites",
+    "balanza": "valor",
+    "objetivo": "guardados",
+    "hipotesis": "Una cita limpia sobre límites se guarda más (guardados por alcance) que las piezas con escena.",
+    "emoji": "💛",
+    "gancho": "Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.",
+    "cuerpo": "Un «no» dicho con calma también es una forma de cuidar.",
+    "pregunta": "¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.",
+    "hashtags": "#limites #relaciones #autocuidado #reflexiones",
+    "titulo_tiktok": "Poner un límite no es dejar de querer",
+    "fecha": "2027-01-01"
+  },
+  {
+    "id": "Q04",
+    "molde": "metáfora oscura con frase blanca",
+    "plantilla": "impacto",
+    "escena": "jaula",
+    "lineas": [
+      "A veces la puerta",
+      "no está cerrada.",
+      "Lo que te retiene es",
+      "<mark>la costumbre</mark>",
+      "de quedarte donde",
+      "ya no cabes."
+    ],
+    "audio": [
+      "nostalgia",
+      44
+    ],
+    "tema": "autoestima",
+    "balanza": "identidad",
+    "objetivo": "seguidores",
+    "hipotesis": "Una metáfora fuerte con frase corta atrae a gente nueva (alcance fuera de los seguidores) más que la frase de crianza.",
+    "emoji": "🕊️",
+    "gancho": "A veces la puerta no está cerrada.",
+    "cuerpo": "Lo que te retiene es la costumbre de quedarte donde ya no cabes.",
+    "pregunta": "¿Qué costumbre ya te quedó pequeña? Si esta frase te habló, compártela con alguien.",
+    "hashtags": "#crecimientopersonal #autoestima #reflexiones #motivacion",
+    "titulo_tiktok": "A veces la puerta no está cerrada",
+    "fecha": "2027-01-02"
+  },
+  {
+    "id": "Q05",
+    "molde": "escena nocturna con frase manuscrita",
+    "plantilla": "manuscrita",
+    "escena": "casa_noche",
+    "lineas": [
+      "Una casa en calma",
+      "no es la que está en silencio.",
+      "Es donde <b>se puede hablar</b>",
+      "sin miedo."
+    ],
+    "audio": [
+      "calido",
+      45
+    ],
+    "tema": "familia",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "La frase de hogar con letra manuscrita gana compartidos entre mamás y papás de 30 a 45 años.",
+    "emoji": "🏡",
+    "gancho": "Una casa en calma no es la que está en silencio.",
+    "cuerpo": "Es la casa donde se puede hablar sin miedo: contar un error, pedir ayuda, decir «hoy no puedo».",
+    "pregunta": "¿Qué hace que en tu casa se pueda hablar con confianza?",
+    "hashtags": "#familia #hogar #crianza #comunicacion",
+    "titulo_tiktok": "Una casa en calma no es la que está en silencio",
+    "fecha": "2027-01-03"
+  },
+  {
+    "id": "Q06",
+    "molde": "frase en tiza sobre piedra",
+    "plantilla": "tiza",
+    "escena": "piedra_tiza",
+    "lineas": [
+      "Si ya lo dijiste",
+      "tres veces con calma,",
+      "no lo repitas más.",
+      "Eso no es orgullo,",
+      "es <u>respeto por ti</u>."
+    ],
+    "audio": [
+      "esperanza",
+      46
+    ],
+    "tema": "limites",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "El tono directo («no lo repitas más») polariza y se comparte más que el tono suave; puede traer comentarios en contra.",
+    "emoji": "✍️",
+    "gancho": "Si ya lo dijiste tres veces con calma, no lo repitas más.",
+    "cuerpo": "Eso no es orgullo, es respeto por ti.",
+    "pregunta": "¿Cuántas veces repites algo antes de soltarlo?",
+    "hashtags": "#limites #respeto #relaciones #crecimientopersonal",
+    "titulo_tiktok": "Si ya lo dijiste tres veces con calma, no lo repitas más",
+    "fecha": "2027-01-04"
+  },
+  {
+    "id": "Q07",
+    "molde": "valor propio en escena oscura",
+    "plantilla": "cita_fina",
+    "escena": "arbol_niebla",
+    "lineas": [
+      "Quien sabe lo que <b>vale</b>",
+      "no necesita ganar",
+      "todas las discusiones."
+    ],
+    "audio": [
+      "nostalgia",
+      47
+    ],
+    "tema": "autoestima",
+    "balanza": "identidad",
+    "objetivo": "seguidores",
+    "hipotesis": "Las frases de valor propio sobre escena oscura funcionan mejor de noche (después de las 8 p. m.).",
+    "emoji": "🌙",
+    "gancho": "Quien sabe lo que vale no necesita ganar todas las discusiones.",
+    "cuerpo": "A veces la mejor respuesta es no entrar a la pelea.",
+    "pregunta": "¿Cuál fue la última discusión que decidiste no ganar?",
+    "hashtags": "#autoestima #reflexiones #crecimientopersonal #paz",
+    "titulo_tiktok": "Quien sabe lo que vale no necesita ganar todas las discusiones",
+    "fecha": "2027-01-05"
+  },
+  {
+    "id": "Q08",
+    "molde": "lo que de verdad se recuerda",
+    "plantilla": "calido_grande",
+    "escena": "colina_dos",
+    "lineas": [
+      "Nadie recuerda",
+      "la reunión del martes.",
+      "Todos recuerdan",
+      "<em>quién los esperó</em>",
+      "a la salida del colegio."
+    ],
+    "audio": [
+      "calido",
+      48
+    ],
+    "tema": "crianza",
+    "balanza": "identidad",
+    "objetivo": "compartidos",
+    "hipotesis": "Una imagen concreta (la salida del colegio) emociona más que una frase abstracta; se mide contra Q01.",
+    "emoji": "🎒",
+    "gancho": "Nadie recuerda la reunión del martes.",
+    "cuerpo": "Todos recuerdan quién los esperó a la salida del colegio.",
+    "pregunta": "¿Quién te esperaba a ti a la salida?",
+    "hashtags": "#familia #crianza #recuerdos #papasymamas",
+    "titulo_tiktok": "Nadie recuerda la reunión del martes",
+    "fecha": "2027-01-06"
+  }
+]

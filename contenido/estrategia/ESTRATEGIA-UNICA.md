@@ -39,7 +39,7 @@ Reglas de producción: el sonido es siempre original (sin canciones de terceros)
 - **70 % valor e identidad, 30 % venta**, contado por semana y por red (`python3 automatizacion/balanza.py`).
 - Las ventas no van en días seguidos en lo nuevo.
 - Horas que ya usamos: 6:00 y 21:00 línea de comunidad; 12:30 carruseles e imágenes; 14:30 citas Z; 19:00 reels de Calma Mental; noche (20:30 a 21:30) retos T.
-- Retos T programados: **T01** martes 29 dic 21:30 (enseña, Calma Mental), **T02** lunes 4 ene 20:30 (vende, Calma Mental), **T03** sábado 9 ene 20:30 (enseña, crianza: 4 gestos para escuchar a una hija).
+- Referencias Q (nuevo, 29 dic): una pieza al día, 30 dic al 6 ene, Facebook e Instagram 17:45 y TikTok 19:45. Retos T programados: **T01** martes 29 dic 21:30 (enseña, Calma Mental), **T02** lunes 4 ene 20:30 (vende, Calma Mental), **T03** sábado 9 ene 20:30 (enseña, crianza: 4 gestos para escuchar a una hija).
 - Heredado y que se dejó como estaba por decisión de Luis: los reels de Calma Mental M04, M06, M08 y M10 (19:00, con oferta) caen en 4 días seguidos, y varias piezas de valor llevan bloque de precio. La balanza marca «mucho precio» en las semanas del 4 ene, 11 ene y 8 feb; se corrige con lo nuevo, no tocando lo programado.
 
 ## 6. Reglas de cada red
@@ -65,5 +65,21 @@ Reglas de producción: el sonido es siempre original (sin canciones de terceros)
 
 ## 9. Próximos pasos
 1. Leer T01 (31 dic) y Z01–Z05: ¿alguna pasa de 60 % de visualización?
-2. Si el reto funciona, hacer más T (unas letras sin usar: B D E F G J L O Q U W) con el mismo generador.
+2. Si el reto funciona, hacer más T (unas letras sin usar: B D E F G J L O U W; la Q es de las referencias) con el mismo generador.
 3. Mejorar el cierre de la página: probar un segundo medio de pago y un mensaje corto de «¿se te quedó el pago a medias?» (solo si Luis lo aprueba; no se escribe a clientes sin su permiso).
+
+## 10. Bandeja de referencias: crecer en orgánico (nuevo, 29 dic 2026)
+**Para qué:** las referencias que manda Luis no son para vender un producto. Son para probar qué contenido gana me gusta, seguidores y compartidas hoy, copiar solo el molde, mejorarlo con otros ángulos y aprender de los resultados. Lo que gane se repite; lo que no, se cambia. La venta sale de esa audiencia después, por el camino único de la sección 2.
+
+**Cómo corre (sin que Luis indique nada):**
+1. Luis manda referencias por el chat. Yo anoto el molde en `contenido/referencias/MOLDES.md` (no guardo las imágenes: el repositorio es público; no copio frases, logos ni cuentas).
+2. Cada molde se convierte en una pieza propia en `contenido/referencias/piezas.json` y se dibuja con `anuncios/estilo-referencias/build_referencias.py` (imagen 1080x1350, historia, portada y reel con sonido original).
+3. `agregar_calendario.py` la deja una por día: Facebook e Instagram 17:45 por el publicador de GitHub; TikTok 19:45 por Buffer (cola `contenido/tiktok-cola.json`, serie `referencias`).
+4. `automatizacion/aprender.py` mide todos los días lo publicado (Meta) y escribe `contenido/resultados/informe.md`. TikTok se suma desde Buffer en `contenido/resultados/tiktok.json`.
+5. Una sesión de Claude (tarea programada o conversación) lee el informe, aplica `mejora-continua.md`, sube la cola de TikTok y arma el siguiente lote. El paso a paso está en `contenido/estrategia/RUTINA-AUTOMATICA.md`.
+
+**Reparto de las 15 funciones de la agencia:** está en `RUTINA-AUTOMATICA.md` (sección 3). Resumen: Luis es el radar de tendencias (las referencias); Claude hace estrategia, texto, arte y revisión; GitHub publica y mide; Buffer lleva TikTok.
+
+**Objetivos por pieza (uno solo):** comentarios, compartidas, guardados o seguidores. La tasa suma reacciones x1, comentarios x3, guardados x4 y compartidos x5, dividido por el alcance. Cuenta con 48 horas y 300 de alcance.
+
+**Balanza:** las 8 piezas Q son identidad o valor, sin precio. No quitan a la venta su 30 %; suben el lado de valor e identidad.

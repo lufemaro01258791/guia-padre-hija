@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Piezas de «referencias» para Esencia de Hoy: frases con una sola idea sobre una escena dibujada con código.
+Lee contenido/referencias/piezas.json y, por cada pieza, deja en <salida>/<ID>/:
+  post.jpg  1080x1350 (Facebook e Instagram, la parte central de la historia)
+  story.jpg 1080x1920 (historia, WhatsApp, anuncio vertical)
+  cover.jpg (igual que story.jpg)
+  reel.mp4  1080x1920 con aparición de las líneas y sonido original (TikTok; también sirve de reel)
+Uso: python3 build_referencias.py <carpeta_salida> [ID ...]
+Todo es original: escenas en SVG propio, fuentes con licencia abierta, sonido sintetizado (sin música de terceros)."""
+import json
+import os
+import sys
+import tempfile
+
+from PIL import Image
+from playwright.sync_api import sync_playwright
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
+sys.path.insert(0, AQUI)
+sys.path.insert(0, os.path.join(RAIZ, 'anuncios', 'citas-sonido'))
+import escenas                      # noqa: E402
+import audio_citas                  # noqa: E402
+import build_citas as BC            # noqa: E402  (reutiliza la composición de video con capas)
+
+W, H = 1080, 1920
+FUENTES = os.path.join(AQUI, 'fuentes')
+FUENTES2 = os.path.join(RAIZ, 'anuncios', 'estilo-citas')
+PIEZAS = os.path.join(RAIZ, 'contenido', 'referencias', 'piezas.json')
+
+
+def css_base():
+    a, b = f'file://{FUENTES}', f'file://{FUENTES2}'
+    return f"""
+@font-face{{font-family:Playfair;font-weight:400;src:url({a}/playfair-display-latin-400-normal.woff2)}}
+@font-face{{font-family:Playfair;font-weight:700;src:url({a}/playfair-display-latin-700-normal.woff2)}}
+@font-face{{font-family:Playfair;font-style:italic;font-weight:400;src:url({a}/playfair-display-latin-400-italic.woff2)}}
+@font-face{{font-family:Playfair;font-style:italic;font-weight:700;src:url({a}/playfair-display-latin-700-italic.woff2)}}
+@font-face{{font-family:Montserrat;font-weight:700;src:url({a}/montserrat-latin-700-normal.woff2)}}
+@font-face{{font-family:Montserrat;font-weight:800;src:url({a}/montserrat-latin-800-normal.woff2)}}
+@font-face{{font-family:Caveat;font-weight:700;src:url({b}/caveat-latin-700-normal.woff2)}}
+@font-face{{font-family:Poppins;font-weight:300;src:url({b}/poppins-latin-300-normal.woff2)}}
+*{{box-sizing:border-box;margin:0;padding:0}}
+html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000;-webkit-font-smoothing:antialiased}}
+body{{position:relative}}
+.escena{{position:absolute;left:0;top:0;width:{W}px;height:{H}px}}
+.solo,.solo body{{background:transparent!important}}
+.solo .escena{{display:none}}
+.l{{visibility:hidden}}
+.txt{{position:absolute;left:0;top:0;width:{W}px;height:{H}px}}
+.bloque{{position:absolute;display:flex;flex-direction:column}}
+.firma{{position:absolute;left:0;right:0;text-align:center;font-family:Poppins,sans-serif;font-weight:300;font-size:30px;letter-spacing:7px;text-transform:uppercase}}
+"""
+
+
+# Cada plantilla: CSS propio + dónde va la firma.
+PLANTILLAS = {
+    'legado': """
+.bloque{left:80px;right:80px;top:380px;align-items:center;text-align:center;gap:4px}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:68px;line-height:1.2;color:#4a2b10;text-shadow:0 2px 0 rgba(255,244,210,.4)}
+.ln em{font-style:italic;color:#b3261e}
+.firma{top:1584px;color:#4a2b10}
+.firma span{background:rgba(255,243,205,.82);padding:9px 26px 9px 33px;border-radius:40px}""",
+    'manuscrita': """
+.bloque{left:80px;right:80px;top:370px;align-items:center;text-align:center;gap:0}
+.ln{font-family:Caveat,cursive;font-weight:700;font-size:96px;line-height:1.08;color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.55)}
+.ln b{font-weight:700;color:#ffd27a}
+.firma{top:1590px;color:#f6e8c8}""",
+    'cita_fina': """
+.bloque{left:90px;right:90px;top:360px;align-items:center;text-align:center;gap:2px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:72px;line-height:1.24;color:#f3f6fb;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.ln b{font-weight:700}
+.ln em{font-style:italic;color:#ffe8a8}
+.firma{top:1566px;font-family:Montserrat,sans-serif;font-weight:700;font-size:24px;letter-spacing:9px;color:#aebbc8}""",
+    'impacto': """
+.bloque{left:80px;right:80px;top:1118px;align-items:center;text-align:center;gap:0}
+.ln{font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.7)}
+.ln mark{background:none;color:#ffcf5a}
+.firma{top:1588px;color:#d9c49a}""",
+    'tiza': """
+.bloque{left:90px;right:90px;top:430px;align-items:center;text-align:center;gap:0;filter:url(#tiza)}
+.ln{font-family:Caveat,cursive;font-weight:700;font-size:104px;line-height:1.1;color:#f6f1e4}
+.ln u{text-decoration:none;border-bottom:8px solid #f6f1e4;padding-bottom:0;display:inline-block;line-height:.95}
+.firma{top:1540px;text-align:right;right:110px;left:auto;font-family:Caveat,cursive;font-weight:700;font-size:58px;letter-spacing:1px;text-transform:none;color:#e6dcc6}""",
+    'resaltador': """
+.bloque{left:120px;right:100px;top:680px;align-items:flex-start;text-align:left;gap:2px}
+.ln{font-family:Playfair,serif;font-weight:400;font-size:70px;line-height:1.46;color:#2b2622}
+.ln mark{background:linear-gradient(transparent 8%,#ffe34d 8%,#ffe34d 92%,transparent 92%);padding:0 12px;margin:0 -12px;color:inherit}
+.firma{top:1290px;text-align:right;right:110px;left:auto;font-family:Playfair,serif;font-style:italic;font-weight:400;font-size:40px;letter-spacing:8px;text-transform:none;color:#4a423a}""",
+    'calido_grande': """
+.bloque{left:80px;right:80px;top:380px;align-items:center;text-align:center;gap:4px}
+.ln{font-family:Playfair,serif;font-weight:700;font-size:66px;line-height:1.22;color:#fff6e6;text-shadow:0 3px 22px rgba(0,0,0,.45)}
+.ln em{font-style:italic;color:#ffc866}
+.firma{top:1572px;color:#f6dcb4}""",
+    'debate': """
+.caja{position:absolute;left:60px;right:60px;top:1000px;background:#000;padding:46px 40px 46px;text-align:center;font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.2;color:#fff;text-transform:uppercase}
+.caja .am{color:#ffe11a}
+.caja svg{display:inline-block;vertical-align:-6px;margin-right:12px}
+.ops{position:absolute;left:60px;right:60px;top:1428px;display:flex;gap:18px;justify-content:center}
+.ops span{background:#ffe11a;color:#000;font-family:Montserrat,sans-serif;font-weight:800;font-size:44px;padding:14px 38px;border-radius:14px}
+.firma{top:1565px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8)}""",
+}
+
+TRIANGULO = ('<svg width="58" height="52" viewBox="0 0 58 52"><path d="M29 3 L55 49 H3 Z" fill="#ffe11a" stroke="#ffe11a" stroke-width="4" stroke-linejoin="round"/>'
+             '<rect x="26" y="19" width="6" height="16" fill="#000"/><rect x="26" y="39" width="6" height="6" fill="#000"/></svg>')
+
+
+def escena_html(p):
+    e = p['escena']
+    if e.startswith('foto:'):
+        ruta = os.path.join(RAIZ, e[5:])
+        return (f'<div class="escena"><img src="file://{ruta}" style="position:absolute;left:0;top:0;width:{W}px;height:{H}px;object-fit:cover;filter:blur(44px) brightness(.42)">'
+                f'<img src="file://{ruta}" style="position:absolute;left:0;top:285px;width:{W}px;height:1350px;object-fit:cover">'
+                f'<div style="position:absolute;left:0;top:285px;width:{W}px;height:1350px;background:linear-gradient(rgba(0,0,0,0) 35%,rgba(0,0,0,.55))"></div></div>')
+    return f'<div class="escena">{escenas.ESCENAS[e]()}</div>'
+
+
+def pagina(p):
+    pl = p['plantilla']
+    firma = p.get('firma', 'Esencia de Hoy')
+    tiza = ('<svg width="0" height="0" style="position:absolute"><filter id="tiza"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="2" result="n"/>'
+            '<feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/></filter></svg>') if pl == 'tiza' else ''
+    if pl == 'debate':
+        am = p['lineas'][0]
+        cuerpo = (f'<div class="l caja">{TRIANGULO}{am}</div>'
+                  f'<div class="l ops">' + ''.join(f'<span>{o}</span>' for o in p['opciones']) + '</div>')
+    else:
+        cuerpo = '<div class="bloque">' + ''.join(f'<div class="l ln">{t}</div>' for t in p['lineas']) + '</div>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css_base()}{PLANTILLAS[pl]}</style></head><body>'
+            f'{tiza}{escena_html(p)}<div class="txt">{cuerpo}<div class="l firma"><span>{firma}</span></div></div></body></html>')
+
+
+def tiempos(p):
+    """(selector, segundo) de cada capa, en orden de aparición."""
+    if p['plantilla'] == 'debate':
+        return [('.caja', 0.5), ('.ops', 3.6), ('.firma', 5.6)]
+    n = len(p['lineas'])
+    esp = float(p.get('espacio', 1.45 if n <= 4 else 1.25))
+    res = [(f'.bloque .l:nth-child({i + 1})', 0.5 + esp * i) for i in range(n)]
+    return res + [('.firma', 0.5 + esp * (n - 1) + 1.7)]
+
+
+def render(p, trabajo):
+    ruta = os.path.join(trabajo, p['id'] + '.html')
+    open(ruta, 'w', encoding='utf-8').write(pagina(p))
+    capas, out = tiempos(p), []
+    with sync_playwright() as pw:
+        nav = pw.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        pag = nav.new_page(viewport={'width': W, 'height': H}, device_scale_factor=1)
+        pag.goto('file://' + ruta)
+        pag.evaluate('document.fonts.ready')
+        pag.wait_for_timeout(500)
+        base = os.path.join(trabajo, p['id'] + '_base.png')
+        pag.screenshot(path=base)
+        for k, (sel, t) in enumerate(capas):
+            pag.evaluate("""([sel])=>{document.documentElement.classList.add('solo');
+              document.querySelectorAll('.l').forEach(e=>e.style.setProperty('visibility','hidden','important'));
+              document.querySelectorAll(sel).forEach(e=>e.style.setProperty('visibility','visible','important'));}""", [sel])
+            png = os.path.join(trabajo, f'{p["id"]}_capa{k:02d}.png')
+            pag.screenshot(path=png, omit_background=True)
+            out.append((png, t))
+        nav.close()
+    return base, out
+
+
+def main():
+    salida = os.path.abspath(sys.argv[1])
+    todas = json.load(open(PIEZAS, encoding='utf-8'))
+    ids = sys.argv[2:] or [x['id'] for x in todas]
+    for p in todas:
+        if p['id'] not in ids:
+            continue
+        carpeta = os.path.join(salida, p['id'])
+        os.makedirs(carpeta, exist_ok=True)
+        with tempfile.TemporaryDirectory() as trabajo:
+            base, capas = render(p, trabajo)
+            dur = capas[-1][1] + 3.4
+            sonidos = [t for sel, t in capas if sel != '.firma']
+            modo, semilla = p.get('audio', ['nostalgia', 40])
+            wav = audio_citas.audio(dur, sonidos, os.path.join(trabajo, p['id']), modo, semilla)
+            BC.componer_video(base, capas, dur, wav, os.path.join(carpeta, 'reel.mp4.parte.mp4'))
+            BC.estatica(base, capas, os.path.join(carpeta, 'story.jpg'))
+        os.replace(os.path.join(carpeta, 'reel.mp4.parte.mp4'), os.path.join(carpeta, 'reel.mp4'))
+        st = Image.open(os.path.join(carpeta, 'story.jpg')).convert('RGB')
+        st.crop((0, 285, W, 285 + 1350)).save(os.path.join(carpeta, 'post.jpg'), quality=92)
+        st.save(os.path.join(carpeta, 'cover.jpg'), quality=90)
+        print('ok', p['id'], f'{dur:.1f} s', p['plantilla'], flush=True)
+
+
+if __name__ == '__main__':
+    main()

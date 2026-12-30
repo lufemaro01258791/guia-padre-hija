@@ -48,3 +48,17 @@ jobs:
           git diff --cached --quiet || git commit -m "Guardar métricas Esencia de hoy"
           git pull --rebase origin main
           git push
+      - name: Aprender de los resultados (informe todos los días)
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python automatizacion/aprender.py
+      - name: Guardar el informe de resultados
+        run: |
+          git config user.name "aprender-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contenido/resultados/
+          git diff --cached --quiet || git commit -m "Informe de resultados"
+          git pull --rebase origin main
+          git push
