@@ -1,4 +1,5 @@
 name: Imagen orgánica diaria - Esencia de hoy
+# Prueba de generación manual habilitada
 on:
   schedule:
     # 20:20 hora Colombia (UTC-5) = 01:20 UTC del día siguiente
