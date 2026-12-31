@@ -1,10 +1,6 @@
 name: Publicar Esencia de hoy
 on:
-  schedule:
-    - cron: '35 7,12,16 * * *' # 07:35, 12:35 y 16:35 America/Bogota
-      timezone: "America/Bogota"
-    - cron: '5 19 * * *' # 19:05 America/Bogota
-      timezone: "America/Bogota"
+  # Se conserva manual para pruebas; no publicar desde el calendario vacío contenido/esencia/calendario.json.
   workflow_dispatch:
 permissions:
   contents: write
