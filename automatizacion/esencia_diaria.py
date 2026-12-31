@@ -1,30 +1,26 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Tres piezas orgánicas al día para Esencia de Hoy (6:00, 12:00 y 20:20, hora Colombia), hechas con la clave de OpenAI de Luis.
+"""Tres piezas orgánicas al día para Esencia de Hoy (6:00, 12:00 y 20:20, hora Colombia), SIN claves ni pagos.
 
-Fases (las corre .github/workflows/esencia-imagen-diaria.yml):
-  crear <carpeta>     llena los espacios vacíos de mañana y pasado mañana (y lo que quede de hoy con --hoy):
-                      aprende de los resultados -> escribe las frases -> pide la ilustración SIN letras -> pone las letras
-                      por código (anuncios/estilo-referencias/desde_ilustracion.py) -> revisa la imagen -> la deja en la carpeta.
-  integrar <carpeta>  pasa lo creado al calendario (Facebook e Instagram) y a la cola de TikTok. Se puede repetir sin duplicar.
+Quién hace qué (decisión de Luis, 30 dic 2026: nada de OpenAI ni Gemini):
+  - Claude (tarea programada diaria): lee resultados, escribe las frases, MIRA las ilustraciones y escoge.
+  - GitHub («Ilustraciones gratis»): dibuja con un modelo abierto (licencia Apache 2.0) en su propio computador.
+  - Este programa: valida textos, pone las letras, arma el video y agenda.
 
-Se prepara con anticipación porque el reloj de GitHub puede atrasarse varias horas; quien publica a la hora exacta es
-«Publicar contenido» (FB e IG) y Buffer (TikTok). Toda llamada tiene tiempo límite: nunca se queda colgado.
-Las imágenes de referencia de Luis no están aquí (repositorio público): se usa lo aprendido de ellas, en contenido/referencias/MOLDES.md.
+Uso (siempre desde la raíz del repositorio):
+  plan                               espacios libres, lo aprendido, molde/tema de cada espacio y frases ya usadas
+  pedir <textos.json>                valida y guarda en pedidos.json (al subirlo, GitHub dibuja 2 opciones por pieza)
+  armar <carpeta> <eleccion.json>    {"D2701021": 1, "D2701022": 0}: 1 o 2 = opción escogida; 0 = ninguna sirve (libera el espacio)
+  integrar <carpeta>                 pasa lo armado al calendario (FB e IG) y a la cola de TikTok; se puede repetir sin duplicar
 """
-import base64
 import datetime as dt
 import difflib
 import json
-import os
 import random
 import re
 import shutil
 import subprocess
 import sys
-import time
-import urllib.error
-import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -37,11 +33,11 @@ CAL, COLA = RAIZ / 'contenido/calendario.json', RAIZ / 'contenido/tiktok-cola.js
 DIARIAS = RAIZ / 'contenido/referencias/diarias.json'
 RES, MEDIA = RAIZ / 'contenido/resultados', RAIZ / 'contenido/media'
 HORAS = ['06:00', '12:00', '20:20']
-DIAS_ADELANTE = 2
+DIAS_ADELANTE = 3
 DIAS_GUARDAR_VIDEO = 21
-TEXTO = os.environ.get('OPENAI_TEXT_MODEL') or 'gpt-5.5'
-IMAGENES = [m for m in [os.environ.get('OPENAI_IMAGE_MODEL'), 'gpt-image-2.6-flare', 'gpt-image-2.5-flare', 'gpt-image-2'] if m]
-CALIDAD = os.environ.get('OPENAI_IMAGE_QUALITY') or 'high'
+PEDIDOS = RAIZ / 'contenido/referencias/pedidos.json'
+DIBUJOS = RAIZ / 'contenido/referencias/ilustraciones/diarias'
+PAPEL = (247, 232, 205)
 
 MOLDES = {
     'lo que de verdad se recuerda': 'dos tiempos: lo que parece importante / lo que de verdad queda',
@@ -65,69 +61,6 @@ def leer(ruta, defecto):
 
 def guardar(ruta, d):
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-
-
-# ------------------------------------------------------------------ OpenAI
-class SinSaldo(RuntimeError):
-    pass
-
-
-def api(ruta, cuerpo, limite):
-    """Llamada directa con tiempo límite. Reintenta 2 veces solo si el fallo es pasajero."""
-    clave = os.environ.get('OPENAI_API_KEY', '').strip()
-    if not clave:
-        raise SystemExit('::error::Falta el secreto OPENAI_API_KEY en GitHub.')
-    for intento in range(3):
-        try:
-            req = urllib.request.Request('https://api.openai.com/v1/' + ruta, data=json.dumps(cuerpo).encode(),
-                                         headers={'Authorization': 'Bearer ' + clave, 'Content-Type': 'application/json'})
-            with urllib.request.urlopen(req, timeout=limite) as r:
-                return json.loads(r.read())
-        except urllib.error.HTTPError as e:
-            det = e.read().decode(errors='replace')[:500]
-            if 'insufficient_quota' in det or 'billing' in det:
-                raise SinSaldo(det)
-            if e.code not in (429, 500, 502, 503, 504) or intento == 2:
-                raise RuntimeError(f'OpenAI HTTP {e.code}: {det}')
-            log('  fallo pasajero', e.code, '- reintento')
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
-            if intento == 2:
-                raise RuntimeError(f'OpenAI no respondió: {e}')
-            log('  sin respuesta - reintento')
-        time.sleep(15 * (intento + 1))
-
-
-USO = {'texto_ent': 0, 'texto_sal': 0, 'img_ent': 0, 'img_sal': 0}
-
-
-def pedir_json(entrada, nombre, esquema):
-    r = api('responses', {'model': TEXTO, 'input': entrada, 'text': {'format': {
-        'type': 'json_schema', 'name': nombre, 'strict': True, 'schema': esquema}}}, 180)
-    u = r.get('usage') or {}
-    USO['texto_ent'] += u.get('input_tokens', 0)
-    USO['texto_sal'] += u.get('output_tokens', 0)
-    txt = ''.join(c.get('text', '') for o in r.get('output', []) if o.get('type') == 'message' for c in o.get('content', []))
-    return json.loads(txt)
-
-
-def ilustrar(prompt, destino):
-    ultimo = None
-    for modelo in dict.fromkeys(IMAGENES):
-        try:
-            t0 = time.time()
-            r = api('images/generations', {'model': modelo, 'prompt': prompt, 'size': '1024x1280', 'quality': CALIDAD}, 240)
-            destino.write_bytes(base64.b64decode(r['data'][0]['b64_json']))
-            u = r.get('usage') or {}
-            USO['img_ent'] += u.get('input_tokens', 0)
-            USO['img_sal'] += u.get('output_tokens', 0)
-            log(f'  ilustración lista con {modelo} en {time.time() - t0:.0f} s')
-            return
-        except SinSaldo:
-            raise
-        except RuntimeError as e:
-            ultimo = e
-            log(f'  {modelo} no sirvió: {str(e)[:200]}')
-    raise RuntimeError(f'Ningún modelo de imagen respondió: {ultimo}')
 
 
 # ------------------------------------------------------------------ aprender
@@ -190,15 +123,7 @@ def escoger(n, puntaje, historia):
 
 
 # ------------------------------------------------------------------ textos
-def _obj(props):
-    return {'type': 'object', 'properties': props, 'required': list(props), 'additionalProperties': False}
-
-
-S = {'type': 'string'}
-ESQ_PIEZA = _obj({'parte1': S, 'parte2': S, 'acento': S, 'escena': S, 'emoji': S, 'cuerpo': S, 'pregunta': S, 'hashtags': S,
-                  'titulo_tiktok': S, 'objetivo': {'type': 'string', 'enum': OBJETIVOS}, 'hipotesis': S,
-                  'balanza': {'type': 'string', 'enum': ['identidad', 'valor']}})
-ESQ_LOTE = _obj({'piezas': {'type': 'array', 'items': ESQ_PIEZA}})
+CAMPOS = ['parte1', 'parte2', 'acento', 'escena', 'emoji', 'cuerpo', 'pregunta', 'hashtags', 'titulo_tiktok', 'objetivo', 'hipotesis', 'balanza']
 PROHIBIDO = re.compile(r'padre soltero|\$|garant[ií]a|compra|depresi[oó]n|ansiedad|cura\b|trauma', re.I)
 EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2600-\u27BF]')
 
@@ -227,60 +152,10 @@ def defectos(p, plantilla, previas):
     return e
 
 
-def escribir(plan, fechas, resumen, previas):
-    moldes = (RAIZ / 'contenido/referencias/MOLDES.md').read_text(encoding='utf-8')
-    cabeza = moldes[:4200]
-    banco = moldes[moldes.find('## Ángulos para los próximos lotes'):][:2200]
-    pedido = '\n'.join(f"{i + 1}. {fechas[i]} · molde «{x['molde']}» ({MOLDES[x['molde']]}) · tema {x['tema']} · plantilla {x['plantilla']} "
-                       f"(máximo {24 if x['plantilla'] == 'A' else 17} palabras en total; {'personas' if x['plantilla'] == 'A' else 'animales tiernos'} en la escena)"
-                       for i, x in enumerate(plan))
-    base = f"""Eres el director creativo de «Esencia de Hoy», página colombiana sobre familia, crianza, vínculos, límites y calma. Creas imágenes con frase para ganar me gusta, comentarios, guardados, compartidos y seguidores. No vendes nada.
-
-LO QUE HACEN BIEN LAS REFERENCIAS (se copia el molde, jamás frases, personajes ni cuentas):
-{cabeza}
-
-{banco}
-
-RESULTADOS REALES DE LO PUBLICADO:
-{resumen}
-
-FRASES YA USADAS (no repetir ni parafrasear):
-{json.dumps(previas[-70:], ensure_ascii=False)}
-
-ESCRIBE {len(plan)} PIEZAS, en este orden:
-{pedido}
-
-Reglas de la frase: español natural de Colombia, concreta (un gesto, un objeto, una hora del día), sin cursilería ni frase de almanaque; que alguien piense «esto me pasa a mí» y quiera mandársela a otra persona. Se entiende a la primera lectura y suena a como habla la gente: frases cortas con punto, sin punto y coma ni metáforas rebuscadas. Antes de responder piensa 5 opciones por pieza y entrega solo la que más gente reenviaría al grupo de la familia. Ortografía y puntuación perfectas, con ¿ y ¡ de apertura. Trata bien a mamás, papás, abuelos y personas sin hijos según el tema; no hables siempre de paternidad. Sin culpa, sin consejos médicos ni psicológicos, sin cifras, sin religión ni política, sin atribuir a autores. Si la fecha es especial en Colombia (31 de diciembre, 1 de enero, Reyes, regreso al colegio) puedes usarla con naturalidad.
-Campos:
-- parte1: primera mitad de la frase (prepara). parte2: el remate (aparece después en el video). Juntas forman la frase completa.
-- acento: 1 o 2 palabras seguidas copiadas EXACTAS de parte1 o parte2, las que llevan la emoción.
-- escena: EN INGLÉS, 40 a 70 palabras: qué se ve, quiénes (personajes originales, ropa, edades; latinoamericanos si son personas), qué hacen, lugar, luz y un detalle inolvidable. Que se entienda en un segundo y cuente lo mismo que la frase. Varía lugares, horas y personajes. Sin letreros, libros con letras, pantallas ni marcas.
-- emoji: uno solo. cuerpo: 2 a 4 frases cortas o 3 pasos numerados en líneas aparte, útiles, sin emojis. pregunta: una que se conteste fácil en comentarios, sin emojis.
-- hashtags: 5 o 6 en minúscula, separados por espacio. titulo_tiktok: máximo 60 caracteres, sin emojis.
-- hipotesis: por qué creemos que funcionará, en una frase."""
-    nota = ''
-    for intento in range(3):
-        lote = pedir_json(base + nota, 'lote', ESQ_LOTE)['piezas']
-        fallas = [f'pieza {i + 1}: {d}' for i, p in enumerate(lote[:len(plan)]) for d in
-                  defectos(p, plan[i]['plantilla'], previas + [frase(q) for q in lote[:i]])]
-        if len(lote) < len(plan):
-            fallas.append(f'faltan piezas: se pidieron {len(plan)}')
-        if not fallas:
-            return lote[:len(plan)]
-        log('  textos por corregir:', '; '.join(fallas))
-        nota = '\n\nTU VERSIÓN ANTERIOR FALLÓ. Corrige: ' + '; '.join(fallas) + '\nVersión anterior: ' + json.dumps(lote, ensure_ascii=False)
-    buenas = [None if defectos(p, plan[i]['plantilla'], previas) else p for i, p in enumerate(lote[:len(plan)])]
-    return buenas + [None] * (len(plan) - len(buenas))
-
-
 # ------------------------------------------------------------------ imagen
-ESTILO = ('Hand-painted children\'s storybook illustration: delicate watercolor washes with fine ink linework on warm cream watercolor paper (#F6E7CB), '
-          'expressive faces, tender mood, rich natural detail, soft golden light. Original characters only, no resemblance to any known franchise. '
-          'Vertical 4:5 page. ABSOLUTELY NO text, letters, numbers, signs, signature, watermark, frame or border anywhere. ')
-HOJA = {'A': 'LAYOUT: the entire top 58% of the page is completely EMPTY plain cream paper. The whole scene, including heads and treetops, sits only in the bottom 42% as a WIDE, SHORT landscape band, '
-             'as a vignette with soft irregular watercolor edges and a cream margin on both sides. SCENE: ',
-        'B': 'LAYOUT: the top 30% of the page is completely EMPTY plain cream paper; the scene fills the rest edge to edge and its background dissolves softly upward into the cream paper. '
-             'Characters\' heads stay below 36% of the page height. Animals as main characters. SCENE: '}
+ESTILO = ("Hand-painted children's storybook illustration, delicate watercolor washes with fine ink linework on warm cream watercolor paper, "
+          'expressive tender faces, soft golden light. ')
+HOJA = ' The top 45% of the picture is plain empty cream paper; the scene is a wide soft-edged vignette at the bottom. No text, no letters, no signs.'
 
 
 def limpio(w):
@@ -358,18 +233,23 @@ def acomodar(ruta, f, destino):
     a = np.asarray(im.resize((1080, round(1080 * im.height / im.width)), Image.LANCZOS))[:1350]
     if len(a) < 1350:
         a = np.concatenate([a, np.repeat(a[-1:], 1350 - len(a), axis=0)])
+    # el modelo a veces deja el papel blanco o frío: se lleva al crema cálido de la marca
+    claro = np.median(a[:120].reshape(-1, 3), axis=0)
+    a = np.clip(a * (np.array(PAPEL) / np.maximum(claro, 1)), 0, 255).astype(np.uint8)
     renglones = sum(len(g['lineas']) for g in f['grupos'])
     fin_texto = f['texto_y'] + round(renglones * f['tam'] * f['interlinea'])
     y0, y1 = filas_dibujo(a)
-    if f['plantilla'] == 'B':
+    lados = np.concatenate([a[y0:y1, :14], a[y0:y1, -14:]], axis=1).astype(np.float32)
+    suelto = (np.abs(lados - np.array(PAPEL)).sum(axis=2) > 75).mean() < 0.35     # viñeta con papel a los lados
+    if f['plantilla'] == 'B' and not suelto:
         baja = max(0, min(260, fin_texto + 25 - y0))
         if baja:
             a = np.concatenate([a[:baja][::-1], a[:1350 - baja]])
         Image.fromarray(a).save(destino)
         return
     y0, y1 = filas_dibujo(a, 0, 1080)
-    arriba, abajo = fin_texto + 75, 1252              # debajo del subrayado y encima de las firmas
-    e = min(1.0, (abajo - arriba) / (y1 - y0))
+    arriba, abajo = fin_texto + (75 if f['plantilla'] == 'A' else 40), 1252   # debajo del texto y encima de las firmas
+    e = min(1.0, (abajo - arriba) / (y1 - y0))       # nunca se agranda
     rec = Image.fromarray(a[max(0, y0 - 12):min(1350, y1 + 12)])
     w, h = round(1080 * e), round(rec.height * e)
     rec = np.asarray(rec.resize((w, h), Image.LANCZOS)).astype(np.float32)
@@ -397,40 +277,10 @@ def montar(ilus, f, salida, id_):
                    check=True, timeout=600)
 
 
-ESQ_REV = _obj({'apta': {'type': 'boolean'}, 'problema': S})
-
-
-def revisar(post, p):
-    b = base64.b64encode(post.read_bytes()).decode()
-    return pedir_json([{'role': 'user', 'content': [
-        {'type': 'input_text', 'text': 'Control de calidad antes de publicar. La imagen debe decir exactamente: «' + frase(p) + '» más la firma «Esencia de Hoy» y «Guárdalo y compártelo». '
-         'Marca apta=false SOLO por un defecto claro: cualquier letra de la frase que toque o tape el dibujo, una cabeza o un objeto; texto cortado; otras letras o garabatos de texto dentro del dibujo; '
-         'manos, caras o cuerpos deformes o de más; parecido evidente con un personaje famoso; escena que contradice la frase o resulta inapropiada. Detalles menores no cuentan. problema: en español, breve (vacío si está apta).'},
-        {'type': 'input_image', 'image_url': 'data:image/jpeg;base64,' + b, 'detail': 'high'}]}], 'revision', ESQ_REV)
-
-
-def producir(p, x, id_, salida):
-    """Ilustración + letras + video. Dos intentos; si ninguno pasa la revisión, el espacio queda libre para la próxima corrida."""
-    nota = ''
-    for intento in (1, 2):
-        carpeta = salida / id_
-        shutil.rmtree(carpeta, ignore_errors=True)
-        ilus = salida / f'{id_}-{intento}.png'
-        ilustrar(ESTILO + HOJA[x['plantilla']] + p['escena'] + nota, ilus)
-        montar(ilus, ficha(p, x['plantilla'], random.randint(10, 9999)), salida, id_)
-        r = revisar(carpeta / 'post.jpg', p)
-        if r['apta']:
-            return True
-        log(f'  {id_} intento {intento} no pasó la revisión: {r["problema"]}')
-        nota = ' IMPORTANT, avoid this defect seen in a previous attempt: ' + r['problema']
-    shutil.rmtree(carpeta, ignore_errors=True)
-    return False
-
-
 # ------------------------------------------------------------------ fases
 def espacios(cal, con_hoy):
     ahora = dt.datetime.now(TZ).replace(tzinfo=None)
-    ids = {e['id'] for e in cal}
+    ids = {e['id'] for e in cal} | {p['id'] for p in leer(PEDIDOS, [])}
     libres = []
     for d in range(0 if con_hoy else 1, DIAS_ADELANTE + 1):
         dia = ahora.date() + dt.timedelta(days=d)
@@ -441,41 +291,61 @@ def espacios(cal, con_hoy):
     return libres
 
 
-def crear(salida, con_hoy, tope):
-    salida.mkdir(parents=True, exist_ok=True)
-    cal, historia = leer(CAL, []), leer(DIARIAS, [])
-    libres = espacios(cal, con_hoy)[:tope]
-    if not libres:
-        log('Mañana y pasado mañana ya están llenos. No se gasta nada.')
-        return
+def plan():
+    cal, historia, pedidos = leer(CAL, []), leer(DIARIAS, []), leer(PEDIDOS, [])
+    print('PEDIDOS EN CURSO (ilustraciones listas):')
+    for p in pedidos:
+        print(' ', p['id'], p['fecha'], p['hora'], '|', p['gancho'], '|', [str(x.relative_to(RAIZ)) for x in sorted(DIBUJOS.glob(p['id'] + '-*.jpg'))])
     puntaje, resumen = aprendizaje()
-    log('Lo aprendido:\n' + resumen)
-    previas = [q.get('gancho', '') for q in leer(RAIZ / 'contenido/referencias/piezas.json', [])] + [h['gancho'] for h in historia]
-    plan = escoger(len(libres), puntaje, historia)
-    log(f'Escribiendo {len(libres)} piezas con {TEXTO}...')
-    textos = escribir(plan, [f'{f} {h}' for _, f, h in libres], resumen, previas)
-    listas, faltan = [], []
-    for (id_, fecha, hora), x, p in zip(libres, plan, textos):
-        try:
-            log(f'{id_} ({fecha} {hora}) · {x["molde"]} · {x["tema"]}' + (f' · {frase(p)}' if p else ''))
-            if not p or not producir(p, x, id_, salida):
-                faltan.append(id_)
-                continue
-        except SinSaldo:
-            guardar(salida / 'nuevas.json', listas)
-            raise
-        except Exception as e:  # noqa: BLE001
-            log(f'  {id_} falló: {str(e)[:300]}')
-            faltan.append(id_)
-            continue
-        listas.append(dict(id=id_, molde=x['molde'], tema=x['tema'], plantilla=x['plantilla'], balanza=p['balanza'], objetivo=p['objetivo'],
-                           hipotesis=p['hipotesis'], emoji=p['emoji'], gancho=frase(p), cuerpo=p['cuerpo'], pregunta=p['pregunta'],
-                           hashtags=p['hashtags'], titulo_tiktok=p['titulo_tiktok'], escena=p['escena'], fecha=fecha, hora=hora, hora_tt=hora))
-        guardar(salida / 'nuevas.json', listas)
-    log(f'Listas: {[q["id"] for q in listas]} · pendientes para la próxima corrida: {faltan}')
-    log('Consumo de OpenAI (tokens):', json.dumps(USO))
-    if not listas:
-        raise SystemExit('::error::No quedó lista ninguna imagen; mira los mensajes de arriba.')
+    print('\nLO APRENDIDO:\n' + resumen)
+    libres = espacios(cal, False)
+    pl = escoger(len(libres), puntaje, historia + pedidos)
+    print('\nESPACIOS LIBRES (una pieza para cada uno, en este orden):')
+    for (i, f, h), x in zip(libres, pl):
+        print(f"  {i} {f} {h} | molde «{x['molde']}»: {MOLDES[x['molde']]} | tema {x['tema']} | plantilla {x['plantilla']} "
+              f"(máximo {24 if x['plantilla'] == 'A' else 17} palabras)")
+    print('\nFRASES YA USADAS (no repetir ni parafrasear):')
+    for q in leer(RAIZ / 'contenido/referencias/piezas.json', [])[-30:] + historia[-60:] + pedidos:
+        print('  -', q.get('gancho'))
+
+
+def pedir(ruta):
+    """Cada texto: id, fecha, hora, molde, tema, plantilla (como los dio «plan») + CAMPOS."""
+    nuevos, pedidos = json.loads(Path(ruta).read_text(encoding='utf-8')), leer(PEDIDOS, [])
+    usadas = [q.get('gancho', '') for q in leer(RAIZ / 'contenido/referencias/piezas.json', []) + leer(DIARIAS, []) + pedidos]
+    libres = {i: (f, h) for i, f, h in espacios(leer(CAL, []), False)}
+    fallas = []
+    for p in nuevos:
+        e = [f'falta {c}' for c in ['id', 'molde', 'tema', 'plantilla'] + CAMPOS if not p.get(c)]
+        if not e:
+            if p['id'] not in libres:
+                e.append('ese espacio no está libre')
+            if p['molde'] not in MOLDES or p['tema'] not in TEMAS or p['objetivo'] not in OBJETIVOS or p['plantilla'] not in 'AB' or p['balanza'] not in ('identidad', 'valor'):
+                e.append('molde, tema, objetivo, plantilla o balanza fuera de la lista')
+            e += defectos(p, p['plantilla'], usadas)
+            usadas.append(frase(p))
+        fallas += [f"{p.get('id')}: {x}" for x in e]
+    if fallas:
+        raise SystemExit('NO se guardó. Corrige:\n  ' + '\n  '.join(fallas))
+    for p in nuevos:
+        p['fecha'], p['hora'] = libres[p['id']]
+        p.update(hora_tt=p['hora'], gancho=frase(p), prompt=ESTILO + p['escena'].strip() + HOJA)
+    guardar(PEDIDOS, pedidos + nuevos)
+    print('Pedidas:', [p['id'] for p in nuevos], '· sube el cambio y GitHub las dibuja (unos 40 minutos).')
+
+
+def armar(salida, ruta):
+    salida.mkdir(parents=True, exist_ok=True)
+    eleccion, pedidos = json.loads(Path(ruta).read_text(encoding='utf-8')), {p['id']: p for p in leer(PEDIDOS, [])}
+    listas = []
+    for id_, v in eleccion.items():
+        if v:
+            p = pedidos[id_]
+            montar(DIBUJOS / f'{id_}-{v}.jpg', ficha(p, p['plantilla'], random.randint(10, 9999)), salida, id_)
+            listas.append({k: x for k, x in p.items() if k not in ('prompt', 'parte1', 'parte2', 'acento')})
+    guardar(salida / 'nuevas.json', listas)
+    guardar(salida / 'resueltas.json', list(eleccion))
+    print('Armadas:', [p['id'] for p in listas], '· mira cada', salida / '<ID>/post.jpg', 'antes de integrar.')
 
 
 def integrar(salida):
@@ -504,6 +374,11 @@ def integrar(salida):
     CAL.write_text(json.dumps(cal, ensure_ascii=False, indent=2), encoding='utf-8')
     COLA.write_text(json.dumps(cola, ensure_ascii=False, indent=2), encoding='utf-8')
     guardar(DIARIAS, historia)
+    hechas = set(leer(salida / 'resueltas.json', []))
+    guardar(PEDIDOS, [p for p in leer(PEDIDOS, []) if p['id'] not in hechas])
+    for i in hechas:                              # las opciones ya resueltas no se guardan: la imagen final queda en contenido/media
+        for x in DIBUJOS.glob(f'{i}-*.jpg'):
+            x.unlink()
     # Los videos viejos de esta serie ya salieron: se quitan para no llenar GitHub Pages (tope de 1 GB). La imagen se conserva.
     limite = (dt.datetime.now(TZ).date() - dt.timedelta(days=DIAS_GUARDAR_VIDEO)).isoformat()
     for p in historia:
@@ -514,13 +389,14 @@ def integrar(salida):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3 or sys.argv[1] not in ('crear', 'integrar'):
-        raise SystemExit(__doc__)
-    carpeta = Path(sys.argv[2]).resolve()
-    if sys.argv[1] == 'crear':
-        try:
-            crear(carpeta, '--hoy' in sys.argv, int(os.environ.get('TOPE') or 6))
-        except SinSaldo as e:
-            raise SystemExit('::error::La cuenta de OpenAI se quedó sin saldo. Recarga en platform.openai.com > Billing. Detalle: ' + str(e)[:200])
+    a = sys.argv[1:]
+    if a[:1] == ['plan']:
+        plan()
+    elif a[:1] == ['pedir'] and len(a) == 2:
+        pedir(a[1])
+    elif a[:1] == ['armar'] and len(a) == 3:
+        armar(Path(a[1]).resolve(), a[2])
+    elif a[:1] == ['integrar'] and len(a) == 2:
+        integrar(Path(a[1]).resolve())
     else:
-        integrar(carpeta)
+        raise SystemExit(__doc__)

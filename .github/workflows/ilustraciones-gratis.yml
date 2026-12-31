@@ -1,0 +1,106 @@
+name: Ilustraciones gratis - Esencia de Hoy
+# Dibuja lo que haya en contenido/referencias/pedidos.json con FLUX.2 klein 4B (licencia Apache 2.0), dentro de GitHub.
+# No usa claves, no gasta saldo de nadie. Deja 2 opciones por pieza; Claude las mira, escoge y agenda.
+on:
+  push:
+    branches: [main]
+    paths: ['contenido/referencias/pedidos.json']
+  schedule:
+    - cron: '41 7,15 * * *'   # respaldo: si algo quedó sin dibujar, lo intenta de nuevo
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ilustraciones-gratis
+  cancel-in-progress: false
+env:
+  SD: 5f2e1b0-klein-v1
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json, os
+          d = 'contenido/referencias/'
+          p = json.load(open(d + 'pedidos.json')) if os.path.exists(d + 'pedidos.json') else []
+          print('ids=' + json.dumps([x['id'] for x in p if not all(os.path.exists(f"{d}ilustraciones/diarias/{x['id']}-{v}.jpg") for v in (1, 2))]))
+          P
+  motor:
+    needs: lista
+    if: needs.lista.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - id: c
+        uses: actions/cache@v4
+        with:
+          path: ~/motor
+          key: motor-${{ env.SD }}
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/sd
+          cd /tmp/sd
+          # AVX2 fijo: así el programa guardado sirve en cualquier computador de GitHub
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON > /dev/null
+          cmake --build build -j4 --target sd-cli | tail -2
+          mkdir -p ~/motor && cp build/bin/sd-cli ~/motor/ && ls -la ~/motor
+  dibujar:
+    needs: [lista, motor]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+        opcion: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/motor
+          key: motor-${{ env.SD }}
+          fail-on-cache-miss: true
+      - name: Traer el modelo
+        run: |
+          mkdir -p ~/m && cd ~/m; H=https://huggingface.co; T="curl -sfL --retry 4 --retry-delay 10"
+          $T -o llm.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          $T -o d.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf
+          $T -o vae.safetensors $H/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors
+      - name: Dibujar
+        env:
+          ID: ${{ matrix.id }}
+          OPCION: ${{ matrix.opcion }}
+        run: |
+          pip install -q Pillow
+          python3 - <<'P'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+          from PIL import Image
+          i, v, h = os.environ['ID'], os.environ['OPCION'], Path.home()
+          p = next(x for x in json.load(open('contenido/referencias/pedidos.json')) if x['id'] == i)
+          semilla = int(hashlib.sha256((i + v + p['prompt']).encode()).hexdigest(), 16) % 10**9
+          subprocess.run([str(h / 'motor/sd-cli'), '--diffusion-model', str(h / 'm/d.gguf'), '--vae', str(h / 'm/vae.safetensors'), '--llm', str(h / 'm/llm.gguf'),
+                          '--cfg-scale', '1.0', '--steps', '4', '-W', '832', '-H', '1040', '--diffusion-fa', '--vae-tiling', '-t', '4',
+                          '-s', str(semilla), '-p', p['prompt'], '-o', '/tmp/o.png'], check=True, timeout=4800, stdout=subprocess.DEVNULL)
+          d = Path('contenido/referencias/ilustraciones/diarias'); d.mkdir(parents=True, exist_ok=True)
+          Image.open('/tmp/o.png').convert('RGB').save(d / f'{i}-{v}.jpg', quality=93)
+          P
+      - name: Guardar
+        env:
+          F: contenido/referencias/ilustraciones/diarias/${{ matrix.id }}-${{ matrix.opcion }}.jpg
+        run: |
+          cp "$F" /tmp/f.jpg
+          git config user.name "ilustrador-gratis"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q --depth 1 origin main && git reset -q --hard origin/main
+            mkdir -p "$(dirname "$F")" && cp /tmp/f.jpg "$F" && git add "$F"
+            git diff --cached --quiet && exit 0
+            git commit -qm "Ilustración ${{ matrix.id }} opción ${{ matrix.opcion }}" && git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done; exit 1

@@ -6,7 +6,7 @@ Creada el 29 dic 2026 por pedido de Luis: «yo solo sigo subiendo referencia y t
 | Qué | Cómo | Cuándo |
 |---|---|---|
 | Publicar en Facebook e Instagram | Action «Publicar contenido» lee `contenido/calendario.json` y `contenido/estado.json` | Cada minuto mientras corre; se relanza sola |
-| **Tres piezas al día (serie «diaria», IDs D+AAMMDD+1/2/3)** | Action «Imagen orgánica diaria» corre `automatizacion/esencia_diaria.py`: aprende de los resultados, escribe la frase y pide la ilustración con la clave de OpenAI de Luis (secreto `OPENAI_API_KEY`), pone las letras por código, revisa la imagen y la deja en `calendario.json` y `tiktok-cola.json` | 6:00, 12:00 y 20:20 en FB, IG y TikTok; se preparan con 1 o 2 días de anticipación (4 intentos al día; si está lleno no gasta) |
+| **Dibujar las ilustraciones de la serie «diaria» (IDs D+AAMMDD+1/2/3)** | Action «Ilustraciones gratis»: dibuja lo que Claude pide en `contenido/referencias/pedidos.json` con un modelo abierto (FLUX.2 klein 4B), sin claves ni pagos; deja 2 opciones en `contenido/referencias/ilustraciones/diarias/` | Al subir pedidos.json (unos 40 minutos) |
 | Responder comentarios sencillos | `automatizacion/responder.py` dentro del mismo bucle | Cada 10 minutos |
 | Medir y aprender | Action «Medir publicaciones» corre `automatizacion/aprender.py`: cifras por pieza en `contenido/resultados/AAAA-MM-DD.json` e informe en `contenido/resultados/informe.md` | Todos los días hacia las 8:00 (hora Colombia) |
 
@@ -22,8 +22,13 @@ GitHub no tiene el acceso a Buffer ni la creatividad para producir piezas nuevas
 2. La cola ordenada por fecha es `contenido/tiktok-cola.json`. Una pieza ya está subida si los primeros 40 caracteres de su `texto` aparecen en una publicación del canal. Se saltan las ya subidas y las que ya pasaron de fecha.
 3. Mientras haya menos de 10 programadas: comprobar que el video responde HTTP 200 (GitHub Pages tarda 1 a 2 minutos tras un push), `upload_asset` con la URL pública, y `create_post` (`schedulingType: automatic`, `mode: customScheduled`, `dueAt` con `-05:00`, `metadata.tiktok.title` con el `titulo`, `isBrandOrganic: true`). Texto exactamente el de la cola, **sin emojis**.
 4. Nunca dejar borradores: o se programa o no se sube.
-5. Vigilar la serie diaria: si para mañana faltan piezas `D…` en `contenido/calendario.json`, mirar la última corrida de «Imagen orgánica diaria» y decírselo a Luis en el cierre (lo más probable es falta de saldo en OpenAI: platform.openai.com > Billing). La clave de Gemini es del plan gratis y no permite imágenes por API (error 429, límite 0): no volver a usarla.
+5. Vigilar la serie diaria: si para mañana faltan piezas `D…` en `contenido/calendario.json`, decirlo en el cierre. **No usar OpenAI ni Gemini por API: Luis no quiere pagar nada aparte de Claude (30 dic 2026).**
 6. Los borradores con fecha a más de 48 horas no se programan todavía: ocuparían los 10 cupos que necesitan las piezas de cada día.
+
+**A2. Serie diaria: 3 imágenes al día, 6:00, 12:00 y 20:20 (tarea programada «Esencia: 3 imágenes al día»):** todo con `automatizacion/esencia_diaria.py`.
+1. `plan` muestra pedidos con ilustración lista, lo aprendido, espacios libres y frases usadas.
+2. Mirar las 2 opciones de cada pedido, escoger, `armar`, mirar cada `post.jpg` y `integrar`. Si ninguna sirve se pone 0 y se vuelve a pedir con otra escena.
+3. Escribir los textos de los espacios libres, `pedir` y subir: GitHub dibuja solo.
 
 **B. Leer resultados (una vez al día como mucho):**
 1. `git pull`. Leer `contenido/resultados/informe.md`. Si falta o tiene más de 2 días: `gh workflow run medir-publicaciones.yml` y esperar el informe (si el proxy no deja lanzarlo, se sigue con lo que haya).
