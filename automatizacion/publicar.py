@@ -118,7 +118,13 @@ def ig_comentario(media_id, texto):
         try:
             return graph(f'{media_id}/comments', dict(message=texto)).get('id')
         except RuntimeError as e:
-            log('  comentario de Instagram aún no disponible:', str(e)[:120])
+            detalle = str(e)
+            # La publicación del contenido ya puede haber salido; no repetir cuatro veces
+            # cuando Meta indica que la app no tiene permiso para comentar en Instagram.
+            if '(#10)' in detalle or 'permission for this action' in detalle.lower():
+                log('  comentario de Instagram omitido: Meta no ha concedido el permiso de comentarios.')
+                return None
+            log('  comentario de Instagram aún no disponible:', detalle[:120])
             time.sleep(15)
     return None
 
