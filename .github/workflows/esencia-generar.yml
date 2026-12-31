@@ -1,7 +1,6 @@
 name: Generar semana Esencia de hoy
 on:
-  schedule:
-    - cron: '0 23 * * 0' # Domingo 18:00 Colombia; prepara la semana siguiente
+  # Flujo experimental/manual. El calendario activo se gestiona desde contenido/referencias.
   workflow_dispatch:
 permissions:
   contents: write
