@@ -6,7 +6,7 @@ Creada el 29 dic 2026 por pedido de Luis: «yo solo sigo subiendo referencia y t
 | Qué | Cómo | Cuándo |
 |---|---|---|
 | Publicar en Facebook e Instagram | Action «Publicar contenido» lee `contenido/calendario.json` y `contenido/estado.json` | Cada minuto mientras corre; se relanza sola |
-| **Dibujar las ilustraciones de la serie «diaria» (IDs D+AAMMDD+1/2/3)** | Action «Ilustraciones gratis»: dibuja lo que Claude pide en `contenido/referencias/pedidos.json` con un modelo abierto (FLUX.2 klein 4B), sin claves ni pagos; deja 2 opciones en `contenido/referencias/ilustraciones/diarias/` | Al subir pedidos.json (unos 40 minutos) |
+| **Dibujar las ilustraciones de la serie «diaria» (IDs D+AAMMDD+1/2/3)** | Action «Ilustraciones gratis»: dibuja lo que Claude pide en `contenido/referencias/pedidos.json` con un modelo abierto (Z-Image Turbo; se comparó con FLUX.2 klein y dibuja más tierno, aunque tarda 25 minutos por imagen), sin claves ni pagos; deja 2 opciones en `contenido/referencias/ilustraciones/diarias/` | Al subir pedidos.json (unos 40 a 60 minutos) |
 | Responder comentarios sencillos | `automatizacion/responder.py` dentro del mismo bucle | Cada 10 minutos |
 | Medir y aprender | Action «Medir publicaciones» corre `automatizacion/aprender.py`: cifras por pieza en `contenido/resultados/AAAA-MM-DD.json` e informe en `contenido/resultados/informe.md` | Todos los días hacia las 8:00 (hora Colombia) |
 

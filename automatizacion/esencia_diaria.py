@@ -331,7 +331,7 @@ def pedir(ruta):
         p['fecha'], p['hora'] = libres[p['id']]
         p.update(hora_tt=p['hora'], gancho=frase(p), prompt=ESTILO + p['escena'].strip() + HOJA)
     guardar(PEDIDOS, pedidos + nuevos)
-    print('Pedidas:', [p['id'] for p in nuevos], '· sube el cambio y GitHub las dibuja (unos 40 minutos).')
+    print('Pedidas:', [p['id'] for p in nuevos], '· sube el cambio y GitHub las dibuja (unos 60 minutos).')
 
 
 def armar(salida, ruta):

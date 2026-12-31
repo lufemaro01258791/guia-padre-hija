@@ -1,5 +1,5 @@
 name: Ilustraciones gratis - Esencia de Hoy
-# Dibuja lo que haya en contenido/referencias/pedidos.json con FLUX.2 klein 4B (licencia Apache 2.0), dentro de GitHub.
+# Dibuja lo que haya en contenido/referencias/pedidos.json con Z-Image Turbo (licencia Apache 2.0), dentro de GitHub.
 # No usa claves, no gasta saldo de nadie. Deja 2 opciones por pieza; Claude las mira, escoge y agenda.
 on:
   push:
@@ -70,8 +70,8 @@ jobs:
         run: |
           mkdir -p ~/m && cd ~/m; H=https://huggingface.co; T="curl -sfL --retry 4 --retry-delay 10"
           $T -o llm.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
-          $T -o d.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf
-          $T -o vae.safetensors $H/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors
+          $T -o d.gguf $H/jayn7/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K_M.gguf
+          $T -o vae.safetensors $H/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
       - name: Dibujar
         env:
           ID: ${{ matrix.id }}
@@ -86,7 +86,7 @@ jobs:
           p = next(x for x in json.load(open('contenido/referencias/pedidos.json')) if x['id'] == i)
           semilla = int(hashlib.sha256((i + v + p['prompt']).encode()).hexdigest(), 16) % 10**9
           subprocess.run([str(h / 'motor/sd-cli'), '--diffusion-model', str(h / 'm/d.gguf'), '--vae', str(h / 'm/vae.safetensors'), '--llm', str(h / 'm/llm.gguf'),
-                          '--cfg-scale', '1.0', '--steps', '4', '-W', '832', '-H', '1040', '--diffusion-fa', '--vae-tiling', '-t', '4',
+                          '--cfg-scale', '1.0', '--steps', '8', '-W', '832', '-H', '1040', '--diffusion-fa', '--vae-tiling', '-t', '4',
                           '-s', str(semilla), '-p', p['prompt'], '-o', '/tmp/o.png'], check=True, timeout=4800, stdout=subprocess.DEVNULL)
           d = Path('contenido/referencias/ilustraciones/diarias'); d.mkdir(parents=True, exist_ok=True)
           Image.open('/tmp/o.png').convert('RGB').save(d / f'{i}-{v}.jpg', quality=93)
