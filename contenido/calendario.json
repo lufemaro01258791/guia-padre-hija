@@ -2058,6 +2058,37 @@
     "whatsapp_estado": "Calma Mental: guía en PDF con 10 ejercicios y 24 tarjetas. $9.000. Escríbeme CALMA y te cuento."
   },
   {
+    "id": "D2701013",
+    "fecha": "2027-01-01",
+    "hora": "20:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · pregunta que divide · limites",
+    "medios": [
+      "contenido/media/D2701013/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701013/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701013",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2701013",
+    "facebook": "🏠 ¿El 1 de enero toca ir donde la familia o vale quedarse en casa sin dar explicaciones?\n\nEnero también empieza con límites pequeños.\nVisitar puede ser amor.\nDescansar también puede ser una forma de cuidarse.\n\n¿Tú eres de ir donde la familia, quedarte en casa o depende?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #limites #crianza #vidafamiliar #calma #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701013",
+    "instagram": "🏠 ¿El 1 de enero toca ir donde la familia o vale quedarse en casa sin dar explicaciones?\n\nEnero también empieza con límites pequeños.\nVisitar puede ser amor.\nDescansar también puede ser una forma de cuidarse.\n\n¿Tú eres de ir donde la familia, quedarte en casa o depende?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #limites #crianza #vidafamiliar #calma #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "¿El 1 de enero toca ir donde la familia o vale quedarse en casa sin dar explicaciones? Enero también empieza con límites pequeños.\nVisitar puede ser amor.\nDescansar también puede ser una forma de cuidarse.",
+    "molde": "pregunta que divide",
+    "tema_ref": "limites",
+    "objetivo": "comentarios",
+    "hipotesis": "Funcionará porque el 1 de enero activa una decisión familiar común y fácil de responder por bandos.",
+    "serie": "diaria"
+  },
+  {
     "id": "V07",
     "fecha": "2027-01-01",
     "hora": "21:00",
