@@ -3,6 +3,10 @@ on:
   schedule:
     # 20:20 hora Colombia (UTC-5) = 01:20 UTC del día siguiente
     - cron: '20 1 * * *'
+  push:
+    paths:
+      - '.github/workflows/esencia-imagen-diaria.yml'
+      - 'automatizacion/esencia_imagen_diaria.py'
   workflow_dispatch:
 permissions:
   contents: write
