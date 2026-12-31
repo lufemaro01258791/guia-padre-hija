@@ -1,0 +1,49 @@
+name: Prueba de modelo gratuito (sin claves, sin publicar)
+on:
+  push:
+    branches: [diag/claves-imagen]
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        modelo: [klein, zimage]
+    steps:
+      - uses: actions/checkout@v4
+      - run: nproc; free -g; df -h /; lscpu | grep -E 'Model name|avx512' | cut -c1-80
+      - name: Compilar
+        run: |
+          git clone -q --depth 1 --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp $RUNNER_TEMP/sd
+          cd $RUNNER_TEMP/sd && cmake -B build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build build -j4 --target sd-cli 2>&1 | tail -3
+      - name: Modelos
+        run: |
+          mkdir -p $RUNNER_TEMP/m && cd $RUNNER_TEMP/m; H=https://huggingface.co
+          curl -sfL -o llm.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          if [ ${{ matrix.modelo }} = klein ]; then
+            curl -sfL -o d.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf
+            curl -sfL -o vae.safetensors $H/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors
+          else
+            curl -sfL -o d.gguf $H/jayn7/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K_M.gguf
+            curl -sfL -o vae.safetensors $H/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
+          fi
+          ls -la
+      - name: Generar
+        run: |
+          mkdir -p salida_prueba; P=4; [ ${{ matrix.modelo }} = zimage ] && P=8
+          E="Hand-painted children's storybook illustration, delicate watercolor washes with fine ink linework on warm cream watercolor paper, expressive tender faces, soft golden light. "
+          n=0; while IFS= read -r s; do n=$((n+1)); a=$(date +%s)
+            $RUNNER_TEMP/sd/build/bin/sd-cli --diffusion-model $RUNNER_TEMP/m/d.gguf --vae $RUNNER_TEMP/m/vae.safetensors --llm $RUNNER_TEMP/m/llm.gguf --cfg-scale 1.0 --steps $P -W 832 -H 1040 --diffusion-fa --vae-tiling -t 4 -s 7$n -p "$E$s" -o salida_prueba/${{ matrix.modelo }}-$n.png 2>&1 | grep -vE '^\s*$' | tail -5
+            echo "IMAGEN $n: $(( $(date +%s)-a )) s"
+          done <<'X'
+          A Colombian father in a blue work shirt and his 8-year-old daughter in a school uniform sit on a sidewalk curb sharing one empanada, both smiling at each other, backpacks beside them, bougainvillea and a yellow bus behind. The top 45% of the picture is plain empty cream paper; the scene is a soft-edged vignette at the bottom. No text.
+          A grandfather capybara tells a story to three baby capybaras under a guava tree by a river at sunset, warm orange sky. The scene fills the page and its top 30% dissolves into plain empty cream paper. No text.
+          X
+      - if: always()
+        run: |
+          git config user.name prueba; git config user.email prueba@users.noreply.github.com
+          git add salida_prueba && git commit -qm "Prueba ${{ matrix.modelo }}" || exit 0
+          for i in 1 2 3 4; do git pull -q --rebase origin diag/claves-imagen; git push -q origin HEAD:diag/claves-imagen && break; sleep 5; done
