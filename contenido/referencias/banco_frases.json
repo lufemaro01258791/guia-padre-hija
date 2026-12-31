@@ -1,0 +1,164 @@
+[
+  {
+    "referencia": "papá e hijo en la colina",
+    "molde": "confesión con humor",
+    "tema": "crianza",
+    "plantilla": "A",
+    "parte1": "Esta tarde le quitamos las rueditas a la bici.",
+    "parte2": "Ella se soltó de mí. Yo todavía voy corriendo detrás.",
+    "acento": "corriendo detrás"
+  },
+  {
+    "referencia": "mamá caracol",
+    "molde": "metáfora animal",
+    "tema": "crianza",
+    "plantilla": "B",
+    "parte1": "Desde que llegaste voy más despacio.",
+    "parte2": "Nunca había visto tanto camino.",
+    "acento": "tanto camino"
+  },
+  {
+    "referencia": "dos personajes al atardecer",
+    "molde": "metáfora animal",
+    "tema": "familia",
+    "plantilla": "B",
+    "parte1": "—¿Tú crees que se acuerda de nosotros?",
+    "parte2": "—Claro. Mira a quién nos está presentando.",
+    "acento": "nos está presentando"
+  },
+  {
+    "referencia": "silla frente al mar",
+    "molde": "confesión con humor",
+    "tema": "calma",
+    "plantilla": "A",
+    "parte1": "«Este fin de semana me desordeno.»",
+    "parte2": "Se durmió a las nueve, con la ventana abierta y feliz.",
+    "acento": "y feliz"
+  },
+  {
+    "referencia": "jardín con rana",
+    "molde": "metáfora con objetos",
+    "tema": "limites",
+    "plantilla": "C",
+    "parte1": "Cada quien sabe cuánta agua necesita su mata.",
+    "parte2": "Por eso no opino de la ajena.",
+    "acento": "no opino"
+  },
+  {
+    "referencia": "futbolista con balón rojo",
+    "molde": "lo que de verdad se recuerda",
+    "tema": "amistad",
+    "plantilla": "A",
+    "parte1": "Perdíamos casi siempre.",
+    "parte2": "Igual contábamos las horas para volver a la cancha.",
+    "acento": "volver a la cancha"
+  },
+  {
+    "referencia": "letra a mano, hija dormida",
+    "molde": "confesión con humor",
+    "tema": "crianza",
+    "plantilla": "A",
+    "parte1": "Ocupa media cama y me quita la almohada.",
+    "parte2": "Ojalá se demore en querer dormir sola.",
+    "acento": "se demore"
+  },
+  {
+    "referencia": "teléfono y reloj antiguos",
+    "molde": "metáfora con objetos",
+    "tema": "abuelos",
+    "plantilla": "C",
+    "parte1": "El teléfono de la abuela ya no suena.",
+    "parte2": "Igual nadie ha sido capaz de quitarlo.",
+    "acento": "nadie ha sido capaz"
+  },
+  {
+    "referencia": "opinión que divide sobre los hijos",
+    "molde": "pregunta que divide",
+    "tema": "crianza",
+    "plantilla": "A",
+    "parte1": "Mi hijo tiende su cama y lava su plato.",
+    "parte2": "No me está ayudando. Es que también vive aquí.",
+    "acento": "también vive aquí"
+  },
+  {
+    "referencia": "cita seria sobre fondo negro",
+    "molde": "metáfora con objetos",
+    "tema": "limites",
+    "plantilla": "C",
+    "parte1": "A quien te falló lo puedes perdonar.",
+    "parte2": "Eso no obliga a devolverle la llave.",
+    "acento": "devolverle la llave"
+  },
+  {
+    "referencia": "ancianos en la banca",
+    "molde": "lo que de verdad se recuerda",
+    "tema": "pareja",
+    "plantilla": "A",
+    "parte1": "Llevan toda la vida juntos",
+    "parte2": "y él todavía le deja el pedazo más grande de torta.",
+    "acento": "todavía le deja"
+  },
+  {
+    "referencia": "infancia en objetos",
+    "molde": "metáfora con objetos",
+    "tema": "autoestima",
+    "plantilla": "C",
+    "parte1": "El trompo se perdió hace años.",
+    "parte2": "El que lo bailaba sigue aquí, esperando el recreo.",
+    "acento": "sigue aquí"
+  },
+  {
+    "referencia": "café al atardecer",
+    "molde": "confesión con humor",
+    "tema": "calma",
+    "plantilla": "C",
+    "parte1": "En enero me iba a organizar.",
+    "parte2": "Ya van tres cafés y una lista nueva.",
+    "acento": "una lista nueva"
+  },
+  {
+    "referencia": "placa con rosa",
+    "molde": "metáfora con objetos",
+    "tema": "autoestima",
+    "plantilla": "C",
+    "parte1": "Se me quebró el plato y lo pegué.",
+    "parte2": "Ahora es el que más cuido.",
+    "acento": "el que más cuido"
+  },
+  {
+    "referencia": "primer plano de una mirada",
+    "molde": "lo que de verdad se recuerda",
+    "tema": "crianza",
+    "plantilla": "A",
+    "parte1": "Me preguntó si siempre voy a estar.",
+    "parte2": "Le dije que hoy sí, y el abrazo duró más.",
+    "acento": "hoy sí"
+  },
+  {
+    "referencia": "mamá e hija de la mano",
+    "molde": "confesión con humor",
+    "tema": "crianza",
+    "plantilla": "A",
+    "parte1": "No es que me falte con quién salir.",
+    "parte2": "Es que con ella hasta el mercado es plan.",
+    "acento": "es plan"
+  },
+  {
+    "referencia": "marco dorado de acuarela",
+    "molde": "consejo para guardar",
+    "tema": "familia",
+    "plantilla": "C",
+    "parte1": "Dile hoy lo que admiras de ella.",
+    "parte2": "Mañana las flores no van a saber explicarlo.",
+    "acento": "Dile hoy"
+  },
+  {
+    "referencia": "tiza sobre piedra",
+    "molde": "metáfora con objetos",
+    "tema": "limites",
+    "plantilla": "C",
+    "parte1": "Dejé de tocar esa puerta.",
+    "parte2": "No fue por rabia. Es que siempre me oyeron.",
+    "acento": "siempre me oyeron"
+  }
+]

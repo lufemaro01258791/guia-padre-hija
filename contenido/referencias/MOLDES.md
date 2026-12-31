@@ -159,3 +159,7 @@ Luis mandó dos láminas de una misma cuenta: una mesa con tierra de la que brot
 
 **Banco de objetos para este estilo:** dos sillas y una sola con cojín, un paraguas remendado, una carta sin abrir, un botón cosido con hilo de otro color, una llave vieja, un hilo que une dos tazas, una vela que prende a otra, zapatos en la puerta, un reloj parado, una cometa guardada.
 
+## Reenvío · 31 dic 2026 (00:57) · 20 referencias que ya estaban trabajadas
+Luis volvió a mandar 20 láminas de los lotes 1, 2, 3 y 5 (R6, R10 a R12, R14 a R23, R25 a R28 y los moldes A y B). No se crean moldes nuevos. Como ahora hay ilustrador en acuarela, se escribieron **18 frases propias nuevas**, una por referencia, en `banco_frases.json`; la serie diaria las usa primero. Sin frase nueva quedaron R14 (gratitud a Dios: la serie no toca religión) y R27 (la flecha: ya está el columpio, Q31).
+Para «dos personajes al atardecer» se usan personajes propios: dos juguetes viejos en una repisa (un oso remendado y un robot de lata) que ven a su dueño, ya adulto, mostrárselos a su hijo. Nunca los de una serie conocida.
+

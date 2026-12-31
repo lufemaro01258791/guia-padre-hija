@@ -333,6 +333,12 @@ def plan():
     for (i, f, h), x in zip(libres, pl):
         print(f"  {i} {f} {h} | molde «{x['molde']}»: {MOLDES[x['molde']]} | tema {x['tema']} | plantilla {x['plantilla']} "
               f"({GUIA[x['plantilla']]}; máximo {TOPES[x['plantilla']]} palabras)")
+    usadas = {q.get('gancho') for q in historia + pedidos}
+    banco = [b for b in leer(RAIZ / 'contenido/referencias/banco_frases.json', []) if frase(b) not in usadas]
+    if banco:
+        print('\nBANCO DE FRASES LISTAS (usar primero, sin dos del mismo tema seguidas; valen con su molde, tema y plantilla):')
+        for b in banco:
+            print(f"  - parte1: {b['parte1']} | parte2: {b['parte2']} | acento: {b['acento']} | {b['molde']} · {b['tema']} · {b['plantilla']} | nació de: {b['referencia']}")
     print('\nFRASES YA USADAS (no repetir ni parafrasear):')
     for q in leer(RAIZ / 'contenido/referencias/piezas.json', [])[-30:] + historia[-60:] + pedidos:
         print('  -', q.get('gancho'))
