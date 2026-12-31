@@ -199,12 +199,15 @@ def partir(palabras, tope):
     return mejor[n][1]
 
 
-def ficha(p, plantilla, semilla):
+def ficha(p, plantilla, semilla, caja=None):
+    """`caja` = (alto, ancho) del hueco real donde va la frase; sin ella se usan las medidas normales de la plantilla."""
     p1, p2 = p['parte1'].split(), p['parte2'].split()
     marca = acentuar(p1 + p2, p['acento'])
     alto, ancho, inter, maxt = (530, 940, 1.12, 88) if plantilla == 'A' else (300, 950, 1.24, 72) if plantilla == 'B' else (520, 640, 1.28, 70)
+    if caja:
+        alto, ancho = caja
     opciones = []
-    for tope in range(13, 34):
+    for tope in range(9 if caja else 13, 34):
         r1, r2 = partir(p1, tope), partir(p2, tope)
         largo = max(len(' '.join(q[i:j])) for q, r in ((p1, r1), (p2, r2)) for i, j in r)
         opciones.append((min(maxt, ancho / (0.53 * largo), alto / (inter * (len(r1) + len(r2)))), -tope, r1, r2))
@@ -236,7 +239,33 @@ def filas_dibujo(a, x0=110, x1=970):
     return (int(filas[0]), int(filas[-1])) if len(filas) else (len(a) // 2, len(a) - 1)
 
 
-def acomodar(ruta, f, destino):
+def hueco(a, rehacer):
+    """Estilo C con el centro ocupado (un tallo, una llama): busca el rectángulo de papel libre donde la letra quede más grande.
+    Devuelve (ficha nueva, x0, x1, y) o None si ni así cabe con letra legible (46 px o más)."""
+    import cv2
+    import numpy as np
+    sucio = np.abs(cv2.GaussianBlur(a, (0, 0), 3).astype(np.float32) - np.array(PAPEL)).sum(axis=2) > 70
+    mejor = None
+    for ancho in range(400, 861, 20):
+        for x0 in range(60, 1020 - ancho + 1, 20):
+            libre = sucio[:, x0 - 20:x0 + ancho + 20].mean(axis=1) < 0.004
+            largo, ini = (0, 0), None
+            for y in range(60, 1180):
+                if libre[y] and ini is None:
+                    ini = y
+                if ini is not None and (not libre[y] or y == 1179):
+                    largo, ini = max(largo, (y - ini, ini)), None
+            if largo[0] < 260:
+                continue
+            f = rehacer((min(520, largo[0] - 50), ancho))
+            nota = f['tam'] - abs(x0 + ancho / 2 - 540) / 40       # letra grande primero; después, cerca del centro
+            if f['tam'] >= 46 and (mejor is None or nota > mejor[0]):
+                alto = round(sum(len(g['lineas']) for g in f['grupos']) * f['tam'] * f['interlinea'])
+                mejor = (nota, f, x0, x0 + ancho, int(largo[1] + (largo[0] - alto) * 0.5))
+    return mejor[1:] if mejor else None
+
+
+def acomodar(ruta, f, destino, rehacer=None):
     """Garantiza que las letras nunca pisen el dibujo: baja o achica la ilustración según el alto real del texto."""
     import cv2
     import numpy as np
@@ -264,8 +293,18 @@ def acomodar(ruta, f, destino):
                 mejor, ini = max(mejor, (y - ini, ini)), None
         alto = fin_texto - f['texto_y']
         if mejor[0] < alto + 50:
+            h = hueco(a, rehacer) if rehacer else None
+            if h:
+                nueva, x0, x1, y = h
+                f.update(nueva, caja_x=[x0, 1080 - x1], texto_y=y)
+                Image.fromarray(a).save(destino)
+                return
             raise SystemExit(f'El dibujo no deja espacio en el centro (hay {mejor[0]} px y se necesitan {alto + 50}): usa la otra opción o 0.')
-        f['texto_y'] = int(mejor[1] + (mejor[0] - alto) * 0.5)
+        # dentro del hueco, la altura donde la frase pisa menos trazos suaves (vapor, humo); a igualdad, la más centrada
+        tinta = np.cumsum(np.concatenate([[0], (banda > 28).mean(axis=1)]))
+        medio = mejor[1] + (mejor[0] - alto) * 0.5
+        f['texto_y'] = int(min(range(mejor[1] + 20, mejor[1] + mejor[0] - alto - 20),
+                               key=lambda y: (tinta[y + alto] - tinta[y]) + abs(y - medio) / 100))
         Image.fromarray(a).save(destino)
         return
     lados = np.concatenate([a[y0:y1, :14], a[y0:y1, -14:]], axis=1).astype(np.float32)
@@ -298,9 +337,9 @@ def acomodar(ruta, f, destino):
     Image.fromarray(np.clip(fondo, 0, 255).astype(np.uint8)).save(destino)
 
 
-def montar(ilus, f, salida, id_):
+def montar(ilus, f, salida, id_, rehacer=None):
     ruta, lista = salida / f'{id_}.ficha.json', salida / f'{id_}.lista.png'
-    acomodar(ilus, f, lista)
+    acomodar(ilus, f, lista, rehacer)
     guardar(ruta, f)
     subprocess.run([sys.executable, str(RAIZ / 'anuncios/estilo-referencias/desde_ilustracion.py'), str(lista), str(salida), id_, str(ruta)],
                    check=True, timeout=600)
@@ -376,7 +415,9 @@ def armar(salida, ruta):
     for id_, v in eleccion.items():
         if v:
             p = pedidos[id_]
-            montar(DIBUJOS / f'{id_}-{v}.jpg', ficha(p, p['plantilla'], random.randint(10, 9999)), salida, id_)
+            semilla = random.randint(10, 9999)
+            montar(DIBUJOS / f'{id_}-{v}.jpg', ficha(p, p['plantilla'], semilla), salida, id_,
+                   lambda caja, p=p, semilla=semilla: ficha(p, p['plantilla'], semilla, caja))
             listas.append({k: x for k, x in p.items() if k not in ('prompt', 'parte1', 'parte2', 'acento')})
     guardar(salida / 'nuevas.json', listas)
     guardar(salida / 'resueltas.json', list(eleccion))

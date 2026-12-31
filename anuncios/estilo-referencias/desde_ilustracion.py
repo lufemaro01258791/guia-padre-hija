@@ -104,6 +104,8 @@ def css(ficha):
         acento = '#B88A3A'
         alin = 'center'
         caja = 'left:60px;right:60px'
+    if ficha.get('caja_x'):              # hueco libre distinto al centro: [margen izquierdo, margen derecho]
+        caja = f"left:{ficha['caja_x'][0]}px;right:{ficha['caja_x'][1]}px"
     return f"""
 @font-face{{font-family:Kalam;font-weight:700;src:url({c}/kalam-latin-700-normal.woff2)}}
 @font-face{{font-family:Playfair;font-weight:400;src:url({a}/playfair-display-latin-400-normal.woff2)}}

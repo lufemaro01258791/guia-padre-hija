@@ -2428,6 +2428,37 @@
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
   },
   {
+    "id": "D2701031",
+    "fecha": "2027-01-03",
+    "hora": "06:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · metáfora con objetos · autoestima",
+    "medios": [
+      "contenido/media/D2701031/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701031/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": null,
+    "enlace_whatsapp": null,
+    "facebook": "🌱 La matera se rompió. La planta no se enteró: siguió buscando la luz.\n\nHay días en que algo se quiebra y uno cree que se acabó.\nPero lo que está vivo no pide permiso para seguir.\nSi hoy vas despacio, igual vas creciendo.\n\n¿Qué cosa se te rompió y al final te hizo crecer?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#reflexion #fortaleza #crecer #amorpropio #seguiradelante #esenciadehoy",
+    "facebook_comentario": "💬 Te leemos aquí abajo. Y si te gustó, sigue Esencia de Hoy: cada día hay una nueva.",
+    "instagram": "🌱 La matera se rompió. La planta no se enteró: siguió buscando la luz.\n\nHay días en que algo se quiebra y uno cree que se acabó.\nPero lo que está vivo no pide permiso para seguir.\nSi hoy vas despacio, igual vas creciendo.\n\n¿Qué cosa se te rompió y al final te hizo crecer?\n\nGuárdala, compártela y sigue Esencia de Hoy para más.\n\n#reflexion #fortaleza #crecer #amorpropio #seguiradelante #esenciadehoy",
+    "instagram_comentario": "💬 Te leemos en los comentarios.",
+    "grupos": null,
+    "whatsapp_estado": "La matera se rompió. La planta no se enteró: siguió buscando la luz. Hay días en que algo se quiebra y uno cree que se acabó.\nPero lo que está vivo no pide permiso para seguir.\nSi hoy vas despacio, igual vas creciendo.",
+    "molde": "metáfora con objetos",
+    "tema_ref": "autoestima",
+    "objetivo": "compartidos",
+    "hipotesis": "Un objeto roto con algo vivo deja que cada quien ponga su propia historia y la mande a alguien que la necesita.",
+    "serie": "diaria"
+  },
+  {
     "id": "Q20",
     "fecha": "2027-01-03",
     "hora": "09:30",
@@ -2456,6 +2487,37 @@
     "tema_ref": "pareja",
     "objetivo": "compartidos",
     "hipotesis": "Una frase sobre el amor que dura, con una pareja de ancianos en acuarela sepia, se comparte (etiquetando a la pareja) más que una cita sin imagen."
+  },
+  {
+    "id": "D2701032",
+    "fecha": "2027-01-03",
+    "hora": "12:00",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · consejo para guardar · amistad",
+    "medios": [
+      "contenido/media/D2701032/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701032/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": null,
+    "enlace_whatsapp": null,
+    "facebook": "💌 Si hoy pensaste en alguien, búscalo. No necesitas motivo. «Me acordé de ti» ya es uno.\n\nA veces esperamos una fecha, una razón o el momento perfecto.\nY del otro lado hay alguien que solo quería saber de ti.\nUn mensaje corto también abraza.\n\n¿A quién le vas a escribir hoy? Etiquétalo aquí.\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#amistad #amigas #cariño #vinculos #reflexion #esenciadehoy",
+    "facebook_comentario": "💬 Te leemos aquí abajo. Y si te gustó, sigue Esencia de Hoy: cada día hay una nueva.",
+    "instagram": "💌 Si hoy pensaste en alguien, búscalo. No necesitas motivo. «Me acordé de ti» ya es uno.\n\nA veces esperamos una fecha, una razón o el momento perfecto.\nY del otro lado hay alguien que solo quería saber de ti.\nUn mensaje corto también abraza.\n\n¿A quién le vas a escribir hoy? Etiquétalo aquí.\n\nGuárdala, compártela y sigue Esencia de Hoy para más.\n\n#amistad #amigas #cariño #vinculos #reflexion #esenciadehoy",
+    "instagram_comentario": "💬 Te leemos en los comentarios.",
+    "grupos": null,
+    "whatsapp_estado": "Si hoy pensaste en alguien, búscalo. No necesitas motivo. «Me acordé de ti» ya es uno. A veces esperamos una fecha, una razón o el momento perfecto.\nY del otro lado hay alguien que solo quería saber de ti.\nUn mensaje corto también abraza.",
+    "molde": "consejo para guardar",
+    "tema_ref": "amistad",
+    "objetivo": "compartidos",
+    "hipotesis": "Da una acción fácil para hoy y la misma imagen sirve de excusa para escribirle a esa persona.",
+    "serie": "diaria"
   },
   {
     "id": "N07",
@@ -2540,6 +2602,37 @@
     "tema_ref": "autoestima",
     "objetivo": "seguidores",
     "hipotesis": "Una metáfora fuerte con frase corta atrae a gente nueva (alcance fuera de los seguidores) más que la frase de crianza."
+  },
+  {
+    "id": "D2701033",
+    "fecha": "2027-01-03",
+    "hora": "20:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · metáfora con objetos · pareja",
+    "medios": [
+      "contenido/media/D2701033/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701033/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": null,
+    "enlace_whatsapp": null,
+    "facebook": "☕ El café se enfría en minutos. El cariño, en todos los «ahora no» que se van juntando.\n\nCasi nunca se apaga de golpe.\nSe va enfriando en las conversaciones que quedaron para después.\nHoy, cuando te hablen, deja lo que tienes en la mano.\n\n¿Qué gesto pequeño mantiene caliente una relación?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#pareja #amor #relaciones #reflexion #vinculos #esenciadehoy",
+    "facebook_comentario": "💬 Te leemos aquí abajo. Y si te gustó, sigue Esencia de Hoy: cada día hay una nueva.",
+    "instagram": "☕ El café se enfría en minutos. El cariño, en todos los «ahora no» que se van juntando.\n\nCasi nunca se apaga de golpe.\nSe va enfriando en las conversaciones que quedaron para después.\nHoy, cuando te hablen, deja lo que tienes en la mano.\n\n¿Qué gesto pequeño mantiene caliente una relación?\n\nGuárdala, compártela y sigue Esencia de Hoy para más.\n\n#pareja #amor #relaciones #reflexion #vinculos #esenciadehoy",
+    "instagram_comentario": "💬 Te leemos en los comentarios.",
+    "grupos": null,
+    "whatsapp_estado": "El café se enfría en minutos. El cariño, en todos los «ahora no» que se van juntando. Casi nunca se apaga de golpe.\nSe va enfriando en las conversaciones que quedaron para después.\nHoy, cuando te hablen, deja lo que tienes en la mano.",
+    "molde": "metáfora con objetos",
+    "tema_ref": "pareja",
+    "objetivo": "compartidos",
+    "hipotesis": "El contraste entre dos tazas iguales se entiende en un segundo y sirve para mandar una indirecta con cariño.",
+    "serie": "diaria"
   },
   {
     "id": "V08",
