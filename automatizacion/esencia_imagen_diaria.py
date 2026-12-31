@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Genera una pieza visual orgánica diaria usando los moldes y resultados de Esencia de Hoy."""
-import base64, datetime as dt, json, os, re
+import base64, datetime as dt, json, os, re, time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont
 from openai import OpenAI
 from google import genai
+from google.genai import types
 ROOT=Path(__file__).resolve().parents[1]
 REF=ROOT/"contenido/referencias"; PIEZAS=REF/"piezas.json"; CAL=ROOT/"contenido/calendario.json"
 MEDIA=ROOT/"contenido/media"; MOLDES=REF/"MOLDES.md"; INFORME=ROOT/"contenido/resultados/informe.md"
@@ -35,7 +36,10 @@ plantilla: editorial_beige, cinematografica, pared_calida o acuarela_marco. obje
 visual_prompt: prompt en inglés para imagen vertical 4:5, fotográfica editorial realista o acuarela premium, sin texto/letras/logos/marcas de agua, con espacio negativo arriba para el titular.
 caption: texto completo para FB e IG con emojis discretos, pregunta y hashtags, sin precio ni venta.
 """
-    r=OpenAI().responses.create(model=MODEL_TEXT,input=prompt)
+    print("ETAPA 1/3: generando texto con OpenAI...", flush=True)
+    t0=time.monotonic()
+    r=OpenAI(timeout=60.0,max_retries=0).responses.create(model=MODEL_TEXT,input=prompt)
+    print(f"OpenAI respondió en {time.monotonic()-t0:.1f}s", flush=True)
     raw=(r.output_text or "").strip().replace(chr(96)*3+"json","").replace(chr(96)*3,"").strip()
     a,b=raw.find("{"),raw.rfind("}")
     if a<0 or b<=a: raise RuntimeError("El modelo de texto no devolvió JSON: "+raw[:500])
@@ -48,9 +52,12 @@ caption: texto completo para FB e IG con emojis discretos, pregunta y hashtags, 
 def generate_image(prompt,path):
     key=os.getenv("GEMINI_API_KEY","").strip()
     if not key: raise RuntimeError("Falta GEMINI_API_KEY en GitHub Secrets.")
-    client=genai.Client(api_key=key)
+    print("ETAPA 2/3: solicitando imagen a Gemini (límite 180 s)...", flush=True)
+    t0=time.monotonic()
+    client=genai.Client(api_key=key,http_options=types.HttpOptions(timeout=180000))
     prompt=("Create a single premium vertical 4:5 editorial image. Professional photographic or watercolor art direction, emotionally truthful, tactile detail, beautiful natural light and refined color grading. Keep the upper 38 percent visually calm for a headline overlay. Absolutely no text, typography, letters, logos, watermark or collage. "+prompt)
     result=client.interactions.create(model=MODEL_IMAGE,input=prompt)
+    print(f"Gemini respondió en {time.monotonic()-t0:.1f}s", flush=True)
     data=getattr(getattr(result,"output_image",None),"data",None)
     if not data:
         for step in getattr(result,"steps",[]) or []:
@@ -94,13 +101,15 @@ def render(im,d,path):
     draw.text(((1080-bw)//2,1284),brand,font=sans,fill=(255,255,255,245))
     im.save(path,"JPEG",quality=94,optimize=True)
 def main():
+    print("ETAPA 0/3: leyendo referencias y calendario...", flush=True)
     today=dt.datetime.now(TZ).date().isoformat(); piezas=load(PIEZAS,[]); cal=load(CAL,[])
     if any(p.get("fecha")==today and p.get("hora")=="20:20" and p.get("campana")=="referencias" for p in cal):
         print("Ya existe una pieza orgánica de referencias para hoy a las 20:20; no se duplica."); return
     moldes=MOLDES.read_text(encoding="utf-8") if MOLDES.exists() else ""
     informe=INFORME.read_text(encoding="utf-8") if INFORME.exists() else ""
-    d=make_copy(piezas,moldes,informe,today); id_=next_id(piezas); folder=MEDIA/id_; folder.mkdir(parents=True,exist_ok=True)
-    image_path=folder/"post.jpg"; im=generate_image(d["visual_prompt"],image_path); render(im,d,image_path)
+    d=make_copy(piezas,moldes,informe,today); print("Texto y concepto listos.", flush=True)
+    id_=next_id(piezas); folder=MEDIA/id_; folder.mkdir(parents=True,exist_ok=True)
+    image_path=folder/"post.jpg"; im=generate_image(d["visual_prompt"],image_path); print("ETAPA 3/3: maquetando imagen y Story...", flush=True); render(im,d,image_path)
     im.resize((1080,1920),Image.Resampling.LANCZOS).save(folder/"story.jpg","JPEG",quality=92,optimize=True)
     piezas.append(dict(id=id_,molde=d["molde"],plantilla=d["plantilla"],escena="imagen original generada con IA",lineas=[d["frase"]],
       audio=["nostalgia",int(today[-2:])],tema=d["tema"],balanza="identidad",objetivo=d["objetivo"],hipotesis=d["hipotesis"],
