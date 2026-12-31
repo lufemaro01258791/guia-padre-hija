@@ -83,3 +83,8 @@ Reglas de producción: el sonido es siempre original (sin canciones de terceros)
 **Objetivos por pieza (uno solo):** comentarios, compartidas, guardados o seguidores. La tasa suma reacciones x1, comentarios x3, guardados x4 y compartidos x5, dividido por el alcance. Cuenta con 48 horas y 300 de alcance.
 
 **Balanza:** las 8 piezas Q son identidad o valor, sin precio. No quitan a la venta su 30 %; suben el lado de valor e identidad.
+
+## 11. Serie diaria: 3 imágenes al día hechas solas (30 dic 2026)
+Pedido de Luis: 6:00, 12:00 y 20:20 todos los días, aprendiendo de los resultados y usando sus propias claves. La crea GitHub con OpenAI (`automatizacion/esencia_diaria.py`); si a esa hora exacta ya hay otra publicación en Facebook e Instagram, sale 20 minutos después.
+- Escoge molde, tema y plantilla según la interacción por alcance de lo publicado (reacciones x1, comentarios x3, guardados x4, compartidos x5; piezas con 48 horas, grupos con 2 piezas y 300 de alcance sumado). Dos de cada tres piezas van a lo que mejor rinde y una prueba algo distinto.
+- Es identidad y valor, sin precio. Los moldes nuevos que mande Luis se anotan en `MOLDES.md` y el programa los lee en la siguiente corrida.

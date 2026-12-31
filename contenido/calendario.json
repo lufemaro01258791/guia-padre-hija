@@ -1428,6 +1428,37 @@
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
   },
   {
+    "id": "D2612311",
+    "fecha": "2026-12-31",
+    "hora": "06:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · confesión con humor · autoestima",
+    "medios": [
+      "contenido/media/D2612311/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2612311/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612311",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2612311",
+    "facebook": "👚 Mi autoestima sobrevivió al jean apretado y al comentario de la tía. Igual me puse la blusa bonita.\n\nA veces la seguridad vuelve en gestos pequeños.\nPonerte lo que te gusta también cuenta.\nHoy no tienes que explicarle tu cuerpo a nadie.\n\n¿Qué prenda te sube el ánimo sin pedir permiso?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#autoestima #familia #findeaño #vidacotidiana #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612311",
+    "instagram": "👚 Mi autoestima sobrevivió al jean apretado y al comentario de la tía. Igual me puse la blusa bonita.\n\nA veces la seguridad vuelve en gestos pequeños.\nPonerte lo que te gusta también cuenta.\nHoy no tienes que explicarle tu cuerpo a nadie.\n\n¿Qué prenda te sube el ánimo sin pedir permiso?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#autoestima #familia #findeaño #vidacotidiana #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Mi autoestima sobrevivió al jean apretado y al comentario de la tía. Igual me puse la blusa bonita. A veces la seguridad vuelve en gestos pequeños.\nPonerte lo que te gusta también cuenta.\nHoy no tienes que explicarle tu cuerpo a nadie.",
+    "molde": "confesión con humor",
+    "tema_ref": "autoestima",
+    "objetivo": "compartidos",
+    "hipotesis": "La confesión con humor baja defensas y hace que muchas personas quieran mandársela a quien vive lo mismo.",
+    "serie": "diaria"
+  },
+  {
     "id": "M07",
     "fecha": "2026-12-31",
     "hora": "07:45",
@@ -1482,6 +1513,37 @@
     "tema_ref": "mascotas",
     "objetivo": "compartidos",
     "hipotesis": "Una frase en la voz del perrito, con dos cachorros que tiemblan, se comparte más que un regaño contra la pólvora, porque quien tiene mascota la reenvía a su familia y sus vecinos."
+  },
+  {
+    "id": "D2612312",
+    "fecha": "2026-12-31",
+    "hora": "12:00",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · metáfora animal · familia",
+    "medios": [
+      "contenido/media/D2612312/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2612312/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612312",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2612312",
+    "facebook": "🐦 Hoy no traje gran cosa. Igual, mi nido me recibió feliz.\n\nNo todos los días se llega con grandes logros.\nA veces basta con volver, abrazar y estar.\nLa familia también se sostiene con migas de tiempo.\n\n¿Qué gesto pequeño te hace sentir en casa?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#familia #hogar #ternura #vinculos #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612312",
+    "instagram": "🐦 Hoy no traje gran cosa. Igual, mi nido me recibió feliz.\n\nNo todos los días se llega con grandes logros.\nA veces basta con volver, abrazar y estar.\nLa familia también se sostiene con migas de tiempo.\n\n¿Qué gesto pequeño te hace sentir en casa?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#familia #hogar #ternura #vinculos #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Hoy no traje gran cosa. Igual, mi nido me recibió feliz. No todos los días se llega con grandes logros.\nA veces basta con volver, abrazar y estar.\nLa familia también se sostiene con migas de tiempo.",
+    "molde": "metáfora animal",
+    "tema_ref": "familia",
+    "objetivo": "compartidos",
+    "hipotesis": "La metáfora animal vuelve tierna una presión cotidiana y facilita compartirla con la familia.",
+    "serie": "diaria"
   },
   {
     "id": "X05",
@@ -1658,6 +1720,37 @@
     "hipotesis": "Una frase de gratitud de fin de año, sin imagen y con resaltador, se guarda y se comparte el 31 de diciembre más que una pieza con escena."
   },
   {
+    "id": "D2612313",
+    "fecha": "2026-12-31",
+    "hora": "20:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · lo que de verdad se recuerda · crianza",
+    "medios": [
+      "contenido/media/D2612313/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2612313/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612313",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2612313",
+    "facebook": "🥟 Uno cree que la infancia guarda los grandes viajes. A veces guarda una empanada compartida en el andén.\n\nNo siempre hay que armar un plan enorme.\nCinco minutos bien puestos también hacen memoria.\nLo cotidiano, cuando tiene presencia, se queda.\n\n¿Qué momento sencillo de tu infancia todavía recuerdas?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#crianza #infancia #familia #recuerdos #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612313",
+    "instagram": "🥟 Uno cree que la infancia guarda los grandes viajes. A veces guarda una empanada compartida en el andén.\n\nNo siempre hay que armar un plan enorme.\nCinco minutos bien puestos también hacen memoria.\nLo cotidiano, cuando tiene presencia, se queda.\n\n¿Qué momento sencillo de tu infancia todavía recuerdas?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#crianza #infancia #familia #recuerdos #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Uno cree que la infancia guarda los grandes viajes. A veces guarda una empanada compartida en el andén. No siempre hay que armar un plan enorme.\nCinco minutos bien puestos también hacen memoria.\nLo cotidiano, cuando tiene presencia, se queda.",
+    "molde": "lo que de verdad se recuerda",
+    "tema_ref": "crianza",
+    "objetivo": "guardados",
+    "hipotesis": "El contraste entre lo grande y lo cotidiano activa nostalgia sin culpa y aumenta guardados.",
+    "serie": "diaria"
+  },
+  {
     "id": "V10",
     "fecha": "2026-12-31",
     "hora": "21:00",
@@ -1708,6 +1801,37 @@
     "instagram_comentario": "",
     "grupos": "Las mejores tardes no se planean: se juegan. 🧩\n\n🎉 ¡Feliz 2027! Que este año tenga más juego y menos prisa.\n\n💬 ¿Cuál fue tu juego favorito de niño? Cuéntalo abajo.",
     "whatsapp_estado": "Guárdalo y compártelo con quien lo necesite. 💛"
+  },
+  {
+    "id": "D2701011",
+    "fecha": "2027-01-01",
+    "hora": "06:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · consejo para guardar · abuelos",
+    "medios": [
+      "contenido/media/D2701011/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701011/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701011",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2701011",
+    "facebook": "💛 Si el abuelo repite la misma historia, pregúntale a qué olía esa tarde.\n\nUna pregunta cambia una historia repetida.\nPuedes pedir detalles: el olor, la ropa, la calle, la comida.\nA veces ahí aparece una memoria nueva.\n\n¿Qué historia repite tu abuelo o tu abuela?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#abuelos #familia #memorias #añonuevo #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701011",
+    "instagram": "💛 Si el abuelo repite la misma historia, pregúntale a qué olía esa tarde.\n\nUna pregunta cambia una historia repetida.\nPuedes pedir detalles: el olor, la ropa, la calle, la comida.\nA veces ahí aparece una memoria nueva.\n\n¿Qué historia repite tu abuelo o tu abuela?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#abuelos #familia #memorias #añonuevo #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "Si el abuelo repite la misma historia, pregúntale a qué olía esa tarde. Una pregunta cambia una historia repetida.\nPuedes pedir detalles: el olor, la ropa, la calle, la comida.\nA veces ahí aparece una memoria nueva.",
+    "molde": "consejo para guardar",
+    "tema_ref": "abuelos",
+    "objetivo": "guardados",
+    "hipotesis": "Es un consejo concreto y fácil de aplicar el 1 de enero, ideal para guardar antes de una visita familiar.",
+    "serie": "diaria"
   },
   {
     "id": "M09",
@@ -1794,6 +1918,37 @@
     "tema_ref": "crianza",
     "objetivo": "compartidos",
     "hipotesis": "Una frase sobre la paciencia con un papá oso que lee «otra vez» a su osita despierta ternura y se comparte con quien también ha leído el mismo cuento mil veces."
+  },
+  {
+    "id": "D2701012",
+    "fecha": "2027-01-01",
+    "hora": "12:00",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Cita · referencia · pregunta que divide · amistad",
+    "medios": [
+      "contenido/media/D2701012/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701012/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701012",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2701012",
+    "facebook": "🤝 ¿Un amigo que nunca escribe, pero aparece cuando lo necesitas, cuenta como buen amigo?\n\nHay amistades de mensajes diarios.\nHay amistades de aparecer en la puerta.\nLa pregunta es qué necesitas tú para sentirte cuidado.\n\n¿Para ti cuenta o no cuenta como buen amigo?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#amistad #vinculos #preguntadeldia #relaciones #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701012",
+    "instagram": "🤝 ¿Un amigo que nunca escribe, pero aparece cuando lo necesitas, cuenta como buen amigo?\n\nHay amistades de mensajes diarios.\nHay amistades de aparecer en la puerta.\nLa pregunta es qué necesitas tú para sentirte cuidado.\n\n¿Para ti cuenta o no cuenta como buen amigo?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#amistad #vinculos #preguntadeldia #relaciones #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "¿Un amigo que nunca escribe, pero aparece cuando lo necesitas, cuenta como buen amigo? Hay amistades de mensajes diarios.\nHay amistades de aparecer en la puerta.\nLa pregunta es qué necesitas tú para sentirte cuidado.",
+    "molde": "pregunta que divide",
+    "tema_ref": "amistad",
+    "objetivo": "comentarios",
+    "hipotesis": "La pregunta obliga a elegir un bando sin atacar a nadie y abre comentarios con experiencias personales.",
+    "serie": "diaria"
   },
   {
     "id": "R13",
@@ -2064,6 +2219,37 @@
     "tema_ref": "limites",
     "objetivo": "guardados",
     "hipotesis": "Una cita limpia sobre límites se guarda más (guardados por alcance) que las piezas con escena."
+  },
+  {
+    "id": "D2701023",
+    "fecha": "2027-01-02",
+    "hora": "20:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · valor propio · calma",
+    "medios": [
+      "contenido/media/D2701023/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701023/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701023",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2701023",
+    "facebook": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701023",
+    "instagram": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "También vale el día en que no pudiste con todo y te acostaste temprano. Descansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.",
+    "molde": "valor propio",
+    "tema_ref": "calma",
+    "objetivo": "seguidores",
+    "hipotesis": "La frase valida el cansancio sin dramatizar y puede atraer seguidores que buscan calma cotidiana.",
+    "serie": "diaria"
   },
   {
     "id": "V14",

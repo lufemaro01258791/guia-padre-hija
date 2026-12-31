@@ -1,14 +1,16 @@
 name: Imagen orgánica diaria - Esencia de hoy
-# Prueba de generación manual habilitada
+# Crea 3 piezas al día (6:00, 12:00 y 20:20 hora Colombia) con la clave de OpenAI y las deja en el calendario
+# con 1 o 2 días de anticipación. «Publicar contenido» las saca a la hora exacta en Facebook e Instagram, y Buffer en TikTok.
 on:
   schedule:
-    # 20:20 hora Colombia (UTC-5) = 01:20 UTC del día siguiente
-    - cron: '20 1 * * *'
-  push:
-    paths:
-      - '.github/workflows/esencia-imagen-diaria.yml'
-      - 'automatizacion/esencia_imagen_diaria.py'
+    # Cuatro oportunidades al día: el reloj de GitHub se atrasa. Si ya está todo lleno, termina sin gastar.
+    - cron: '23 9,14,18,22 * * *'
   workflow_dispatch:
+    inputs:
+      hoy:
+        description: 'true = llenar también lo que falte de hoy'
+        required: false
+        default: 'false'
 permissions:
   contents: write
 concurrency:
@@ -17,34 +19,39 @@ concurrency:
 jobs:
   crear:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Instalar dependencias
+      - name: Instalar herramientas
         run: |
-          python -m pip install --upgrade pip
-          pip install "openai>=1.60.0" "google-genai>=1.0.0" "Pillow>=10.0.0"
-      - name: Crear imagen original y agendar publicación
+          pip install -q playwright numpy Pillow opencv-python-headless
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          google-chrome --version && ffmpeg -version | head -1
+      - name: Crear las piezas
+        id: crear
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_IMAGE_MODEL: gemini-3.1-flash-image
-        run: python -u automatizacion/esencia_imagen_diaria.py
-      - name: Guardar imagen y calendario
+          HOY: ${{ github.event.inputs.hoy }}
         run: |
+          ARGS=""; if [ "$HOY" = "true" ]; then ARGS="--hoy"; fi
+          python -u automatizacion/esencia_diaria.py crear "$RUNNER_TEMP/diaria" $ARGS
+      - name: Guardar en el calendario y en la cola de TikTok
+        if: always() && steps.crear.outcome != 'skipped'
+        run: |
+          [ -s "$RUNNER_TEMP/diaria/nuevas.json" ] || { echo "Nada nuevo que guardar."; exit 0; }
           git config user.name "esencia-organico-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add contenido/referencias/piezas.json contenido/calendario.json contenido/media/
-          if git diff --cached --quiet; then
-            echo "No hay cambios nuevos que guardar."
-            exit 0
-          fi
-          git commit -m "Crear imagen orgánica diaria de Esencia de Hoy"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python automatizacion/esencia_diaria.py integrar "$RUNNER_TEMP/diaria"
+            git add contenido/calendario.json contenido/tiktok-cola.json contenido/referencias/diarias.json contenido/media/
+            git diff --cached --quiet && { echo "Sin cambios."; exit 0; }
+            git commit -q -m "Piezas diarias de Esencia de Hoy"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 4))
+          done
+          echo "::error::No se pudo guardar en el repositorio."; exit 1
