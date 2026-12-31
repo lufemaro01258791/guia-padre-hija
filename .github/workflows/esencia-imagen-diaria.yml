@@ -30,9 +30,9 @@ jobs:
           pip install "openai>=1.60.0" "google-genai>=1.0.0" "Pillow>=10.0.0"
       - name: Crear imagen original y agendar publicación
         env:
-          OPENAI_API_KEY: \${{ secrets.OPENAI_API_KEY }}
-          OPENAI_TEXT_MODEL: \${{ vars.OPENAI_TEXT_MODEL }}
-          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_TEXT_MODEL: ${{ vars.OPENAI_TEXT_MODEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_IMAGE_MODEL: gemini-3.1-flash-image
         run: python automatizacion/esencia_imagen_diaria.py
       - name: Guardar imagen y calendario
