@@ -137,3 +137,25 @@ Luis mandó dos ilustraciones de libro infantil con frase (un papá con su hijo 
 | **Q34** | B | Frase propia sobre la paciencia y el «otra vez»; personajes propios: un papá oso con gafas y bufanda que lee a su osita con moño rojo, con luciérnagas. FB/IG 1 ene 11:00, TikTok 1 ene 11:45. |
 
 No se copió nada de las referencias: ni frases, ni firma, ni logo, ni personajes (el papá con gorra y tatuajes, el niño del casco rojo, la mamá caracol). Las imágenes de Luis no se guardan en el repositorio.
+
+## Lote 6 · 31 dic 2026 (00:51) · dos referencias a lápiz y acuarela con objetos
+Luis mandó dos láminas de una misma cuenta: una mesa con tierra de la que brotan flores junto a un cuaderno, y dos faroles (uno con una rosa marchita y otro con la vela encendida) con un reloj de arena.
+
+**Molde (lo único que se copia), estilo C de la serie diaria, «metáfora con objetos»:**
+1. Sin personas: uno o dos objetos cotidianos cuentan la frase. En la segunda, el contraste entre dos objetos iguales (uno cuidado y otro no) lo dice todo.
+2. Lápiz gris con sombreado y pocos toques de color; el color cae donde está la emoción.
+3. La frase va en el centro, en serifa negra grande, y el dibujo la rodea por abajo y por los lados como un marco.
+4. Frase de 13 a 17 palabras sobre relaciones o salir adelante; primero lo que duele, después el giro.
+5. Firma pequeña.
+
+**Por qué creemos que funciona:** quien la comparte manda un mensaje a alguien sin decirlo de frente; y sin caras, cualquiera se ve ahí.
+
+**Lo que NO se copia:** las frases, la firma, ni sus escenas (tierra con flores, faroles, rosa, reloj de arena).
+
+| Pieza | Frase propia | Prueba |
+|---|---|---|
+| **D2701031** | La matera se rompió y la planta siguió buscando la luz | salir adelante, compartidos |
+| **D2701033** | El café se enfría en minutos; el cariño, en los «ahora no» | pareja, compartidos |
+
+**Banco de objetos para este estilo:** dos sillas y una sola con cojín, un paraguas remendado, una carta sin abrir, un botón cosido con hilo de otro color, una llave vieja, un hilo que une dos tazas, una vela que prende a otra, zapatos en la puerta, un reloj parado, una cometa guardada.
+

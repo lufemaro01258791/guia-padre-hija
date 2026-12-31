@@ -45,6 +45,7 @@ MOLDES = {
     'pregunta que divide': 'una pregunta corta que obliga a elegir un bando con respeto, para comentar',
     'consejo para guardar': 'una frase útil que se puede decir o hacer hoy mismo',
     'valor propio': 'algo bueno de quien la comparte: límites, descanso, empezar tarde',
+    'metáfora con objetos': 'sin personas: uno o dos objetos cotidianos cuentan una verdad sobre vínculos o sobre salir adelante',
     'confesión con humor': 'una verdad cotidiana de familia contada con ternura y gracia',
 }
 TEMAS = ['crianza', 'familia', 'pareja', 'amistad', 'abuelos', 'limites', 'autoestima', 'calma']
@@ -118,7 +119,7 @@ def escoger(n, puntaje, historia):
                 opciones.append((p * random.uniform(0.85, 1.15), m, t))
         _, m, t = max(opciones)
         ult = (historia + elegidos)[-1]['plantilla'] if historia + elegidos else 'B'
-        elegidos.append({'molde': m, 'tema': t, 'plantilla': 'B' if m == 'metáfora animal' else ('A' if ult == 'B' else 'B')})
+        elegidos.append({'molde': m, 'tema': t, 'plantilla': 'B' if m == 'metáfora animal' else 'C' if m == 'metáfora con objetos' else ('A' if ult == 'B' else 'B')})
     return elegidos
 
 
@@ -128,13 +129,18 @@ PROHIBIDO = re.compile(r'padre soltero|\$|garant[ií]a|compra|depresi[oó]n|ansi
 EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2600-\u27BF]')
 
 
+TOPES = {'A': 24, 'B': 17, 'C': 20}
+GUIA = {'A': 'personas, letra a mano arriba', 'B': 'animales, letra con serifa arriba',
+        'C': 'objetos a lápiz y acuarela, SIN personas ni animales protagonistas; la frase va en el centro y el dibujo la rodea por abajo y por los lados'}
+
+
 def frase(p):
     return (p['parte1'].strip() + ' ' + p['parte2'].strip()).strip()
 
 
 def defectos(p, plantilla, previas):
     f, n = frase(p), len(frase(p).split())
-    tope = 24 if plantilla == 'A' else 17
+    tope = TOPES[plantilla]
     e = []
     if not 7 <= n <= tope:
         e.append(f'la frase tiene {n} palabras (debe tener de 7 a {tope})')
@@ -156,6 +162,12 @@ def defectos(p, plantilla, previas):
 ESTILO = ("Hand-painted children's storybook illustration, delicate watercolor washes with fine ink linework on warm cream watercolor paper, "
           'expressive tender faces, soft golden light. ')
 HOJA = ' The top 45% of the picture is plain empty cream paper; the scene is a wide soft-edged vignette at the bottom. No text, no letters, no signs.'
+
+
+ESTILO_C = ('Fine graphite pencil drawing with cross-hatching and delicate muted watercolor touches on ivory textured paper, vintage botanical notebook style, poetic still life, '
+            'mostly gray pencil with a few soft color accents. ')
+HOJA_C = (' COMPOSITION: the objects rest on an old wooden table along the bottom third; slender stems, leaves or smoke climb along the left and right edges. '
+          'The whole center and top of the page is large plain empty ivory paper. No text, no letters, no handwriting, no people.')
 
 
 def limpio(w):
@@ -190,7 +202,7 @@ def partir(palabras, tope):
 def ficha(p, plantilla, semilla):
     p1, p2 = p['parte1'].split(), p['parte2'].split()
     marca = acentuar(p1 + p2, p['acento'])
-    alto, ancho, inter, maxt = (530, 940, 1.12, 88) if plantilla == 'A' else (300, 950, 1.24, 72)
+    alto, ancho, inter, maxt = (530, 940, 1.12, 88) if plantilla == 'A' else (300, 950, 1.24, 72) if plantilla == 'B' else (520, 640, 1.28, 70)
     opciones = []
     for tope in range(13, 34):
         r1, r2 = partir(p1, tope), partir(p2, tope)
@@ -205,11 +217,11 @@ def ficha(p, plantilla, semilla):
     g2 = {'t': t2, 'lineas': renglones(p2, r2, len(p1))}
     if plantilla == 'A':
         g2.update(subrayar=True, subrayar_ancho=400)
-    f = {'plantilla': plantilla, 'tam': int(tam), 'interlinea': inter, 'texto_y': 70, 'desplazar_y': 0, 'fade': 90,
+    f = {'plantilla': 'A' if plantilla == 'A' else 'B', 'centro': plantilla == 'C', 'tam': int(tam), 'interlinea': inter, 'texto_y': 70, 'desplazar_y': 0, 'fade': 90,
          'grupos': [{'t': 0.6, 'lineas': renglones(p1, r1, 0)}, g2],
          'firma_izq': 'Esencia de Hoy', 'firma_der': 'Guárdalo y compártelo', 't_firma': tf,
          'audio': [random.choice(['esperanza', 'nostalgia', 'calido']), semilla], 'cola': 3.6}
-    if plantilla == 'B':
+    if plantilla != 'A':
         f.update(texto_y=70, fade=150, fade_ganancia=2.2)
     return f
 
@@ -239,6 +251,23 @@ def acomodar(ruta, f, destino):
     renglones = sum(len(g['lineas']) for g in f['grupos'])
     fin_texto = f['texto_y'] + round(renglones * f['tam'] * f['interlinea'])
     y0, y1 = filas_dibujo(a)
+    if f.get('centro'):
+        # estilo C: la frase va en el hueco de papel más alto que haya en el centro
+        import cv2 as _cv
+        banda = np.abs(_cv.GaussianBlur(a, (0, 0), 3).astype(np.float32) - np.array(PAPEL)).sum(axis=2)[:, 210:870]
+        libre = (banda > 70).mean(axis=1) < 0.02
+        mejor, ini = (0, 0), None
+        for y in range(60, 1180):
+            if libre[y] and ini is None:
+                ini = y
+            if ini is not None and (not libre[y] or y == 1179):
+                mejor, ini = max(mejor, (y - ini, ini)), None
+        alto = fin_texto - f['texto_y']
+        if mejor[0] < alto + 50:
+            raise SystemExit(f'El dibujo no deja espacio en el centro (hay {mejor[0]} px y se necesitan {alto + 50}): usa la otra opción o 0.')
+        f['texto_y'] = int(mejor[1] + (mejor[0] - alto) * 0.5)
+        Image.fromarray(a).save(destino)
+        return
     lados = np.concatenate([a[y0:y1, :14], a[y0:y1, -14:]], axis=1).astype(np.float32)
     suelto = (np.abs(lados - np.array(PAPEL)).sum(axis=2) > 75).mean() < 0.35     # viñeta con papel a los lados
     if f['plantilla'] == 'B' and not suelto:
@@ -271,8 +300,8 @@ def acomodar(ruta, f, destino):
 
 def montar(ilus, f, salida, id_):
     ruta, lista = salida / f'{id_}.ficha.json', salida / f'{id_}.lista.png'
-    guardar(ruta, f)
     acomodar(ilus, f, lista)
+    guardar(ruta, f)
     subprocess.run([sys.executable, str(RAIZ / 'anuncios/estilo-referencias/desde_ilustracion.py'), str(lista), str(salida), id_, str(ruta)],
                    check=True, timeout=600)
 
@@ -303,7 +332,7 @@ def plan():
     print('\nESPACIOS LIBRES (una pieza para cada uno, en este orden):')
     for (i, f, h), x in zip(libres, pl):
         print(f"  {i} {f} {h} | molde «{x['molde']}»: {MOLDES[x['molde']]} | tema {x['tema']} | plantilla {x['plantilla']} "
-              f"(máximo {24 if x['plantilla'] == 'A' else 17} palabras)")
+              f"({GUIA[x['plantilla']]}; máximo {TOPES[x['plantilla']]} palabras)")
     print('\nFRASES YA USADAS (no repetir ni parafrasear):')
     for q in leer(RAIZ / 'contenido/referencias/piezas.json', [])[-30:] + historia[-60:] + pedidos:
         print('  -', q.get('gancho'))
@@ -320,7 +349,7 @@ def pedir(ruta):
         if not e:
             if p['id'] not in libres:
                 e.append('ese espacio no está libre')
-            if p['molde'] not in MOLDES or p['tema'] not in TEMAS or p['objetivo'] not in OBJETIVOS or p['plantilla'] not in 'AB' or p['balanza'] not in ('identidad', 'valor'):
+            if p['molde'] not in MOLDES or p['tema'] not in TEMAS or p['objetivo'] not in OBJETIVOS or p['plantilla'] not in TOPES or p['balanza'] not in ('identidad', 'valor'):
                 e.append('molde, tema, objetivo, plantilla o balanza fuera de la lista')
             e += defectos(p, p['plantilla'], usadas)
             usadas.append(frase(p))
@@ -329,7 +358,7 @@ def pedir(ruta):
         raise SystemExit('NO se guardó. Corrige:\n  ' + '\n  '.join(fallas))
     for p in nuevos:
         p['fecha'], p['hora'] = libres[p['id']]
-        p.update(hora_tt=p['hora'], gancho=frase(p), prompt=ESTILO + p['escena'].strip() + HOJA)
+        p.update(hora_tt=p['hora'], gancho=frase(p), prompt=(ESTILO_C if p['plantilla'] == 'C' else ESTILO) + p['escena'].strip() + (HOJA_C if p['plantilla'] == 'C' else HOJA))
     guardar(PEDIDOS, pedidos + nuevos)
     print('Pedidas:', [p['id'] for p in nuevos], '· sube el cambio y GitHub las dibuja (unos 60 minutos).')
 
