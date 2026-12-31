@@ -1,9 +1,6 @@
 name: Crear y publicar Reel inmediato - Esencia de hoy
 on:
-  push:
-    paths:
-      - '.github/workflows/esencia-reel-ahora.yml'
-      - 'automatizacion/esencia_reel_ahora.py'
+  # Ejecución manual de prueba; el flujo orgánico activo usa contenido/referencias y publicar.yml.
   workflow_dispatch:
 permissions:
   contents: write
