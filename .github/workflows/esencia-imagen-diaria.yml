@@ -2,9 +2,7 @@ name: Imagen orgánica diaria - Esencia de hoy
 # Crea 3 piezas al día (6:00, 12:00 y 20:20 hora Colombia) con la clave de OpenAI y las deja en el calendario
 # con 1 o 2 días de anticipación. «Publicar contenido» las saca a la hora exacta en Facebook e Instagram, y Buffer en TikTok.
 on:
-  schedule:
-    # Cuatro oportunidades al día: el reloj de GitHub se atrasa. Si ya está todo lleno, termina sin gastar.
-    - cron: '23 9,14,18,22 * * *'
+  # Apagado el 30 dic 2026 por decisión de Luis: no quiere pagar OpenAI. Queda solo manual.
   workflow_dispatch:
     inputs:
       hoy:
