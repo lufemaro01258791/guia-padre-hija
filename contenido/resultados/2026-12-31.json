@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-31T15:25",
+ "hecho": "2026-12-31T16:33",
  "filas": [
   {
    "id": "R01",
@@ -1626,6 +1626,38 @@
    "molde": null,
    "tema": null,
    "objetivo": null,
+   "red": "instagram",
+   "alcance": null,
+   "reacciones": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
+   "id": "Q33",
+   "fecha": "2026-12-31",
+   "hora": "16:30",
+   "formato": "image",
+   "campana": "referencias",
+   "molde": "frase + escena ilustrada en acuarela (adulto y niña mirando el horizonte): letra de mano grande, una palabra de acento y subrayado, escena abajo y firma al pie",
+   "tema": "crianza",
+   "objetivo": "compartidos",
+   "red": "facebook",
+   "alcance": null,
+   "reacciones": 0,
+   "comentarios": 1,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
+   "id": "Q33",
+   "fecha": "2026-12-31",
+   "hora": "16:30",
+   "formato": "image",
+   "campana": "referencias",
+   "molde": "frase + escena ilustrada en acuarela (adulto y niña mirando el horizonte): letra de mano grande, una palabra de acento y subrayado, escena abajo y firma al pie",
+   "tema": "crianza",
+   "objetivo": "compartidos",
    "red": "instagram",
    "alcance": null,
    "reacciones": 0,
