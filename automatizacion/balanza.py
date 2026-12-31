@@ -43,6 +43,8 @@ def main():
     semanas = defaultdict(lambda: defaultdict(int))
 
     for x in json.loads((RAIZ / "contenido/calendario.json").read_text(encoding="utf-8")):
+        if x.get("serie") == "diaria":   # serie de crecimiento: va aparte de la estrategia de ventas
+            continue
         if x["fecha"] >= desde:
             semanas[lunes(x["fecha"])][clase(x)] += 1
 

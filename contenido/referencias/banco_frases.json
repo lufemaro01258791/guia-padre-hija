@@ -160,5 +160,41 @@
     "parte1": "Dejé de tocar esa puerta.",
     "parte2": "No fue por rabia. Es que siempre me oyeron.",
     "acento": "siempre me oyeron"
+  },
+  {
+    "referencia": "gratitud de fin de año",
+    "molde": "valor propio",
+    "tema": "fe",
+    "plantilla": "A",
+    "parte1": "Hubo días en que no entendí nada, Dios.",
+    "parte2": "Hoy miro atrás y veo que nunca caminé solo.",
+    "acento": "nunca caminé solo"
+  },
+  {
+    "referencia": "cita con resaltador",
+    "molde": "metáfora con objetos",
+    "tema": "fe",
+    "plantilla": "C",
+    "parte1": "Pedí que se quitara la tormenta.",
+    "parte2": "Me diste un techo, un café y con quién esperar.",
+    "acento": "con quién esperar"
+  },
+  {
+    "referencia": "futbolista con balón rojo",
+    "molde": "confesión con humor",
+    "tema": "futbol",
+    "plantilla": "A",
+    "parte1": "Dice que no va a sufrir más por ese equipo.",
+    "parte2": "El domingo ya tenía la camiseta puesta.",
+    "acento": "la camiseta puesta"
+  },
+  {
+    "referencia": "cachorros en la ventana",
+    "molde": "metáfora animal",
+    "tema": "mascotas",
+    "plantilla": "B",
+    "parte1": "Te fuiste diez minutos por el pan.",
+    "parte2": "Yo ya estaba celebrando que volviste.",
+    "acento": "celebrando que volviste"
   }
 ]

@@ -88,3 +88,6 @@ Reglas de producción: el sonido es siempre original (sin canciones de terceros)
 Pedido de Luis: 6:00, 12:00 y 20:20 todos los días, aprendiendo de los resultados y sin depender de OpenAI ni Gemini. Claude escribe, revisa y agenda; GitHub dibuja con un modelo abierto. Si a esa hora exacta ya hay otra publicación en Facebook e Instagram, sale 20 minutos después.
 - Escoge molde, tema y plantilla según la interacción por alcance de lo publicado (reacciones x1, comentarios x3, guardados x4, compartidos x5; piezas con 48 horas, grupos con 2 piezas y 300 de alcance sumado). Dos de cada tres piezas van a lo que mejor rinde y una prueba algo distinto.
 - Es identidad y valor, sin precio. Los moldes nuevos que mande Luis se anotan en `MOLDES.md` y el programa los lee en la siguiente corrida.
+- **Va aparte de la venta y la educación de los productos digitales (Luis, 31 dic 2026).** Su única meta es crecer: comentarios, me gusta, compartidos, seguidores y alcance, para poder monetizar las cuentas. No lleva precio, tienda, WhatsApp ni enlaces, y no cuenta en la balanza 70/30.
+- **El tema es libre** (familia, pareja, fe, nostalgia, fútbol, mascotas, trabajo, humor…): manda el resultado. Se prueba variado, se repite con otro ángulo lo que gane y se deja lo que no.
+- Lo que gane aquí en gancho o formato se puede copiar después a la estrategia de ventas, no al revés.

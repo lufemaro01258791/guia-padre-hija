@@ -48,7 +48,7 @@ MOLDES = {
     'metáfora con objetos': 'sin personas: uno o dos objetos cotidianos cuentan una verdad sobre vínculos o sobre salir adelante',
     'confesión con humor': 'una verdad cotidiana de familia contada con ternura y gracia',
 }
-TEMAS = ['crianza', 'familia', 'pareja', 'amistad', 'abuelos', 'limites', 'autoestima', 'calma']
+TEMAS = ['crianza', 'familia', 'pareja', 'amistad', 'abuelos', 'limites', 'autoestima', 'calma', 'fe', 'nostalgia', 'futbol', 'mascotas', 'trabajo', 'humor']
 OBJETIVOS = ['comentarios', 'compartidos', 'guardados', 'seguidores']
 
 
@@ -383,6 +383,18 @@ def armar(salida, ruta):
     print('Armadas:', [p['id'] for p in listas], '· mira cada', salida / '<ID>/post.jpg', 'antes de integrar.')
 
 
+def sin_venta(e, tt=False):
+    """Esta serie es solo para crecer (comentarios, compartidos, seguidores): nada de tienda ni enlaces (Luis, 31 dic 2026)."""
+    if tt:
+        e['texto'] = e['texto'].replace(' Link en el perfil.', '')
+        return e
+    e['instagram'] = e['instagram'].replace(' Link en la bio.', '')
+    e['facebook_comentario'] = '💬 Te leemos aquí abajo. Y si te gustó, sigue Esencia de Hoy: cada día hay una nueva.'
+    e['instagram_comentario'] = '💬 Te leemos en los comentarios.'
+    e['enlace_landing'] = e['enlace_whatsapp'] = None
+    return e
+
+
 def integrar(salida):
     nuevas = leer(salida / 'nuevas.json', [])
     cal, cola, historia = leer(CAL, []), leer(COLA, {'piezas': []}), leer(DIARIAS, [])
@@ -399,9 +411,9 @@ def integrar(salida):
                 t = dt.datetime.strptime(e['hora'], '%H:%M') + dt.timedelta(minutes=20)
                 e['hora'] = t.strftime('%H:%M')
             e['serie'] = 'diaria'
-            cal.append(e)
+            cal.append(sin_venta(e))
         if p['id'] not in ya_tt:
-            cola['piezas'].append(dict(AC.entrada_tiktok(p, p['fecha']), serie='diaria'))
+            cola['piezas'].append(sin_venta(dict(AC.entrada_tiktok(p, p['fecha']), serie='diaria'), True))
         if p['id'] not in ya_h:
             historia.append(p)
     cal.sort(key=lambda e: (e['fecha'], e['hora']))
