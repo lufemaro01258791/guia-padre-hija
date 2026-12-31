@@ -37,6 +37,15 @@
       "serie": "referencias"
     },
     {
+      "id": "D2612303",
+      "dueAt": "2026-12-30T20:20:00-05:00",
+      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/D2701023/reel.mp4",
+      "titulo": "También vale cerrar temprano",
+      "texto": "También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#calma #descanso #limites #valorpropio #esenciadehoy #reflexion",
+      "venta": false,
+      "serie": "diaria"
+    },
+    {
       "id": "D2612311",
       "dueAt": "2026-12-31T06:00:00-05:00",
       "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/D2612311/reel.mp4",
@@ -185,15 +194,6 @@
       "texto": "Poner un límite no es dejar de querer. Es enseñar cómo se quiere bien.\n\nUn «no» dicho con calma también es una forma de cuidar.\n\n¿Te cuesta más poner límites o aceptar los de otros? Guarda esta frase para cuando la necesites.\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#limites #relaciones #autocuidado #reflexiones #reflexion",
       "venta": false,
       "serie": "referencias"
-    },
-    {
-      "id": "D2701023",
-      "dueAt": "2027-01-02T20:20:00-05:00",
-      "video": "https://lufemaro01258791.github.io/guia-padre-hija/contenido/media/D2701023/reel.mp4",
-      "titulo": "También vale cerrar temprano",
-      "texto": "También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nSigue Esencia de Hoy para más. Link en el perfil.\n\n#calma #descanso #limites #valorpropio #esenciadehoy #reflexion",
-      "venta": false,
-      "serie": "diaria"
     },
     {
       "id": "Q23",

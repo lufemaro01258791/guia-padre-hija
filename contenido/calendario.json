@@ -1376,6 +1376,37 @@
     "whatsapp_estado": "Calma Mental: guía en PDF con 10 ejercicios y 24 tarjetas. $9.000. Escríbeme CALMA y te cuento."
   },
   {
+    "id": "D2612303",
+    "fecha": "2026-12-30",
+    "hora": "20:20",
+    "formato": "image",
+    "tema": "R",
+    "oferta": false,
+    "campana": "referencias",
+    "fuente": "Valor · referencia · valor propio · calma",
+    "medios": [
+      "contenido/media/D2701023/post.jpg"
+    ],
+    "portada": null,
+    "whatsapp_estado_medios": [
+      "contenido/media/D2701023/story.jpg"
+    ],
+    "fecha_grupos": null,
+    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612303",
+    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2612303",
+    "facebook": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
+    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2612303",
+    "instagram": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
+    "instagram_comentario": "💬 El enlace está en la biografía.",
+    "grupos": null,
+    "whatsapp_estado": "También vale el día en que no pudiste con todo y te acostaste temprano. Descansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.",
+    "molde": "valor propio",
+    "tema_ref": "calma",
+    "objetivo": "seguidores",
+    "hipotesis": "La frase valida el cansancio sin dramatizar y puede atraer seguidores que buscan calma cotidiana.",
+    "serie": "diaria"
+  },
+  {
     "id": "V13",
     "fecha": "2026-12-30",
     "hora": "21:00",
@@ -2250,37 +2281,6 @@
     "tema_ref": "limites",
     "objetivo": "guardados",
     "hipotesis": "Una cita limpia sobre límites se guarda más (guardados por alcance) que las piezas con escena."
-  },
-  {
-    "id": "D2701023",
-    "fecha": "2027-01-02",
-    "hora": "20:20",
-    "formato": "image",
-    "tema": "R",
-    "oferta": false,
-    "campana": "referencias",
-    "fuente": "Valor · referencia · valor propio · calma",
-    "medios": [
-      "contenido/media/D2701023/post.jpg"
-    ],
-    "portada": null,
-    "whatsapp_estado_medios": [
-      "contenido/media/D2701023/story.jpg"
-    ],
-    "fecha_grupos": null,
-    "enlace_landing": "https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701023",
-    "enlace_whatsapp": "https://wa.me/573117082179?text=Hola%2C%20vi%20una%20publicaci%C3%B3n%20de%20Esencia%20de%20Hoy.%20Ref%3A%20FB-D2701023",
-    "facebook": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nCompártela con alguien que hoy la necesite y sigue Esencia de Hoy para más.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
-    "facebook_comentario": "👉 Más ideas para el día a día en el enlace del perfil: https://lufemaro01258791.github.io/guia-padre-hija/tienda/?o=facebook&utm_source=facebook&utm_medium=organic&utm_campaign=referencias&utm_content=D2701023",
-    "instagram": "🦥 También vale el día en que no pudiste con todo y te acostaste temprano.\n\nDescansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.\n\n¿Qué vas a dejar para mañana sin culpa?\n\nGuárdala, compártela y sigue Esencia de Hoy para más. Link en la bio.\n\n#calma #descanso #limites #valorpropio #esenciadehoy",
-    "instagram_comentario": "💬 El enlace está en la biografía.",
-    "grupos": null,
-    "whatsapp_estado": "También vale el día en que no pudiste con todo y te acostaste temprano. Descansar no borra lo que sí hiciste.\nDejar algo para mañana también puede ser una decisión sana.\nHoy puedes cerrar el día sin ganártelo.",
-    "molde": "valor propio",
-    "tema_ref": "calma",
-    "objetivo": "seguidores",
-    "hipotesis": "La frase valida el cansancio sin dramatizar y puede atraer seguidores que buscan calma cotidiana.",
-    "serie": "diaria"
   },
   {
     "id": "V14",
