@@ -466,6 +466,21 @@
    "guardados": 0
   },
   {
+   "id": "BUF-c651cc3a",
+   "fecha": "2026-12-29",
+   "hora": "14:31",
+   "formato": "video",
+   "campana": "guia",
+   "molde": null,
+   "tema": null,
+   "objetivo": null,
+   "alcance": 141,
+   "reacciones": 3,
+   "comentarios": 1,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
    "id": "BUF-2b301a54",
    "fecha": "2026-12-29",
    "hora": "19:06",
@@ -481,17 +496,32 @@
    "guardados": 0
   },
   {
-   "id": "BUF-c651cc3a",
+   "id": "BUF-06e60678",
    "fecha": "2026-12-29",
-   "hora": "14:31",
+   "hora": "21:32",
    "formato": "video",
-   "campana": "guia",
+   "campana": "calma",
    "molde": null,
    "tema": null,
    "objetivo": null,
-   "alcance": 141,
-   "reacciones": 3,
-   "comentarios": 1,
+   "alcance": 152,
+   "reacciones": 1,
+   "comentarios": 0,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
+   "id": "BUF-40d9e3f0",
+   "fecha": "2026-12-30",
+   "hora": "07:47",
+   "formato": "video",
+   "campana": "calma",
+   "molde": null,
+   "tema": null,
+   "objetivo": null,
+   "alcance": 88,
+   "reacciones": 0,
+   "comentarios": 0,
    "compartidos": 0,
    "guardados": 0
   }
