@@ -1,9 +1,9 @@
-# Informe de resultados (2026-12-31 16:33 hora Colombia)
+# Informe de resultados (2026-12-31 21:24 hora Colombia)
 
 Lo escribe `automatizacion/aprender.py`. Una pieza cuenta cuando tiene 48 horas y 300 de alcance; antes no se concluye nada.
 La tasa suma reacciones x1, comentarios x3, guardados x4 y compartidos x5, dividido por el alcance (en %).
 
-Piezas medidas: 135 filas (referencias: 12). Con datos suficientes: 8 (referencias: 0).
+Piezas medidas: 137 filas (referencias: 12). Con datos suficientes: 8 (referencias: 0).
 
 ## Referencias
 
