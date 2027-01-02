@@ -1,0 +1,278 @@
+{
+ "id": "E02",
+ "tema": "Propósitos de año: por qué se abandonan y qué dice un estudio de habitos (Lally et al., UCL: 96 personas, 84 días; promedio 66 días, rango 18 a 254; un día fallado no importó, la irregularidad sí)",
+ "voz": "alex",
+ "velocidad": 1.26,
+ "pausa_frase": 0.12,
+ "pausa_escena": 0.26,
+ "volumen_musica": "0.2",
+ "beats": [
+  {
+   "escena": "p_hook",
+   "texto": "Nunca empieces así tu propósito de año.",
+   "titulos": [
+    {
+     "en": "Nunca",
+     "texto": "NUNCA ASÍ",
+     "color": "rojo",
+     "dur": 2.2
+    }
+   ],
+   "claves": [
+    "nunca",
+    "así"
+   ]
+  },
+  {
+   "escena": "p_paga",
+   "texto": "Casi todos prometen lo mismo: cambiarlo todo desde hoy.",
+   "titulos": [
+    {
+     "en": "Casi",
+     "texto": "TODO A LA VEZ",
+     "color": "rojo",
+     "dur": 2.4,
+     "tam": 118
+    }
+   ],
+   "claves": [
+    "todo",
+    "hoy"
+   ]
+  },
+  {
+   "escena": "p_mal1",
+   "texto": "Error uno: una meta gigante, como ir al gimnasio todos los días.",
+   "titulos": [
+    {
+     "en": "uno:",
+     "texto": "1. META GIGANTE",
+     "color": "rojo",
+     "dur": 3.0,
+     "tam": 118
+    }
+   ],
+   "claves": [
+    "gigante",
+    "todos"
+   ]
+  },
+  {
+   "escena": "p_mal2",
+   "texto": "Error dos: depender solo de las ganas, que suben y bajan.",
+   "titulos": [
+    {
+     "en": "dos:",
+     "texto": "2. SOLO GANAS",
+     "color": "rojo",
+     "dur": 2.8,
+     "tam": 118
+    }
+   ],
+   "claves": [
+    "ganas",
+    "bajan"
+   ]
+  },
+  {
+   "escena": "p_mal3",
+   "texto": "Error tres: creer que un día fallado lo arruina todo.",
+   "titulos": [
+    {
+     "en": "tres:",
+     "texto": "3. UN DÍA FALLADO\n= FIN",
+     "color": "rojo",
+     "dur": 3.0,
+     "tam": 100
+    }
+   ],
+   "claves": [
+    "fallado",
+    "arruina"
+   ]
+  },
+  {
+   "escena": "p_pregunta",
+   "texto": "¿Suena lógico? Un estudio dice que no.",
+   "titulos": [
+    {
+     "en": "lógico?",
+     "texto": "¿LÓGICO?",
+     "color": "dor",
+     "dur": 2.2
+    }
+   ],
+   "claves": [
+    "distinto",
+    "caro"
+   ]
+  },
+  {
+   "escena": "p_e1",
+   "texto": "Una universidad de Londres siguió a noventa y seis personas durante ochenta y cuatro días.",
+   "titulos": [
+    {
+     "en": "Una",
+     "texto": "96 PERSONAS\n84 DÍAS",
+     "color": "dor",
+     "dur": 3.6,
+     "tam": 110
+    }
+   ],
+   "claves": [
+    "noventa",
+    "ochenta"
+   ]
+  },
+  {
+   "escena": "p_e2",
+   "texto": "El hábito tardó sesenta y seis días en promedio, pero según la persona, entre dieciocho y doscientos cincuenta y cuatro.",
+   "titulos": [
+    {
+     "en": "hábito",
+     "texto": "66 DÍAS\nEN PROMEDIO",
+     "color": "dor",
+     "dur": 3.4,
+     "tam": 104
+    }
+   ],
+   "claves": [
+    "promedio",
+    "dieciocho"
+   ]
+  },
+  {
+   "escena": "p_e3",
+   "texto": "Y fallar un día no importó. Lo que sí importó fue la constancia.",
+   "titulos": [
+    {
+     "en": "Y",
+     "texto": "FALLAR UN DÍA\nNO IMPORTÓ",
+     "color": "ver",
+     "dur": 3.0,
+     "tam": 100
+    }
+   ],
+   "claves": [
+    "fallar",
+    "constancia"
+   ]
+  },
+  {
+   "escena": "p_costo",
+   "texto": "Por eso, rendirse al primer tropiezo es abandonar lo que casi funcionaba.",
+   "titulos": [
+    {
+     "en": "Por",
+     "texto": "RENDIRSE\nA MEDIAS",
+     "color": "rojo",
+     "dur": 3.0,
+     "tam": 116
+    }
+   ],
+   "claves": [
+    "rendirse",
+    "casi"
+   ]
+  },
+  {
+   "escena": "intro",
+   "texto": "La solución tiene cuatro pasos.",
+   "titulos": [
+    {
+     "en": "solución",
+     "texto": "4 PASOS",
+     "color": "ver",
+     "dur": 2.0
+    }
+   ],
+   "claves": [
+    "cuatro"
+   ]
+  },
+  {
+   "escena": "p_s1",
+   "texto": "Uno: elige una sola cosa pequeña.",
+   "titulos": [
+    {
+     "en": "Uno:",
+     "texto": "1. UNA COSA\nPEQUEÑA",
+     "color": "ver",
+     "dur": 2.4,
+     "tam": 108
+    }
+   ],
+   "claves": [
+    "pequeña"
+   ]
+  },
+  {
+   "escena": "p_s2",
+   "texto": "Dos: pégala a algo que ya haces cada día, como el café.",
+   "titulos": [
+    {
+     "en": "Dos:",
+     "texto": "2. PÉGALA A\nTU RUTINA",
+     "color": "ver",
+     "dur": 3.2,
+     "tam": 108
+    }
+   ],
+   "claves": [
+    "pégala",
+    "café"
+   ]
+  },
+  {
+   "escena": "p_s3",
+   "texto": "Tres: si fallas un día, vuelve al siguiente.",
+   "titulos": [
+    {
+     "en": "Tres:",
+     "texto": "3. VUELVE\nAL SIGUIENTE",
+     "color": "ver",
+     "dur": 2.6,
+     "tam": 108
+    }
+   ],
+   "claves": [
+    "vuelve",
+    "siguiente"
+   ]
+  },
+  {
+   "escena": "p_s4",
+   "texto": "Cuatro: dale más de dos meses antes de juzgar.",
+   "titulos": [
+    {
+     "en": "Cuatro:",
+     "texto": "4. DOS MESES\nMÍNIMO",
+     "color": "ver",
+     "dur": 2.6,
+     "tam": 108
+    }
+   ],
+   "claves": [
+    "meses",
+    "juzgar"
+   ]
+  },
+  {
+   "escena": "p_cierre",
+   "texto": "Un propósito pequeño y constante sí se queda.",
+   "titulos": [
+    {
+     "en": "queda.",
+     "texto": "SE QUEDA",
+     "color": "ver",
+     "dur": 1.5
+    }
+   ],
+   "claves": [
+    "pequeño",
+    "constante",
+    "queda"
+   ]
+  }
+ ]
+}

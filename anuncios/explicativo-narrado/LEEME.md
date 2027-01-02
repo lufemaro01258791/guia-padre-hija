@@ -34,9 +34,10 @@ python3 -I hacer_video.py guiones/E02-….json /ruta/NUEVA/salida --audio voz_de
 - Ver el resultado antes de publicar: sacar cuadros cada 2,5 s y mirar una hoja de contacto.
 
 ## Escribir un guion nuevo
+0. **Paso 0 (siempre):** leer los resultados de los 3 últimos videos con voz e investigar qué funciona hoy en Instagram, Facebook y TikTok; elegir un tema con otro ángulo, educativo y no necesariamente de nuestros productos (ver `anuncios/estilo-explicativo/MOLDE-EXPLICATIVO-CICLO.md`, sección 4b).
 1. Partir del esqueleto de `MOLDE-EXPLICATIVO-CICLO.md` (sección 5) y de un **dato real** del producto.
-2. 110 a 130 palabras, frases cortas, números en letras. La última frase debe poder leerse pegada a la primera.
-3. Cada beat usa una escena de `motor.html` (`hook, paga, lista, mal1, mal2, mal3, pregunta, e1, e2, e3, lata, intro, s1, s2, s3, s4, cierre`). Para un tema nuevo se agregan escenas en `motor.html` (funciones `S.nombre`), con los mismos iconos y colores.
+2. 110 a 165 palabras (hasta ~50 s; el video de referencia dura 66 s), frases cortas, números en letras. La última frase debe poder leerse pegada a la primera.
+3. Cada beat usa una escena de `motor.html` (`hook, paga, lista, mal1, mal2, mal3, pregunta, e1, e2, e3, lata, intro, s1, s2, s3, s4, cierre` (postre en vaso) y `p_hook, p_paga, p_mal1, p_mal2, p_mal3, p_pregunta, p_e1, p_e2, p_e3, p_costo, p_s1, p_s2, p_s3, p_s4, p_cierre` (propósitos de año)). Para un tema nuevo se agregan escenas en `motor.html` (funciones `S.nombre`), con los mismos iconos y colores.
 4. Título: `{"en": "<palabra en la que aparece>", "texto": "...", "color": "rojo|dor|ver", "dur": segundos}`.
 
 ## Límites honestos

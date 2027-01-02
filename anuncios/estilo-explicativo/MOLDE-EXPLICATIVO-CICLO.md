@@ -48,6 +48,15 @@ Fuente: reel de referencia que subió Luis el 1 ene 2027 («Nunca estaciones as�
 7. **Lista de pasos numerados en verde** al final: el contenido útil que se guarda.
 8. **Un escenario cultural cálido y reconocible** (calle colorida latina) que da identidad.
 
+## 4b. Paso 0 antes de crear cada video (instrucción permanente de Luis, 2 ene 2027)
+El tema no se elige por gusto: se elige con datos. Antes de escribir el guion:
+1. **Resultados propios.** Leer en `contenido/resultados/` cómo le fue a los 3 últimos videos con voz narrada (E01, E02, E03…): alcance, reacciones, guardados, compartidas y tiempo visto; comparar contra la mediana de los demás videos (48 h o 300 vistas). Lo que duplica la mediana se repite; lo que queda en la mitad dos veces se deja.
+2. **Investigar ahora.** Buscar qué está dando mejores resultados hoy en Instagram, Facebook y TikTok (temas, formatos, duración, gancho). Guardar la nota en `contenido/estrategia/investigacion-tendencias-<fecha>.md`.
+3. **Otro ángulo.** Elegir un tema que esté conectando con lo que la gente quiere aprender, pero con un ángulo distinto al que todos están usando. Siempre educativo. No tiene que ser de nuestros productos: la meta es orgánica (seguidores, me gusta, guardados, compartidas, comentarios).
+4. **Medir.** Cada video entra al calendario con `campana: 'referencias'`, `molde: 'explicativo con voz narrada y ciclo'`, `tema_ref` y `objetivo`, para que `aprender.py` lo compare con los demás moldes.
+
+Ver la primera investigación: `contenido/estrategia/investigacion-tendencias-2027-01-02.md`. Lo que salió de ella: decir el tema en las primeras palabras, títulos con lista numerada, un dato real con fuente en el texto, pregunta para comentar y pedido de guardar y enviar en el texto (no en el audio), un bucle abierto en medio, y temas que sirvan al menos dos semanas.
+
 ## 5. Esqueleto de guion (se llena con otro tema)
 
 ```
