@@ -1,0 +1,268 @@
+{
+  "id": "E01",
+  "tema": "Postres en vaso que no cuajan (datos de contenido/textos.md: hidratar 5 min en agua fría, no hervir, piña/papaya/kiwi frescos, 4 h de nevera)",
+  "voz": "alex",
+  "velocidad": 1.26,
+  "pausa_frase": 0.12,
+  "pausa_escena": 0.26,
+  "beats": [
+    {
+      "escena": "hook",
+      "texto": "Nunca prepares así tu postre en vaso.",
+      "titulos": [
+        {
+          "en": "Nunca",
+          "texto": "NUNCA ASÍ",
+          "color": "rojo",
+          "dur": 2.2
+        }
+      ],
+      "claves": [
+        "nunca",
+        "así"
+      ]
+    },
+    {
+      "escena": "paga",
+      "texto": "Casi todos lo hacen, y la gelatina es la que paga.",
+      "claves": [
+        "gelatina",
+        "paga"
+      ]
+    },
+    {
+      "escena": "lista",
+      "texto": "Esto es lo que hace todo el mundo.",
+      "titulos": [
+        {
+          "en": "todo",
+          "texto": "TODO EL MUNDO",
+          "color": "rojo",
+          "dur": 2.0
+        }
+      ]
+    },
+    {
+      "escena": "mal1",
+      "texto": "Echan la gelatina directo al agua caliente.",
+      "titulos": [
+        {
+          "en": "Echan",
+          "texto": "AGUA CALIENTE",
+          "color": "rojo",
+          "dur": 2.6,
+          "tam": 118
+        }
+      ],
+      "claves": [
+        "caliente"
+      ]
+    },
+    {
+      "escena": "mal2",
+      "texto": "La dejan hervir.",
+      "titulos": [
+        {
+          "en": "hervir",
+          "texto": "HERVOR",
+          "color": "rojo",
+          "dur": 1.6
+        }
+      ],
+      "claves": [
+        "hervir"
+      ]
+    },
+    {
+      "escena": "mal3",
+      "texto": "Y le ponen piña fresca.",
+      "titulos": [
+        {
+          "en": "piña",
+          "texto": "PIÑA FRESCA",
+          "color": "rojo",
+          "dur": 1.8
+        }
+      ],
+      "claves": [
+        "piña",
+        "fresca"
+      ]
+    },
+    {
+      "escena": "pregunta",
+      "texto": "¿Se ve bien? Tiene tres errores, y el último casi nadie lo conoce.",
+      "titulos": [
+        {
+          "en": "tres",
+          "texto": "3 ERRORES",
+          "color": "dor",
+          "dur": 3.4
+        }
+      ],
+      "claves": [
+        "tres",
+        "errores",
+        "último"
+      ]
+    },
+    {
+      "escena": "e1",
+      "texto": "Uno: no la hidrataron. Necesita cinco minutos en agua fría.",
+      "titulos": [
+        {
+          "en": "Uno",
+          "texto": "1. SIN HIDRATAR",
+          "color": "rojo",
+          "dur": 4.0
+        }
+      ],
+      "claves": [
+        "cinco",
+        "minutos"
+      ]
+    },
+    {
+      "escena": "e2",
+      "texto": "Dos: la dejaron hervir, y el hervor le quita fuerza.",
+      "titulos": [
+        {
+          "en": "Dos",
+          "texto": "2. HERVOR",
+          "color": "rojo",
+          "dur": 3.4
+        }
+      ],
+      "claves": [
+        "fuerza"
+      ]
+    },
+    {
+      "escena": "e3",
+      "texto": "Tres: la piña, la papaya y el kiwi frescos tienen enzimas que se comen la gelatina.",
+      "titulos": [
+        {
+          "en": "Tres",
+          "texto": "3. ENZIMAS",
+          "color": "rojo",
+          "dur": 4.6
+        }
+      ],
+      "claves": [
+        "enzimas",
+        "gelatina"
+      ]
+    },
+    {
+      "escena": "lata",
+      "texto": "Cocidos o de lata, sí sirven.",
+      "titulos": [
+        {
+          "en": "sí",
+          "texto": "SÍ SIRVEN",
+          "color": "ver",
+          "dur": 1.8
+        }
+      ],
+      "claves": [
+        "sirven"
+      ]
+    },
+    {
+      "escena": "intro",
+      "texto": "La solución tiene cuatro pasos.",
+      "titulos": [
+        {
+          "en": "solución",
+          "texto": "LA SOLUCIÓN",
+          "color": "ver",
+          "dur": 2.0
+        }
+      ],
+      "claves": [
+        "cuatro"
+      ]
+    },
+    {
+      "escena": "s1",
+      "texto": "Uno: hidrata la gelatina cinco minutos en agua fría.",
+      "titulos": [
+        {
+          "en": "Uno",
+          "texto": "1. HIDRATA",
+          "color": "ver",
+          "dur": 3.4
+        }
+      ],
+      "claves": [
+        "hidrata",
+        "fría"
+      ]
+    },
+    {
+      "escena": "s2",
+      "texto": "Dos: caliéntala sin que hierva.",
+      "titulos": [
+        {
+          "en": "Dos",
+          "texto": "2. SIN HERVIR",
+          "color": "ver",
+          "dur": 2.4
+        }
+      ],
+      "claves": [
+        "hierva"
+      ]
+    },
+    {
+      "escena": "s3",
+      "texto": "Tres: usa la fruta cocida o de lata.",
+      "titulos": [
+        {
+          "en": "Tres",
+          "texto": "3. FRUTA COCIDA",
+          "color": "ver",
+          "dur": 2.6,
+          "tam": 104
+        }
+      ],
+      "claves": [
+        "cocida",
+        "lata"
+      ]
+    },
+    {
+      "escena": "s4",
+      "texto": "Cuatro: mínimo cuatro horas de nevera.",
+      "titulos": [
+        {
+          "en": "Cuatro",
+          "texto": "4. MÍNIMO\n4 HORAS",
+          "color": "ver",
+          "dur": 2.6,
+          "tam": 104
+        }
+      ],
+      "claves": [
+        "horas",
+        "nevera"
+      ]
+    },
+    {
+      "escena": "cierre",
+      "texto": "Con este orden, la gelatina sí cuaja.",
+      "titulos": [
+        {
+          "en": "cuaja.",
+          "texto": "CUAJA",
+          "color": "ver",
+          "dur": 1.5
+        }
+      ],
+      "claves": [
+        "cuaja"
+      ]
+    }
+  ],
+  "volumen_musica": "0.2"
+}

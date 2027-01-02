@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Poppins";font-weight:800;src:url("fuentes/poppins-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-weight:700;src:url("fuentes/poppins-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Lilita";font-weight:400;src:url("fuentes/lilita-one-latin-400-normal.woff2") format("woff2")}
+html,body{margin:0;padding:0;background:#0a1020;overflow:hidden}
+#lienzo{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0a1020}
+#fondo,#escena{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#titulo{position:absolute;left:0;width:1080px;top:150px;text-align:center;font-family:"Lilita",sans-serif;text-transform:uppercase;line-height:1.0;padding:0 50px;box-sizing:border-box;pointer-events:none}
+#sub{position:absolute;left:0;width:1080px;top:1300px;text-align:center;font-family:"Poppins",sans-serif;font-weight:800;font-size:78px;line-height:1.08;color:#fff;padding:0 60px;box-sizing:border-box;-webkit-text-stroke:0;paint-order:stroke fill;letter-spacing:.5px;pointer-events:none}
+#sub span{display:inline-block}
+.num{font-family:"Poppins",sans-serif;font-weight:800}
+</style></head>
+<body><div id="lienzo">
+<svg id="fondo" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg id="escena" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="titulo"></div>
+<div id="sub"></div>
+</div>
+<script>
+"use strict";
+/* ============ utilidades ============ */
+const O = '#0b1220';
+const COL = {rojo:'#ff4d5e', dor:'#ffc93c', ver:'#2be3a0', azul:'#55c7ff', gel:'#ff5c86', gelL:'#ff96b4', agua:'#5cc8ff', crema:'#fff3d6'};
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const ease = {
+  out: t => 1 - Math.pow(1 - t, 3),
+  io: t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
+  back: t => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); }
+};
+const pop = (t, t0, d = .45) => t < t0 ? 0 : ease.back(cl((t - t0) / d));
+const fad = (t, t0, d = .25) => cl((t - t0) / d);
+const lerp = (a, b, k) => a + (b - a) * k;
+function mix(c1, c2, k) {
+  const p = c => [1, 3, 5].map(i => parseInt(c.substr(i, 2), 16));
+  const a = p(c1), b = p(c2);
+  return '#' + a.map((v, i) => Math.round(lerp(v, b[i], cl(k))).toString(16).padStart(2, '0')).join('');
+}
+const tr = (x, y, s, rot, inner, op) => `<g transform="translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${(rot || 0).toFixed(2)}) scale(${(s == null ? 1 : s).toFixed(3)})"${op != null ? ` opacity="${op.toFixed(3)}"` : ''}>${inner}</g>`;
+const ol = (d, fill, sw = 8, extra = '') => `<path d="${d}" fill="${fill}" stroke="${O}" stroke-width="${sw}" stroke-linejoin="round" stroke-linecap="round" ${extra}/>`;
+const circ = (x, y, r, fill, sw = 8) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${sw ? O : 'none'}" stroke-width="${sw}"/>`;
+const ell = (x, y, rx, ry, fill, sw = 8) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" stroke="${sw ? O : 'none'}" stroke-width="${sw}"/>`;
+const rect = (x, y, w, h, r, fill, sw = 8) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${sw ? O : 'none'}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+const txt = (x, y, s, size, fill, weight = 800, anchor = 'middle', stroke = true) => `<text x="${x}" y="${y}" text-anchor="${anchor}" class="num" font-size="${size}" font-weight="${weight}" fill="${fill}" ${stroke ? `stroke="${O}" stroke-width="${Math.max(6, size / 9)}" paint-order="stroke fill" stroke-linejoin="round"` : ''}>${s}</text>`;
+
+/* ============ iconos (dibujados con código) ============ */
+function vaso(o) {
+  const t = o.t || 0, k = o.k || 'v', top = -170, bot = 184;
+  const lvl = bot - (bot - top - 26) * (o.nivel == null ? .62 : o.nivel);
+  const body = 'M-150 -170 L150 -170 L112 168 Q110 184 94 184 L-94 184 Q-110 184 -112 168 Z';
+  const col = o.color || COL.gel, colL = o.colorL || COL.gelL;
+  let cont = '';
+  if (o.estado === 'firme') {
+    const j = o.jiggle ? Math.sin(t * 14) * Math.exp(-((t - o.jt0 || 0)) * 2.2) * 5 : 0;
+    cont = `<rect x="-160" y="${lvl + j}" width="320" height="${bot - lvl + 30 - j}" fill="${col}"/>` +
+      `<rect x="-160" y="${lvl + j}" width="320" height="16" fill="${colL}"/>` +
+      `<path d="M-95 ${lvl + 34} L-95 ${bot - 20}" stroke="#fff" stroke-opacity=".38" stroke-width="16" stroke-linecap="round"/>`;
+  } else if (o.estado === 'liquido') {
+    let p = `M-175 ${bot + 30} L-175 ${lvl}`;
+    for (let x = -175; x <= 175; x += 10) p += ` L${x} ${(lvl + Math.sin(x / 34 + t * 5) * 7 + Math.sin(x / 19 - t * 7) * 3).toFixed(1)}`;
+    p += ` L175 ${bot + 30} Z`;
+    cont = `<path d="${p}" fill="${col}" opacity=".9"/>`;
+    for (let i = 0; i < 5; i++) {
+      const ph = (t * .6 + i * .37) % 1;
+      cont += `<circle cx="${-80 + i * 42}" cy="${bot - 10 - ph * (bot - lvl - 20)}" r="${5 + (i % 3) * 3}" fill="#fff" opacity="${(.5 * (1 - ph)).toFixed(2)}"/>`;
+    }
+  }
+  const id = 'c' + k;
+  return `<defs><clipPath id="${id}"><path d="${body}"/></clipPath></defs>` +
+    ell(0, top, 150, 24, 'rgba(255,255,255,.10)', 8) +
+    `<g clip-path="url(#${id})">${cont}</g>` +
+    `<path d="${body}" fill="rgba(210,235,255,.14)" stroke="${O}" stroke-width="10" stroke-linejoin="round"/>` +
+    `<path d="M-128 -130 L-100 150" stroke="#fff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round" fill="none"/>` +
+    `<ellipse cx="0" cy="${top}" rx="150" ry="24" fill="none" stroke="${O}" stroke-width="10"/>`;
+}
+function cuchara(t, s) {
+  return tr(150, -120, s, 24 + Math.sin(t * 3) * 4,
+    ol('M-8 0 L8 0 L6 260 L-6 260 Z', '#dfe6ee', 7) + ell(0, -16, 34, 24, '#dfe6ee', 7));
+}
+function humo(t, n, cx, y0, alto, color = '#fff') {
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const ph = (t * .5 + i / n) % 1, x = cx + (i - (n - 1) / 2) * 60 + Math.sin(ph * 7 + i) * 18;
+    s += `<path d="M${x} ${y0 - ph * alto} q-18 -28 0 -56 q18 -28 0 -56" fill="none" stroke="${color}" stroke-opacity="${(.55 * Math.sin(ph * Math.PI)).toFixed(2)}" stroke-width="12" stroke-linecap="round"/>`;
+  }
+  return s;
+}
+function llama(t, s, x, y, k = 0) {
+  const f = 1 + Math.sin(t * 22 + k) * .08, g = 1 + Math.cos(t * 17 + k) * .06;
+  return tr(x, y, s, 0, ol('M0 -70 C28 -28 40 6 0 34 C-40 6 -28 -28 0 -70 Z', '#ff8a1f', 7).replace('<path', `<path transform="scale(${f.toFixed(3)},${g.toFixed(3)})"`) +
+    `<path transform="scale(${(f * .55).toFixed(3)},${(g * .55).toFixed(3)}) translate(0,10)" d="M0 -60 C22 -26 32 2 0 28 C-32 2 -22 -26 0 -60 Z" fill="#ffd84a"/>`);
+}
+function olla(o) {
+  const t = o.t || 0, hierve = o.hervor;
+  let s = llama(t, 1.0, -90, 200, 0) + llama(t, 1.15, 0, 205, 2) + llama(t, 1.0, 90, 200, 4);
+  if (!hierve) s = llama(t, .55, -70, 215, 0) + llama(t, .6, 0, 218, 2) + llama(t, .55, 70, 215, 4);
+  s += ol('M-175 -80 L175 -80 L162 128 Q157 158 126 158 L-126 158 Q-157 158 -162 128 Z', '#a9b6c8', 9);
+  s += ol('M-205 -30 Q-225 -30 -225 -10 Q-225 10 -205 10', 'none', 12) + ol('M205 -30 Q225 -30 225 -10 Q225 10 205 10', 'none', 12);
+  s += `<path d="M-140 -40 L-128 120" stroke="#fff" stroke-opacity=".5" stroke-width="12" stroke-linecap="round"/>`;
+  s += ell(0, -80, 175, 34, '#3aa8e6', 9);
+  const nb = hierve ? 12 : 4;
+  for (let i = 0; i < nb; i++) {
+    const ph = (t * (hierve ? 2.2 : .8) + i * .29) % 1, x = -120 + (i * 67) % 240;
+    const r = (hierve ? 16 : 10) * (0.5 + ph);
+    s += `<circle cx="${x}" cy="${(-80 - ph * (hierve ? 70 : 34)).toFixed(1)}" r="${r.toFixed(1)}" fill="#bfeaff" stroke="${O}" stroke-width="5" opacity="${(1 - ph * .7).toFixed(2)}"/>`;
+  }
+  s += humo(t, hierve ? 4 : 3, 0, -110, hierve ? 240 : 160);
+  return s;
+}
+function taza(o) {
+  const t = o.t || 0, fria = o.fria, agua = fria ? '#7fd6ff' : '#ff8a5c';
+  const body = 'M-140 -120 L140 -120 L124 140 Q122 162 100 162 L-100 162 Q-122 162 -124 140 Z';
+  let s = `<defs><clipPath id="ct${o.k || 0}"><path d="${body}"/></clipPath></defs>`;
+  s += ell(0, -120, 140, 24, 'rgba(255,255,255,.12)', 8);
+  s += `<g clip-path="url(#ct${o.k || 0})"><rect x="-150" y="-70" width="300" height="260" fill="${agua}" opacity=".95"/>`;
+  if (fria) {
+    for (let i = 0; i < 3; i++) {
+      const bx = -70 + i * 70, by = -40 + Math.sin(t * 2 + i * 2) * 8;
+      s += tr(bx, by, 1, Math.sin(t * 1.3 + i) * 10, `<rect x="-34" y="-34" width="68" height="68" rx="14" fill="#e9fbff" fill-opacity=".85" stroke="${O}" stroke-width="6"/>`);
+    }
+  }
+  if (o.granulos) {
+    const g = cl(o.granulos);
+    for (let i = 0; i < 22; i++) {
+      const x = -90 + (i * 53) % 190, y = 20 + (i * 37) % 100, r = 7 + g * 11;
+      s += `<circle cx="${x}" cy="${y + Math.sin(t * 2 + i) * 5}" r="${r.toFixed(1)}" fill="#ffd86b" stroke="${O}" stroke-width="3" opacity=".96"/>`;
+    }
+  }
+  s += `</g><path d="${body}" fill="rgba(210,235,255,.15)" stroke="${O}" stroke-width="10" stroke-linejoin="round"/>`;
+  s += `<path d="M-108 -90 L-92 120" stroke="#fff" stroke-opacity=".55" stroke-width="11" stroke-linecap="round"/>`;
+  s += ell(0, -120, 140, 24, 'none', 10);
+  if (!fria) s += humo(t, 3, 0, -150, 200);
+  return s;
+}
+function sobre(t, ang, x, y, polvo) {
+  let s = tr(x, y, 1, ang, ol('M-70 -95 L70 -95 L70 95 L-70 95 Z', '#3f8cff', 8) + rect(-50, -55, 100, 70, 10, '#fff4cf', 5) + `<path d="M-70 -95 L-48 -70 L48 -70 L70 -95" fill="#2f6fd0" stroke="${O}" stroke-width="7" stroke-linejoin="round"/>`);
+  if (polvo) for (let i = 0; i < 16; i++) {
+    const ph = (t * 1.1 + i * .13) % 1;
+    s += `<circle cx="${x + 20 - 120 * Math.sin(ang * .01745) * ph + ((i * 29) % 40 - 20)}" cy="${y + 90 + ph * 240}" r="${5 + (i % 3) * 2}" fill="#ffd86b" stroke="${O}" stroke-width="2.5" opacity="${(1 - ph).toFixed(2)}"/>`;
+  }
+  return s;
+}
+function pina(s) {
+  const hojas = [[0, -125, -50, -250, -18], [0, -125, 30, -260, 0], [0, -125, 64, -230, 22], [0, -125, -78, -220, -30], [0, -125, 86, -205, 34]];
+  let g = '';
+  hojas.forEach(h => { g += ol(`M${h[0] - 16} ${h[1]} C ${h[0] - 30} ${h[1] - 60} ${h[2] - 6} ${h[3] + 40} ${h[2]} ${h[3]} C ${h[2] + 12} ${h[3] + 50} ${h[0] + 26} ${h[1] - 50} ${h[0] + 16} ${h[1]} Z`, '#3bb54a', 7); });
+  g += `<defs><clipPath id="cp${Math.round(s * 100)}"><ellipse cx="0" cy="0" rx="96" ry="128"/></clipPath></defs>`;
+  g += ell(0, 0, 96, 128, '#f7a81b', 9);
+  g += `<g clip-path="url(#cp${Math.round(s * 100)})" stroke="#b86a05" stroke-width="5" opacity=".75">`;
+  for (let i = -8; i <= 8; i++) g += `<path d="M${i * 34 - 140} -150 L${i * 34 + 140} 150"/><path d="M${i * 34 + 140} -150 L${i * 34 - 140} 150"/>`;
+  g += '</g>' + `<path d="M-60 -70 Q-70 -20 -60 40" stroke="#fff" stroke-opacity=".45" stroke-width="12" stroke-linecap="round" fill="none"/>`;
+  return g;
+}
+function papaya() {
+  let s = ell(0, 0, 84, 124, '#ff9a3c', 9) + ell(0, 6, 44, 78, '#e8601c', 6);
+  for (let i = 0; i < 12; i++) s += circ(-22 + (i * 17) % 44 - 2, -50 + (i * 23) % 110, 7, '#1a1a1a', 0);
+  return s + `<path d="M-56 -70 Q-62 -20 -54 30" stroke="#fff" stroke-opacity=".4" stroke-width="10" stroke-linecap="round" fill="none"/>`;
+}
+function kiwi() {
+  let s = circ(0, 0, 104, '#7a5230', 9) + circ(0, 0, 90, '#8fd14f', 0) + circ(0, 0, 70, '#a6e05c', 0) + ell(0, 0, 22, 30, '#f4f7d0', 0);
+  for (let i = 0; i < 18; i++) { const a = i / 18 * 6.283; s += `<ellipse cx="${(Math.cos(a) * 46).toFixed(1)}" cy="${(Math.sin(a) * 46).toFixed(1)}" rx="3.5" ry="7" fill="#1c1c1c" transform="rotate(${(a * 57.3 + 90).toFixed(1)} ${(Math.cos(a) * 46).toFixed(1)} ${(Math.sin(a) * 46).toFixed(1)})"/>`; }
+  return s;
+}
+function lata(s) {
+  let g = ol('M-92 -100 L92 -100 L92 112 Q92 138 0 138 Q-92 138 -92 112 Z', '#c9d3e0', 9);
+  g += rect(-92, -58, 184, 120, 0, '#ffb02e', 7);
+  g += circ(0, 2, 40, '#ffd966', 6) + circ(0, 2, 12, '#ffb02e', 5);
+  g += `<path d="M-72 -90 L-72 120" stroke="#fff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round"/>`;
+  g += ell(0, -100, 92, 24, '#e6edf6', 9);
+  return g;
+}
+function enzima(t, ang, s) {
+  const a = 8 + 26 * (.5 + .5 * Math.sin(t * 9)), r = 62, cx = Math.cos(a * .01745) * r, cy = Math.sin(a * .01745) * r;
+  return tr(0, 0, s, ang,
+    `<path d="M0 0 L${cx.toFixed(1)} ${cy.toFixed(1)} A${r} ${r} 0 1 0 ${cx.toFixed(1)} ${(-cy).toFixed(1)} Z" fill="${COL.rojo}" stroke="${O}" stroke-width="8" stroke-linejoin="round"/>` +
+    circ(-6, -34, 13, '#fff', 5) + circ(-2, -34, 6, O, 0) +
+    `<path d="M-50 -58 L-22 -46" stroke="${O}" stroke-width="9" stroke-linecap="round"/>`);
+}
+function cadena(t, corte, n, largo) {
+  let s = '', gap = largo / (n - 1);
+  for (let i = 0; i < n; i++) {
+    const x = -largo / 2 + i * gap, despues = corte != null && i >= n / 2, k = corte != null ? cl((t - corte) / .8) : 0;
+    let y = Math.sin(i * 1.3) * 10, rot = 0, op = 1;
+    if (despues) { y += ease.out(k) * 120 + (i % 2 ? 30 : 0) * k; rot = k * 40 * (i % 2 ? 1 : -1); op = 1 - k * .25; }
+    else if (corte != null && i < n / 2) { y -= ease.out(k) * 10; }
+    if (i > 0) { const prevAfter = corte != null && (i - 1) >= n / 2; const cut = (corte != null) && (i === Math.ceil(n / 2)) && (t > corte); if (!cut) s += `<line x1="${x - gap}" y1="${Math.sin((i - 1) * 1.3) * 10}" x2="${x}" y2="${y}" stroke="${O}" stroke-width="9"/>`; }
+    s += `<circle cx="${x}" cy="${y}" r="22" fill="#ffd34d" stroke="${O}" stroke-width="7" opacity="${op}" transform="rotate(${rot} ${x} ${y})"/>`;
+  }
+  return s;
+}
+function check(p, r = 62) {
+  return tr(0, 0, p, 0, circ(0, 0, r, COL.ver, 9) + `<path d="M${-r * .45} ${r * .02} L${-r * .1} ${r * .36} L${r * .5} ${-r * .34}" fill="none" stroke="#fff" stroke-width="${r * .26}" stroke-linecap="round" stroke-linejoin="round"/>`);
+}
+function cruz(p, r = 62) {
+  return tr(0, 0, p, 0, circ(0, 0, r, COL.rojo, 9) + `<path d="M${-r * .36} ${-r * .36} L${r * .36} ${r * .36} M${r * .36} ${-r * .36} L${-r * .36} ${r * .36}" stroke="#fff" stroke-width="${r * .26}" stroke-linecap="round"/>`);
+}
+function reloj(o) {
+  const r = 120, p = cl(o.p), C = 2 * Math.PI * r, col = o.col || COL.dor;
+  let s = circ(0, 0, r + 14, '#fff8e6', 9) + circ(0, 0, r - 4, 'none', 0).replace('stroke="none"', `stroke="#d9cfb8" stroke-width="16"`);
+  s += `<circle cx="0" cy="0" r="${r - 4}" fill="none" stroke="${col}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${(C * p).toFixed(1)} ${C}" transform="rotate(-90)"/>`;
+  s += txt(0, 24, o.txt || '', o.tam || 72, '#1b2438', 800, 'middle', false);
+  return s;
+}
+function nevera(t, ab, vasoSvg) {
+  const k = cl(ab), ang = k * 1.05, wd = 260 * Math.cos(ang) , sk = Math.sin(ang) * 120;
+  let s = rect(-140, -270, 280, 540, 26, '#1e3a4a', 10);
+  s += `<rect x="-120" y="-250" width="240" height="500" rx="14" fill="#cfeef7"/>`;
+  s += `<rect x="-120" y="-70" width="240" height="14" fill="#8fb7c4" stroke="${O}" stroke-width="4"/>`;
+  s += `<rect x="-120" y="110" width="240" height="14" fill="#8fb7c4" stroke="${O}" stroke-width="4"/>`;
+  s += tr(0, 0, .42, 0, vasoSvg);
+  const x0 = -140, x1 = x0 + wd;
+  s += `<path d="M${x0} -270 L${x1} ${-270 - sk * .5} L${x1} ${270 + sk * .5} L${x0} 270 Z" fill="#f2f6fb" stroke="${O}" stroke-width="10" stroke-linejoin="round"/>`;
+  s += rect(x1 - 30, -30, 14, 140, 7, '#8a99ad', 5);
+  return s;
+}
+function sellos(t, items) { return ''; }
+
+/* ============ fondo ============ */
+const MOOD = {
+  mal: ['#34101f', '#16111f', '#ff4d5e'],
+  neutro: ['#13294d', '#0a1226', '#55c7ff'],
+  bien: ['#0c3a36', '#0a1a22', '#2be3a0'],
+  oro: ['#3a2a0b', '#141019', '#ffc93c']
+};
+function fondo(t, mood, tm) {
+  const m = MOOD[mood] || MOOD.neutro;
+  let s = `<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${m[0]}"/><stop offset="1" stop-color="${m[1]}"/></linearGradient>` +
+    `<radialGradient id="fr" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="${m[2]}" stop-opacity=".32"/><stop offset="1" stop-color="${m[2]}" stop-opacity="0"/></radialGradient></defs>`;
+  s += `<rect width="1080" height="1920" fill="url(#fg)"/>`;
+  s += `<circle cx="540" cy="830" r="${620 + Math.sin(t * 1.6) * 20}" fill="url(#fr)"/>`;
+  for (let i = 0; i < 16; i++) {
+    const ph = (t * .05 + i * .137) % 1, x = (i * 173) % 1080 + Math.sin(ph * 9 + i) * 24, y = 1900 - ph * 1950;
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${3 + (i % 4) * 2}" fill="${m[2]}" opacity="${(.2 * Math.sin(ph * Math.PI)).toFixed(2)}"/>`;
+  }
+  return s;
+}
+
+/* ============ escenas: cada una recibe t local, duración d y ctx.w(palabra) ============ */
+const CX = 540, CY = 800;
+const S = {};
+S.hook = (t, d, w) => {
+  let s = tr(CX, CY + 20, 1.55, Math.sin(t * 2.4) * 2, vaso({estado: 'liquido', t, nivel: .5, k: 'h'}));
+  for (let i = 0; i < 6; i++) {
+    const ph = (t * .9 + i * .23) % 1, x = CX - 230 + i * 92, y = CY - 240 + ph * 460;
+    s += `<ellipse cx="${x}" cy="${y}" rx="${10 + ph * 3}" ry="${16 + ph * 6}" fill="${COL.gel}" stroke="${O}" stroke-width="5" opacity="${(1 - ph).toFixed(2)}"/>`;
+  }
+  s += tr(CX + 250, CY - 300, pop(t, .5), 0, cruz(1, 70));
+  return {mood: 'mal', s};
+};
+S.paga = (t, d, w) => {
+  const niv = lerp(.55, .12, ease.io(cl(t / d)));
+  let s = ell(CX, 1135, 120 + 300 * ease.out(cl(t / d)), 26 + 14 * ease.out(cl(t / d)), COL.gel, 6);
+  s += tr(CX, CY + 20, 1.5, 12 * Math.sin(t * 1.5) - 8 * ease.out(cl(t / d)), vaso({estado: 'liquido', t, nivel: niv, k: 'p'}));
+  return {mood: 'mal', s};
+};
+S.lista = (t, d, w) => {
+  let s = '';
+  const items = [
+    () => tr(0, 0, 1, 0, taza({t, fria: false, k: 'l1'})),
+    () => olla({t, hervor: true}),
+    () => pina(1)
+  ];
+  items.forEach((f, i) => {
+    const p = pop(t, .25 + i * .55, .5), x = CX - 235 + i * 235;
+    s += tr(x, CY + 90, .54 * p, 0, rect(-190, -250, 380, 500, 30, 'rgba(255,255,255,.10)', 6) + tr(0, 20, 1, 0, f()), p);
+    s += tr(x, CY - 60, p, 0, circ(0, 0, 36, COL.rojo, 7) + txt(0, 13, String(i + 1), 42, '#fff', 800, 'middle', false));
+  });
+  return {mood: 'mal', s};
+};
+S.mal1 = (t, d, w) => {
+  const p = pop(t, .1), a = 40 * ease.io(cl((t - .2) / .9));
+  let s = tr(CX, CY + 110, 1.45 * p, 0, taza({t, fria: false, k: 'm1', granulos: cl((t - 1) / 1.2) * .6}));
+  s += tr(CX + 40, CY - 230, .95 * p, a, sobre(t, 0, 0, 0, t > .5));
+  s += tr(CX + 230, CY + 240, pop(t, 1.2), 0, cruz(1, 60));
+  return {mood: 'mal', s};
+};
+S.mal2 = (t, d, w) => {
+  const p = pop(t, .1);
+  let s = tr(CX, CY + 20, 1.5 * p, Math.sin(t * 30) * 1.2, olla({t, hervor: true}));
+  s += tr(CX + 250, CY - 260, pop(t, .9), 0, cruz(1, 64));
+  return {mood: 'mal', s};
+};
+S.mal3 = (t, d, w) => {
+  const caer = ease.out(cl((t - .5) / .6));
+  let s = tr(CX, CY + 230, 1.5, 0, vaso({estado: 'liquido', t, nivel: .45, k: 'm3'}));
+  s += tr(CX + 10, lerp(CY - 440, CY - 20, caer), 1.0 * pop(t, .1), lerp(-20, 25, caer), pina(1));
+  s += tr(CX + 250, CY - 300, pop(t, 1.1), 0, cruz(1, 64));
+  return {mood: 'mal', s};
+};
+S.pregunta = (t, d, w) => {
+  let s = tr(CX, CY + 90, 1.35, 0, vaso({estado: 'liquido', t, nivel: .5, k: 'q'}));
+  s += tr(CX, CY + 10, pop(t, .05) * 1.0, Math.sin(t * 3) * 6, txt(0, 120, '?', 330, COL.dor));
+  [-1, 0, 1].forEach((i, n) => { s += tr(CX + i * 230, CY - 250 + (i === 0 ? 30 : 0), pop(t, 1.6 + n * .5), 0, cruz(1, 58)); });
+  return {mood: 'oro', s};
+};
+S.e1 = (t, d, w) => {
+  const p = pop(t, .1), g = cl((t - .8) / 3.2);
+  let s = tr(CX - 100, CY + 150, 1.3 * p, 0, taza({t, fria: true, k: 'e1', granulos: g}));
+  s += tr(CX - 40, CY - 190, .9 * p, 16 * Math.sin(t * 1.2) + 26, sobre(t, 0, 0, 0, t < 1.4));
+  s += tr(CX + 235, CY - 60, .9 * pop(t, .6), 0, reloj({p: g, txt: '5 min', tam: 58, col: COL.azul}));
+  s += tr(CX + 250, CY + 260, pop(t, 2.6), 0, cruz(1, 56));
+  return {mood: 'mal', s};
+};
+S.e2 = (t, d, w) => {
+  const p = pop(t, .1), f = 1 - ease.io(cl((t - .6) / 2.2));
+  let s = tr(CX, CY - 60, 1.15 * p, 0, olla({t, hervor: true}));
+  const bx = CX - 260, by = CY + 290;
+  s += rect(bx, by, 520, 60, 30, 'rgba(255,255,255,.16)', 7);
+  s += `<rect x="${bx + 6}" y="${by + 6}" width="${(508 * Math.max(.06, f)).toFixed(1)}" height="48" rx="24" fill="${mix(COL.rojo, COL.ver, f)}"/>`;
+  s += txt(CX, by - 22, 'FUERZA', 50, '#fff');
+  s += tr(CX + 270, CY - 290, pop(t, 1.2), 0, cruz(1, 58));
+  return {mood: 'mal', s};
+};
+S.e3 = (t, d, w) => {
+  const fr = [[pina(.6), -290, .8], [papaya(), 0, .92], [kiwi(), 290, .92]];
+  let s = '';
+  fr.forEach((f, i) => { s += tr(CX + f[1], CY - 130, f[2] * pop(t, (w('piña') || .3) * (i === 0) + (i === 1 ? (w('papaya') || 1.3) : 0) + (i === 2 ? (w('kiwi') || 2.2) : 0), .5), Math.sin(t * 2 + i) * 4, f[0]); });
+  const tc = (w('enzimas') || 3.6) + .1;
+  s += tr(CX, CY + 200, 1.0, 0, cadena(t, t > tc + 1.3 ? tc + 1.3 : null, 9, 640));
+  const ex = lerp(CX - 520, CX + 20, ease.out(cl((t - tc) / 1.2)));
+  if (t > tc - .1) s += tr(ex, CY + 200, 1.15, 0, enzima(t, 0, 1));
+  return {mood: 'mal', s};
+};
+S.lata = (t, d, w) => {
+  let s = tr(CX - 230, CY + 70, 1.25 * pop(t, .1), -4, lata(1));
+  s += tr(CX + 140, CY + 80, .92 * pop(t, .5), 0, olla({t, hervor: false}));
+  s += tr(CX - 20, CY - 250, pop(t, .9), 0, check(1, 78));
+  return {mood: 'bien', s};
+};
+S.intro = (t, d, w) => {
+  let s = '';
+  for (let i = 0; i < 4; i++) {
+    const p = pop(t, .02 + i * .45), x = CX - 315 + i * 210;
+    s += tr(x, CY + 40, p, 0, circ(0, 0, 78, COL.ver, 9) + txt(0, 28, String(i + 1), 88, '#fff', 800, 'middle', true));
+    if (i < 3) s += `<path d="M${x + 92} ${CY + 40} L${x + 118} ${CY + 40}" stroke="#fff" stroke-opacity="${p.toFixed(2)}" stroke-width="10" stroke-linecap="round"/>`;
+  }
+  return {mood: 'bien', s};
+};
+S.s1 = (t, d, w) => {
+  const p = pop(t, .1), g = cl((t - .5) / (d - .8));
+  let s = tr(CX - 100, CY + 150, 1.3 * p, 0, taza({t, fria: true, k: 's1', granulos: g}));
+  s += tr(CX - 40, CY - 190, .9 * p, 26, sobre(t, 0, 0, 0, t < 1.0));
+  s += tr(CX + 235, CY - 60, .9 * pop(t, .5), 0, reloj({p: g, txt: '5 min', tam: 58, col: COL.ver}));
+  s += tr(CX + 250, CY + 260, pop(t, 1.6), 0, check(1, 56));
+  return {mood: 'bien', s};
+};
+S.s2 = (t, d, w) => {
+  let s = tr(CX, CY + 20, 1.4 * pop(t, .1), 0, olla({t, hervor: false}));
+  s += tr(CX + 250, CY - 270, pop(t, .8), 0, check(1, 64));
+  return {mood: 'bien', s};
+};
+S.s3 = (t, d, w) => {
+  let s = tr(CX - 230, CY + 60, 1.25 * pop(t, .1), -4, lata(1));
+  s += tr(CX + 140, CY + 80, .92 * pop(t, .45), 0, olla({t, hervor: false}));
+  s += tr(CX + 150, CY - 230, pop(t, .9), 0, check(1, 64));
+  return {mood: 'bien', s};
+};
+S.s4 = (t, d, w) => {
+  const ab = ease.out(cl(t / .9)), p = cl((t - .3) / (d - .4));
+  let s = tr(CX - 110, CY + 30, 1.0, 0, nevera(t, ab, vaso({estado: 'firme', t, nivel: .65, k: 'n'})));
+  s += tr(CX + 215, CY - 90, .95 * pop(t, .3), 0, reloj({p, txt: '4 h', tam: 78, col: COL.ver}));
+  return {mood: 'bien', s};
+};
+S.cierre = (t, d, w) => {
+  const jt = .35;
+  let s = tr(CX, CY + 20, 1.55, 0, vaso({estado: 'firme', t, nivel: .5, k: 'c', jiggle: true, jt0: jt}));
+  s += tr(CX, CY + 20, 1.55, 0, cuchara(t, 1));
+  for (let i = 0; i < 7; i++) {
+    const ph = (t * .8 + i * .19) % 1, x = CX - 260 + i * 86, y = CY - 200 - ph * 120;
+    s += tr(x, y, .6 + (i % 3) * .2, ph * 180, `<path d="M0 -26 L7 -7 L26 0 L7 7 L0 26 L-7 7 L-26 0 L-7 -7 Z" fill="${COL.dor}" stroke="${O}" stroke-width="4"/>`, Math.sin(ph * Math.PI));
+  }
+  s += tr(CX + 250, CY - 300, pop(t, .5), 0, check(1, 70));
+  return {mood: 'bien', s};
+};
+
+/* ============ motor de cuadros ============ */
+let DATA = null;
+const TCOL = {rojo: ['#ff4d5e', '#8c1226'], dor: ['#ffd34d', '#8a5400'], ver: ['#3df0ad', '#0a6b47']};
+window.setup = (datos) => {
+  DATA = datos;
+  DATA.chunks = [];
+  // grupos de subtítulo: 1 a 2 palabras
+  let cur = [];
+  const flush = () => { if (cur.length) { DATA.chunks.push({t0: cur[0].t0, txt: cur, t1: cur[cur.length - 1].t1}); cur = []; } };
+  (DATA.palabras || []).forEach((w, i) => {
+    const largo = cur.reduce((a, b) => a + b.p.length, 0) + w.p.length;
+    if (cur.length >= 2 || largo > 17) flush();
+    cur.push(w);
+    if (/[.,:;?!¿¡]$/.test(w.p) && cur.length >= 1) flush();
+  });
+  flush();
+  return DATA.chunks.length;
+};
+window.frame = (t) => {
+  const D = DATA;
+  let b = D.beats[D.beats.length - 1];
+  for (const x of D.beats) if (t >= x.t0 && t < x.t1) { b = x; break; }
+  const lt = Math.max(0, t - b.t0), dur = b.t1 - b.t0;
+  const w = (p) => { const r = b.anclas && b.anclas[p.toLowerCase()]; return r == null ? null : r - b.t0; };
+  const sc = S[b.escena](lt, dur, w);
+  document.getElementById('fondo').innerHTML = fondo(t, sc.mood, lt);
+  const push = 1.3 * (1 + .06 * ease.io(cl(lt / dur)));
+  const entra = 1 - ease.out(cl(lt / .28));
+  document.getElementById('escena').innerHTML =
+    `<g transform="translate(${(entra * 120).toFixed(1)},0) translate(540,830) scale(${push.toFixed(4)}) translate(-540,-830)" opacity="${(1 - entra * .9).toFixed(2)}">${sc.s}</g>`;
+  // título
+  let th = '';
+  (b.titulos || []).forEach(ti => {
+    const tt = t - ti.t;
+    if (tt < 0 || (ti.fin != null && t > ti.fin)) return;
+    const c = TCOL[ti.color] || TCOL.dor, p = Math.min(1.12, Math.max(0, ease.back(cl((tt + .12) / .4)))), sz = ti.tam || (ti.texto.length > 14 ? 112 : 150);
+    const sh = []; for (let i = 1; i <= 9; i++) sh.push(`0 ${i * 2.2}px 0 ${c[1]}`);
+    sh.push('0 30px 30px rgba(0,0,0,.45)');
+    th += `<div style="font-size:${sz}px;color:${c[0]};-webkit-text-stroke:10px #0b1220;paint-order:stroke fill;text-shadow:${sh.join(',')};transform:scale(${p.toFixed(3)}) rotate(${(-2.5 + (1 - p) * 6).toFixed(2)}deg);margin-bottom:10px;white-space:pre-line">${ti.texto}</div>`;
+  });
+  document.getElementById('titulo').innerHTML = th;
+  // subtítulo palabra por palabra
+  let sub = '';
+  let ch = null;
+  for (const c of D.chunks) if (t >= c.t0) ch = c; else break;
+  if (ch && t <= ch.t1 + 1.2) {
+    sub = ch.txt.map(x => {
+      const clave = (b.claves || []).includes(x.p.toLowerCase().replace(/[.,:;?!¿¡]/g, ''));
+      const act = t >= x.t0;
+      return `<span style="color:${clave ? '#ffd34d' : '#fff'};opacity:${act ? 1 : 0};-webkit-text-stroke:14px #0b1220;margin:0 9px;transform:scale(${act ? (1 + .06 * (1 - cl((t - x.t0) / .12))).toFixed(3) : 1})">${x.p.replace(/[.,:;]$/, '')}</span>`;
+    }).join('');
+  }
+  document.getElementById('sub').innerHTML = sub;
+  return true;
+};
+</script>
+</body></html>
