@@ -524,6 +524,51 @@
    "comentarios": 0,
    "compartidos": 0,
    "guardados": 0
+  },
+  {
+   "id": "BUF-bf81a58b",
+   "fecha": "2026-12-30",
+   "hora": "14:32",
+   "formato": "video",
+   "campana": "calma",
+   "molde": null,
+   "tema": null,
+   "objetivo": null,
+   "alcance": 120,
+   "reacciones": 2,
+   "comentarios": 0,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
+   "id": "BUF-60422bc4",
+   "fecha": "2026-12-30",
+   "hora": "19:07",
+   "formato": "video",
+   "campana": "calma",
+   "molde": null,
+   "tema": null,
+   "objetivo": null,
+   "alcance": 97,
+   "reacciones": 1,
+   "comentarios": 0,
+   "compartidos": 0,
+   "guardados": 0
+  },
+  {
+   "id": "BUF-c6a57b1c",
+   "fecha": "2026-12-30",
+   "hora": "19:45",
+   "formato": "video",
+   "campana": "referencias",
+   "molde": "legado en una escena",
+   "tema": "crianza",
+   "objetivo": "compartidos",
+   "alcance": 123,
+   "reacciones": 1,
+   "comentarios": 0,
+   "compartidos": 0,
+   "guardados": 0
   }
  ]
 }
